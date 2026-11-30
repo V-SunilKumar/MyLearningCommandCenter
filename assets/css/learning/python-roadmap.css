@@ -1,0 +1,307 @@
+/* Python roadmap styles. All selectors are scoped to the Python module. */
+body.python-roadmap-active,
+body.python-roadmap-active #contentView {
+  background: #071522 !important;
+  color: #d9e8f5;
+}
+
+body.python-roadmap-active .app-shell {
+  grid-template-columns: 0 minmax(0, 1fr);
+  grid-template-rows: 66px minmax(0, 1fr) 0;
+  grid-template-areas: "header header" "sidebar main" "footer footer";
+}
+body.python-roadmap-active .sidebar,
+body.python-roadmap-active .footer { display: none !important; }
+body.python-roadmap-active .main-area {
+  min-height: calc(100vh - 66px);
+  height: calc(100vh - 66px);
+  overflow: hidden;
+}
+body.python-roadmap-active .content-view {
+  padding: 0 !important;
+  margin: 0 !important;
+  min-height: 0 !important;
+  height: 100%;
+  overflow: hidden;
+}
+body.python-roadmap-active .topbar { grid-column: 1 / -1; }
+
+.python-roadmap-view { min-width: 0; }
+.python-roadmap {
+  --python-blue: #3776ab;
+  --python-yellow: #ffd43b;
+  --python-bg: #071522;
+  --python-panel: #0b2032;
+  --python-panel-raised: #102b41;
+  --python-border: #1d4059;
+  --python-text: #d9e8f5;
+  --python-muted: #8ca9bf;
+  display: grid;
+  grid-template-columns: minmax(290px, 36%) minmax(0, 64%);
+  grid-template-rows: 48px minmax(0, 1fr);
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--python-bg);
+  color: var(--python-text);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+.python-sidebar {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  background: #091c2b;
+  border-right: 1px solid var(--python-border);
+}
+.python-sidebar-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 22px 20px 16px;
+  background: #0a2032;
+  border-bottom: 1px solid var(--python-border);
+}
+.python-kicker {
+  color: var(--python-yellow);
+  font: 600 10px/1.4 "Segoe UI", Arial, sans-serif;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+.python-sidebar-header h2,
+.python-notes-header h1 {
+  margin: 7px 0 4px;
+  color: #f3f7fb;
+  font-size: 22px;
+  font-weight: 650;
+}
+.python-sidebar-count {
+  margin-top: 5px;
+  color: var(--python-muted);
+  font-size: 11px;
+}
+.python-search-label {
+  display: block;
+  margin: 16px 0 6px;
+  color: #b7ccdc;
+  font-size: 11px;
+}
+.python-filter {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 11px;
+  border: 1px solid #294c66;
+  border-radius: 6px;
+  outline: none;
+  background: #071827;
+  color: #eef6fc;
+  font: 12px "Segoe UI", Arial, sans-serif;
+}
+.python-filter:focus { border-color: var(--python-yellow); }
+.python-filter::placeholder { color: #718da4; }
+.python-navigation {
+  min-height: 0;
+  overflow: auto;
+  padding: 10px 10px 24px;
+  scrollbar-color: #31536b #091c2b;
+}
+.python-module { margin: 2px 0 5px; }
+.python-module-toggle {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 9px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--python-text);
+  text-align: left;
+  cursor: pointer;
+  font: 600 12px/1.45 "Segoe UI", Arial, sans-serif;
+}
+.python-module-toggle:hover { background: #102b41; border-color: #1e4966; }
+.python-module-number {
+  color: var(--python-yellow);
+  font: 600 11px/1.6 Consolas, monospace;
+}
+.python-module-title { min-width: 0; }
+.python-module-count {
+  padding: 1px 6px;
+  border: 1px solid #31536b;
+  border-radius: 10px;
+  color: #a9c1d3;
+  font: 10px/1.5 Consolas, monospace;
+}
+.python-topic-list { padding: 2px 0 8px 25px; }
+.python-topic-section {
+  margin: 9px 7px 4px;
+  color: #e3bd46;
+  font-size: 10px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+.python-topic-link {
+  display: block;
+  width: 100%;
+  padding: 7px 9px;
+  border: 0;
+  border-left: 2px solid transparent;
+  border-radius: 0 5px 5px 0;
+  background: transparent;
+  color: #a9bfd0;
+  text-align: left;
+  cursor: pointer;
+  font: 11px/1.5 "Segoe UI", Arial, sans-serif;
+}
+.python-topic-link:hover { background: #102b41; color: #f4f8fc; }
+.python-topic-link.is-active {
+  border-left-color: var(--python-yellow);
+  background: #15344c;
+  color: #ffffff;
+}
+.python-notes-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--python-bg);
+}
+.python-notes-header {
+  flex: 0 0 auto;
+  padding: 22px 30px 15px;
+  border-bottom: 1px solid var(--python-border);
+  background: #0a2032;
+}
+.python-notes-header h1 { margin-bottom: 0; }
+.python-notes-content {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  padding: 30px clamp(22px, 4vw, 58px) 36px;
+  color: var(--python-text);
+}
+.python-notes-content:empty { padding: 0; }
+.python-notes-content h1,
+.python-notes-content h2,
+.python-notes-content h3,
+.python-notes-content h4 { color: var(--python-yellow); line-height: 1.3; }
+.python-notes-content h1 { font-size: 30px; }
+.python-notes-content h2 { margin-top: 30px; font-size: 23px; }
+.python-notes-content h3 { margin-top: 24px; font-size: 18px; }
+.python-notes-content p,
+.python-notes-content li { color: #c8d9e6; font-size: 14px; line-height: 1.85; }
+.python-notes-content pre {
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid #254962;
+  border-radius: 7px;
+  background: #04101a;
+  color: #e5f2fb;
+  font: 12px/1.7 Consolas, monospace;
+}
+.python-notes-content code {
+  padding: 2px 4px;
+  border-radius: 3px;
+  background: #17364d;
+  color: #ffe07a;
+  font: 12px Consolas, monospace;
+}
+.python-notes-content pre code { padding: 0; background: transparent; color: inherit; }
+.python-notes-footer {
+  flex: 0 0 auto;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  padding: 10px 30px;
+  border-top: 1px solid var(--python-border);
+  background: #0a2032;
+}
+.python-edit-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid #806d2c;
+  border-radius: 5px;
+  background: #2b2a20;
+  color: var(--python-yellow);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+.python-edit-link:hover { background: #403a20; color: #fff0a6; }
+@media (max-width: 850px) {
+  .python-roadmap { grid-template-columns: minmax(245px, 40%) minmax(0, 60%); }
+  .python-notes-header, .python-notes-footer { padding-left: 20px; padding-right: 20px; }
+}
+@media (max-width: 620px) {
+  body.python-roadmap-active .topbar { height: 56px; padding: 0 12px; }
+  body.python-roadmap-active .main-area { height: calc(100vh - 56px); min-height: calc(100vh - 56px); }
+  .python-roadmap { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(190px, 40vh) minmax(0, 1fr); }
+  .python-sidebar { border-right: 0; border-bottom: 1px solid var(--python-border); }
+  .python-sidebar-header { padding: 12px 14px 9px; }
+  .python-sidebar-header h2 { margin: 4px 0; font-size: 18px; }
+  .python-search-label { margin-top: 8px; }
+  .python-navigation { padding-top: 5px; }
+  .python-notes-header { padding: 12px 16px; }
+  .python-notes-header h1 { font-size: 19px; }
+  .python-notes-footer { padding: 8px 16px; }
+}
+
+
+/* Python roadmap UI refinement */
+.python-toolbar {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 24px;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 24px;
+  background: #091c2b;
+  border-bottom: 1px solid var(--python-border);
+}
+.python-toolbar a {
+  color: #91c9f0;
+  font-size: 12px;
+  font-weight: 550;
+  text-decoration: none;
+}
+.python-toolbar a:hover {
+  color: #ffd43b;
+  text-decoration: underline;
+}
+.python-notes-footer {
+  min-height: 0;
+  padding: 10px 30px;
+  background: transparent;
+  border-top: 1px solid var(--python-border);
+}
+.python-edit-link {
+  display: inline;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #91c9f0;
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.python-edit-link:hover {
+  background: transparent;
+  color: #ffd43b;
+  text-decoration: underline;
+}
+@media (max-width: 620px) {
+  .python-roadmap {
+    grid-template-rows: 48px minmax(190px, 40vh) minmax(0, 1fr);
+  }
+  .python-toolbar { padding: 0 14px; gap: 16px; }
+  .python-notes-footer { padding: 8px 16px; }
+}

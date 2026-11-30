@@ -1,0 +1,545 @@
+{
+  "technologyId": "python",
+  "technologyName": "Python",
+  "title": "Python Programming For Cloud & DevOps-SRE Professionals",
+  "description": "Empty personal Markdown notes organized from the supplied Python syllabus.",
+  "source": "Python-Syllabus-1.0.pdf",
+  "modules": [
+    {
+      "id": "installation",
+      "number": "01",
+      "title": "Installing And Configuring Python & Dependencies",
+      "topics": [
+        {
+          "id": "installation-01",
+          "title": "Why Python & How is it different from Shell Scripting?",
+          "file": "installation/why-python-and-how-is-it-different-from-shell-scripting.md"
+        },
+        {
+          "id": "installation-02",
+          "title": "Which Python Version & How to install it?",
+          "file": "installation/which-python-version-and-how-to-install-it.md"
+        },
+        {
+          "id": "installation-03",
+          "title": "Install Python Package Manager (PIP) & Explore PYPI.ORG.",
+          "file": "installation/install-python-package-manager-pip-and-explore-pypi-org.md"
+        },
+        {
+          "id": "installation-04",
+          "title": "Configure Visual Studio Code for Python Usage.",
+          "file": "installation/configure-visual-studio-code-for-python-usage.md"
+        },
+        {
+          "id": "installation-05",
+          "title": "Installing & Using IPython for Practice.",
+          "file": "installation/installing-and-using-ipython-for-practice.md"
+        },
+        {
+          "id": "installation-06",
+          "title": "Running your first python code.",
+          "file": "installation/running-your-first-python-code.md"
+        },
+        {
+          "id": "installation-07",
+          "title": "Understanding print and pretty print modules.",
+          "file": "installation/understanding-print-and-pretty-print-modules.md"
+        },
+        {
+          "id": "installation-08",
+          "title": "What is Python Virtual Environment?",
+          "file": "installation/what-is-python-virtual-environment.md"
+        },
+        {
+          "id": "installation-09",
+          "title": "Install & Use Python Virtual Environment for multiple projects.",
+          "file": "installation/install-and-use-python-virtual-environment-for-multiple-projects.md"
+        },
+        {
+          "id": "installation-10",
+          "title": "Install boto3 & requests module and understand to use in subsequent topics.",
+          "file": "installation/install-boto3-and-requests-module-and-understand-to-use-in-subsequent-topics.md"
+        },
+        {
+          "id": "installation-11",
+          "title": "Accessing Pokemon API for testing requests module.",
+          "file": "installation/accessing-pokemon-api-for-testing-requests-module.md"
+        },
+        {
+          "id": "installation-12",
+          "title": "Accessing AWS Resources with Boto3 Module.",
+          "file": "installation/accessing-aws-resources-with-boto3-module.md"
+        }
+      ]
+    },
+    {
+      "id": "variables-strings",
+      "number": "02",
+      "title": "Declaring Variables & Working With Python Strings",
+      "topics": [
+        {
+          "id": "variables-strings-01",
+          "title": "Possible ways of declaring variables in Python & accessing them.",
+          "file": "variables-strings/possible-ways-of-declaring-variables-in-python-and-accessing-them.md"
+        },
+        {
+          "id": "variables-strings-02",
+          "title": "Understanding Python Data Types.",
+          "file": "variables-strings/understanding-python-data-types.md"
+        },
+        {
+          "id": "variables-strings-03",
+          "title": "Declaring Strings and access string methods.",
+          "file": "variables-strings/declaring-strings-and-access-string-methods.md"
+        },
+        {
+          "id": "variables-strings-04",
+          "title": "Working with String Methods with AWS Boto3 Examples.",
+          "file": "variables-strings/working-with-string-methods-with-aws-boto3-examples.md"
+        }
+      ]
+    },
+    {
+      "id": "lists-tuples",
+      "number": "03",
+      "title": "Working With Python Lists & Tuples",
+      "topics": [
+        {
+          "id": "lists-tuples-01",
+          "title": "Declaring Lists and Manipulating them with list methods.",
+          "file": "lists-tuples/declaring-lists-and-manipulating-them-with-list-methods.md"
+        },
+        {
+          "id": "lists-tuples-02",
+          "title": "Understand For Loop & Iterating Lists with For Loops.",
+          "file": "lists-tuples/understand-for-loop-and-iterating-lists-with-for-loops.md"
+        },
+        {
+          "id": "lists-tuples-03",
+          "title": "Working with list comprehensions.",
+          "file": "lists-tuples/working-with-list-comprehensions.md"
+        },
+        {
+          "id": "lists-tuples-04",
+          "title": "Difference between Lists & Tuples.",
+          "file": "lists-tuples/difference-between-lists-and-tuples.md"
+        },
+        {
+          "id": "lists-tuples-05",
+          "title": "Tuple use cases and advantages.",
+          "file": "lists-tuples/tuple-use-cases-and-advantages.md"
+        },
+        {
+          "id": "lists-tuples-06",
+          "title": "Working with Tuple Methods and converting to list and vice-versa.",
+          "file": "lists-tuples/working-with-tuple-methods-and-converting-to-list-and-vice-versa.md"
+        },
+        {
+          "id": "lists-tuples-07",
+          "title": "Using Lists & Tuples with AWS Boto3.",
+          "file": "lists-tuples/using-lists-and-tuples-with-aws-boto3.md"
+        }
+      ]
+    },
+    {
+      "id": "dictionaries-json-sets",
+      "number": "04",
+      "title": "Python Dictionaries & JSON Module & Sets",
+      "topics": [
+        {
+          "id": "dictionaries-json-sets-01",
+          "title": "Understanding Data In Key-Value Pair Format.",
+          "file": "dictionaries-json-sets/understanding-data-in-key-value-pair-format.md"
+        },
+        {
+          "id": "dictionaries-json-sets-02",
+          "title": "Creating Python Dict and accessing the elements.",
+          "file": "dictionaries-json-sets/creating-python-dict-and-accessing-the-elements.md"
+        },
+        {
+          "id": "dictionaries-json-sets-03",
+          "title": "Access AWS VPC Information with Boto3 in Dict Format.",
+          "file": "dictionaries-json-sets/access-aws-vpc-information-with-boto3-in-dict-format.md"
+        },
+        {
+          "id": "dictionaries-json-sets-04",
+          "title": "Finding Keys and Values of a Dict & Iterating a Dictionary.",
+          "file": "dictionaries-json-sets/finding-keys-and-values-of-a-dict-and-iterating-a-dictionary.md"
+        },
+        {
+          "id": "dictionaries-json-sets-05",
+          "title": "Python Dict to JSON with dumps() and JSON File with dump().",
+          "file": "dictionaries-json-sets/python-dict-to-json-with-dumps-and-json-file-with-dump.md"
+        },
+        {
+          "id": "dictionaries-json-sets-06",
+          "title": "JSON To Python Dict with loads() and load() methods.",
+          "file": "dictionaries-json-sets/json-to-python-dict-with-loads-and-load-methods.md"
+        },
+        {
+          "id": "dictionaries-json-sets-07",
+          "title": "Removing Duplicates with Python Sets and Frozen Sets.",
+          "file": "dictionaries-json-sets/removing-duplicates-with-python-sets-and-frozen-sets.md"
+        }
+      ]
+    },
+    {
+      "id": "file-handling",
+      "number": "05",
+      "title": "Python File Handling",
+      "topics": [
+        {
+          "id": "file-handling-01",
+          "title": "Open vs With",
+          "file": "file-handling/open-vs-with.md"
+        },
+        {
+          "id": "file-handling-02",
+          "title": "Modes of Python File Handling.",
+          "file": "file-handling/modes-of-python-file-handling.md"
+        },
+        {
+          "id": "file-handling-03",
+          "title": "Access Python Dict and Converting to JSON Files.",
+          "file": "file-handling/access-python-dict-and-converting-to-json-files.md"
+        },
+        {
+          "id": "file-handling-04",
+          "title": "Read JSON files and convert to Python Dict.",
+          "file": "file-handling/read-json-files-and-convert-to-python-dict.md"
+        },
+        {
+          "id": "file-handling-05",
+          "title": "API Management with Requests Module.",
+          "file": "file-handling/api-management-with-requests-module.md"
+        }
+      ]
+    },
+    {
+      "id": "operators-conditions-loops",
+      "number": "06",
+      "title": "Python Operators & Conditions & Loops",
+      "topics": [
+        {
+          "id": "operators-conditions-loops-01",
+          "title": "Overview of Python Operators.",
+          "file": "operators-conditions-loops/overview-of-python-operators.md"
+        },
+        {
+          "id": "operators-conditions-loops-02",
+          "title": "Arithmetic operators in Python",
+          "file": "operators-conditions-loops/arithmetic-operators-in-python.md"
+        },
+        {
+          "id": "operators-conditions-loops-03",
+          "title": "Comparison operators",
+          "file": "operators-conditions-loops/comparison-operators.md"
+        },
+        {
+          "id": "operators-conditions-loops-04",
+          "title": "Logical operators",
+          "file": "operators-conditions-loops/logical-operators.md"
+        },
+        {
+          "id": "operators-conditions-loops-05",
+          "title": "Assignment operators",
+          "file": "operators-conditions-loops/assignment-operators.md"
+        },
+        {
+          "id": "operators-conditions-loops-06",
+          "title": "if & if..else & break & continue conditions.",
+          "file": "operators-conditions-loops/if-and-if-else-and-break-and-continue-conditions.md"
+        },
+        {
+          "id": "operators-conditions-loops-07",
+          "title": "For & While Loops.",
+          "file": "operators-conditions-loops/for-and-while-loops.md"
+        }
+      ]
+    },
+    {
+      "id": "modules",
+      "number": "07",
+      "title": "Python Modules",
+      "topics": [
+        {
+          "id": "modules-01",
+          "title": "What are modules in Python & how do they work?",
+          "file": "modules/what-are-modules-in-python-and-how-do-they-work.md"
+        },
+        {
+          "id": "modules-02",
+          "title": "Json",
+          "file": "modules/json.md",
+          "section": "Using default python modules"
+        },
+        {
+          "id": "modules-03",
+          "title": "os & sys",
+          "file": "modules/os-and-sys.md",
+          "section": "Using default python modules"
+        },
+        {
+          "id": "modules-04",
+          "title": "Date & Math & Time",
+          "file": "modules/date-and-math-and-time.md",
+          "section": "Using default python modules"
+        },
+        {
+          "id": "modules-05",
+          "title": "Boto3,Faker,dotenv",
+          "file": "modules/boto3-faker-dotenv.md",
+          "section": "Installing 3rd Party Modules"
+        },
+        {
+          "id": "modules-06",
+          "title": "fastapi",
+          "file": "modules/fastapi.md",
+          "section": "Installing 3rd Party Modules"
+        },
+        {
+          "id": "modules-07",
+          "title": "mysql-connector",
+          "file": "modules/mysql-connector.md",
+          "section": "Installing 3rd Party Modules"
+        }
+      ]
+    },
+    {
+      "id": "functions",
+      "number": "08",
+      "title": "Python Functions",
+      "topics": [
+        {
+          "id": "functions-01",
+          "title": "How functions work and how to use return.",
+          "file": "functions/how-functions-work-and-how-to-use-return.md"
+        },
+        {
+          "id": "functions-02",
+          "title": "Default arguments",
+          "file": "functions/default-arguments.md",
+          "section": "Types of Functions in Python?"
+        },
+        {
+          "id": "functions-03",
+          "title": "Keyword arguments",
+          "file": "functions/keyword-arguments.md",
+          "section": "Types of Functions in Python?"
+        },
+        {
+          "id": "functions-04",
+          "title": "Positional arguments",
+          "file": "functions/positional-arguments.md",
+          "section": "Types of Functions in Python?"
+        },
+        {
+          "id": "functions-05",
+          "title": "Arbitrary positional arguments",
+          "file": "functions/arbitrary-positional-arguments.md",
+          "section": "Types of Functions in Python?"
+        },
+        {
+          "id": "functions-06",
+          "title": "Arbitrary keyword arguments",
+          "file": "functions/arbitrary-keyword-arguments.md",
+          "section": "Types of Functions in Python?"
+        },
+        {
+          "id": "functions-07",
+          "title": "Using Functions to retrieve data from AWS using Boto3.",
+          "file": "functions/using-functions-to-retrieve-data-from-aws-using-boto3.md"
+        }
+      ]
+    },
+    {
+      "id": "exception-handling",
+      "number": "09",
+      "title": "Exceptions Handling In Python",
+      "topics": [
+        {
+          "id": "exception-handling-01",
+          "title": "Understanding Why Exception Handling Is Needed?",
+          "file": "exception-handling/understanding-why-exception-handling-is-needed.md"
+        },
+        {
+          "id": "exception-handling-02",
+          "title": "Working with Try, Except, Else & Finally.",
+          "file": "exception-handling/working-with-try-except-else-and-finally.md"
+        },
+        {
+          "id": "exception-handling-03",
+          "title": "Working with Custom Boto3 Exceptions.",
+          "file": "exception-handling/working-with-custom-boto3-exceptions.md"
+        },
+        {
+          "id": "exception-handling-04",
+          "title": "Python Debugger",
+          "file": "exception-handling/python-debugger.md"
+        }
+      ]
+    },
+    {
+      "id": "regular-expressions",
+      "number": "10",
+      "title": "Working With Regular Expressions(Reg)",
+      "topics": [
+        {
+          "id": "regular-expressions-01",
+          "title": "Importing re modules and understanding re methods.",
+          "file": "regular-expressions/importing-re-modules-and-understanding-re-methods.md"
+        },
+        {
+          "id": "regular-expressions-02",
+          "title": "Creating Custom RegEx Patterns.",
+          "file": "regular-expressions/creating-custom-regex-patterns.md"
+        },
+        {
+          "id": "regular-expressions-03",
+          "title": "Creating Pattern For Valid IP Address Checking.",
+          "file": "regular-expressions/creating-pattern-for-valid-ip-address-checking.md"
+        },
+        {
+          "id": "regular-expressions-04",
+          "title": "Creating Pattern For Valid URL Checking.",
+          "file": "regular-expressions/creating-pattern-for-valid-url-checking.md"
+        },
+        {
+          "id": "regular-expressions-05",
+          "title": "Log Parsing with Python & Regular Expressions.",
+          "file": "regular-expressions/log-parsing-with-python-and-regular-expressions.md"
+        }
+      ]
+    },
+    {
+      "id": "oop",
+      "number": "11",
+      "title": "Python OOP Concepts",
+      "topics": [
+        {
+          "id": "oop-01",
+          "title": "What are Python Classes & Methods",
+          "file": "oop/what-are-python-classes-and-methods.md"
+        },
+        {
+          "id": "oop-02",
+          "title": "Understanding Python Magic Methods",
+          "file": "oop/understanding-python-magic-methods.md"
+        },
+        {
+          "id": "oop-03",
+          "title": "How does Python inheritance work",
+          "file": "oop/how-does-python-inheritance-work.md"
+        },
+        {
+          "id": "oop-04",
+          "title": "Polymorphism In Python",
+          "file": "oop/polymorphism-in-python.md"
+        },
+        {
+          "id": "oop-05",
+          "title": "Static & Private Methods",
+          "file": "oop/static-and-private-methods.md"
+        }
+      ]
+    },
+    {
+      "id": "mysql-integration",
+      "number": "12",
+      "title": "Python & MySQL Integration",
+      "topics": [
+        {
+          "id": "mysql-integration-01",
+          "title": "Deploying MySQL Database On Docker",
+          "file": "mysql-integration/deploying-mysql-database-on-docker.md"
+        },
+        {
+          "id": "mysql-integration-02",
+          "title": "Installing and Accessing MySQL With PyMySQL Library.",
+          "file": "mysql-integration/installing-and-accessing-mysql-with-pymysql-library.md"
+        },
+        {
+          "id": "mysql-integration-03",
+          "title": "Generating sample data with Faker Module.",
+          "file": "mysql-integration/generating-sample-data-with-faker-module.md"
+        },
+        {
+          "id": "mysql-integration-04",
+          "title": "Understanding Connection Pooling In Databases.",
+          "file": "mysql-integration/understanding-connection-pooling-in-databases.md"
+        }
+      ]
+    },
+    {
+      "id": "fastapi",
+      "number": "13",
+      "title": "Exposing API With Python FastAPI",
+      "topics": [
+        {
+          "id": "fastapi-01",
+          "title": "Install & Configure FastAPI Library.",
+          "file": "fastapi/install-and-configure-fastapi-library.md"
+        },
+        {
+          "id": "fastapi-02",
+          "title": "Create A Sample API and expose.",
+          "file": "fastapi/create-a-sample-api-and-expose.md"
+        },
+        {
+          "id": "fastapi-03",
+          "title": "Working With Templates & Routers.",
+          "file": "fastapi/working-with-templates-and-routers.md"
+        },
+        {
+          "id": "fastapi-04",
+          "title": "Using Jinja2 Templates With FastAPI.",
+          "file": "fastapi/using-jinja2-templates-with-fastapi.md"
+        }
+      ]
+    },
+    {
+      "id": "aws-lambda",
+      "number": "14",
+      "title": "Creating AWS Lambda Functions Python Boto3",
+      "topics": [
+        {
+          "id": "aws-lambda-01",
+          "title": "Installing Custom Modules In AWS Lambda.",
+          "file": "aws-lambda/installing-custom-modules-in-aws-lambda.md"
+        },
+        {
+          "id": "aws-lambda-02",
+          "title": "AWS AMI Automation with Boto3.",
+          "file": "aws-lambda/aws-ami-automation-with-boto3.md"
+        },
+        {
+          "id": "aws-lambda-03",
+          "title": "AWS EBS Automation With AWS Event Bridge.",
+          "file": "aws-lambda/aws-ebs-automation-with-aws-event-bridge.md"
+        }
+      ]
+    },
+    {
+      "id": "data-science",
+      "number": "15",
+      "title": "Learning Data Science Modules",
+      "topics": [
+        {
+          "id": "data-science-01",
+          "title": "Manipulate data with Pandas.",
+          "file": "data-science/manipulate-data-with-pandas.md"
+        },
+        {
+          "id": "data-science-02",
+          "title": "Using Streamlit for visualization.",
+          "file": "data-science/using-streamlit-for-visualization.md"
+        },
+        {
+          "id": "data-science-03",
+          "title": "Understand Numpy better than using Lists for large data.",
+          "file": "data-science/understand-numpy-better-than-using-lists-for-large-data.md"
+        }
+      ]
+    }
+  ]
+}
