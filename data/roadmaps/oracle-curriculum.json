@@ -1,0 +1,3230 @@
+{
+  "title": "Oracle Database Administrator Curriculum",
+  "subtitle": "Enterprise DBA • RAC • ASM • Exadata • Performance Engineering • OCI • AI Database 26ai",
+  "source": "Unified_Oracle_Database_Curriculum(5).md — Oracle Partitioning promoted from section 6.4 into standalone Track 07; source objectives preserved.",
+  "excludedSourceEntry": "01 Linux / Unix for Oracle DBAs (previously approved for omission)",
+  "modules": [
+    {
+      "number": "01",
+      "title": "Oracle Scripts",
+      "topics": [
+        {
+          "id": "database-monitoring",
+          "number": "",
+          "title": "Database Monitoring",
+          "items": [],
+          "file": "track-01-oracle-scripts/database-monitoring.md"
+        },
+        {
+          "id": "database-information",
+          "number": "",
+          "title": "Database Information",
+          "items": [],
+          "file": "track-01-oracle-scripts/database-information.md"
+        },
+        {
+          "id": "asm",
+          "number": "",
+          "title": "Asm",
+          "items": [],
+          "file": "track-01-oracle-scripts/asm.md"
+        },
+        {
+          "id": "srvctl-commands",
+          "number": "",
+          "title": "Srvctl Commands",
+          "items": [],
+          "file": "track-01-oracle-scripts/srvctl-commands.md"
+        },
+        {
+          "id": "crsctl-rac",
+          "number": "",
+          "title": "Crsctl Rac",
+          "items": [],
+          "file": "track-01-oracle-scripts/crsctl-rac.md"
+        },
+        {
+          "id": "sql-profiles-baselines",
+          "number": "",
+          "title": "Sql Profiles Baselines",
+          "items": [],
+          "file": "track-01-oracle-scripts/sql-profiles-baselines.md"
+        },
+        {
+          "id": "partitioning",
+          "number": "",
+          "title": "Partitioning",
+          "items": [],
+          "file": "track-01-oracle-scripts/partitioning.md"
+        },
+        {
+          "id": "statistics",
+          "number": "",
+          "title": "Statistics",
+          "items": [],
+          "file": "track-01-oracle-scripts/statistics.md"
+        },
+        {
+          "id": "flashback",
+          "number": "",
+          "title": "Flashback",
+          "items": [],
+          "file": "track-01-oracle-scripts/flashback.md"
+        },
+        {
+          "id": "rman",
+          "number": "",
+          "title": "Rman",
+          "items": [],
+          "file": "track-01-oracle-scripts/rman.md"
+        },
+        {
+          "id": "user-management",
+          "number": "",
+          "title": "User Management",
+          "items": [],
+          "file": "track-01-oracle-scripts/user-management.md"
+        },
+        {
+          "id": "tablespace-datafiles",
+          "number": "",
+          "title": "Tablespace Datafiles",
+          "items": [],
+          "file": "track-01-oracle-scripts/tablespace-datafiles.md"
+        },
+        {
+          "id": "multitenant",
+          "number": "",
+          "title": "Multitenant",
+          "items": [],
+          "file": "track-01-oracle-scripts/multitenant.md"
+        },
+        {
+          "id": "scheduler-jobs",
+          "number": "",
+          "title": "Scheduler Jobs",
+          "items": [],
+          "file": "track-01-oracle-scripts/scheduler-jobs.md"
+        },
+        {
+          "id": "dataguard-monitoring",
+          "number": "",
+          "title": "Dataguard Monitoring",
+          "items": [],
+          "file": "track-01-oracle-scripts/dataguard-monitoring.md"
+        },
+        {
+          "id": "object-management",
+          "number": "",
+          "title": "Object Management",
+          "items": [],
+          "file": "track-01-oracle-scripts/object-management.md"
+        },
+        {
+          "id": "auditing-security",
+          "number": "",
+          "title": "Auditing Security",
+          "items": [],
+          "file": "track-01-oracle-scripts/auditing-security.md"
+        },
+        {
+          "id": "network-management",
+          "number": "",
+          "title": "Network Management",
+          "items": [],
+          "file": "track-01-oracle-scripts/network-management.md"
+        },
+        {
+          "id": "oem-cloud-control",
+          "number": "",
+          "title": "Oem Cloud Control",
+          "items": [],
+          "file": "track-01-oracle-scripts/oem-cloud-control.md"
+        },
+        {
+          "id": "datapump",
+          "number": "",
+          "title": "Datapump",
+          "items": [],
+          "file": "track-01-oracle-scripts/datapump.md"
+        },
+        {
+          "id": "sql-performance-tuning",
+          "number": "",
+          "title": "Sql Performance Tuning",
+          "items": [],
+          "file": "track-01-oracle-scripts/sql-performance-tuning.md"
+        },
+        {
+          "id": "awr-ash-diagnostics",
+          "number": "",
+          "title": "Awr Ash Diagnostics",
+          "items": [],
+          "file": "track-01-oracle-scripts/awr-ash-diagnostics.md"
+        },
+        {
+          "id": "initialization-parameters",
+          "number": "",
+          "title": "Initialization Parameters",
+          "items": [],
+          "file": "track-01-oracle-scripts/initialization-parameters.md"
+        },
+        {
+          "id": "installation-upgrade-patching",
+          "number": "",
+          "title": "Installation Upgrade Patching",
+          "items": [],
+          "file": "track-01-oracle-scripts/installation-upgrade-patching.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "02",
+      "title": "SQL for Oracle DBAs",
+      "topics": [
+        {
+          "id": "2.1-1-sql-fundamentals-data-retrieval",
+          "number": "2.1",
+          "title": "SQL Fundamentals & Data Retrieval",
+          "items": [
+            "SQL and Oracle SQL fundamentals",
+            "DDL, DML, DRL, TCL and DCL",
+            "SELECT statements, columns and expressions",
+            "Column aliases and DISTINCT",
+            "NULL values and NVL",
+            "Literals, concatenation and DESCRIBE",
+            "WHERE and ORDER BY",
+            "SQL query practice"
+          ],
+          "file": "track-02-sql-for-oracle-dbas/2-1-1-sql-fundamentals-data-retrieval.md"
+        },
+        {
+          "id": "2.2-2-sql-functions-operators-data-analysis",
+          "number": "2.2",
+          "title": "SQL Functions, Operators & Data Analysis",
+          "items": [
+            "Single-row functions",
+            "Character, number and date functions",
+            "TO_CHAR and NVL",
+            "Aggregate functions",
+            "GROUP BY and HAVING",
+            "AND, OR, NOT",
+            "BETWEEN, IN, IS NULL and LIKE",
+            "Advanced query practice"
+          ],
+          "file": "track-02-sql-for-oracle-dbas/2-2-2-sql-functions-operators-data-analysis.md"
+        },
+        {
+          "id": "2.3-3-dml-transaction-management",
+          "number": "2.3",
+          "title": "DML & Transaction Management",
+          "items": [
+            "INSERT, UPDATE and DELETE",
+            "Using WHERE with DML",
+            "COMMIT, ROLLBACK and SAVEPOINT",
+            "Transaction control",
+            "DML scenarios and transaction lab exercises"
+          ],
+          "file": "track-02-sql-for-oracle-dbas/2-3-3-dml-transaction-management.md"
+        },
+        {
+          "id": "2.4-4-ddl-database-objects",
+          "number": "2.4",
+          "title": "DDL & Database Objects",
+          "items": [
+            "CREATE TABLE and Oracle datatypes",
+            "DEFAULT values and CTAS",
+            "ALTER TABLE",
+            "Add, modify, rename and drop columns",
+            "CREATE VIEW",
+            "DROP TABLE and TRUNCATE TABLE",
+            "DDL versus DML",
+            "Database object lab",
+            "Oracle Database Fundamentals & Architecture"
+          ],
+          "file": "track-02-sql-for-oracle-dbas/2-4-4-ddl-database-objects.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "03",
+      "title": "Oracle Database Fundamentals & Architecture",
+      "topics": [
+        {
+          "id": "3.1-1-oracle-database-introduction-dba-responsibilities",
+          "number": "3.1",
+          "title": "Oracle Database Introduction & DBA Responsibilities",
+          "items": [
+            "Oracle Database overview and editions",
+            "Database environments",
+            "Sample database used for hands-on practice",
+            "DBA role and database administration fundamentals"
+          ],
+          "file": "track-03-oracle-database-fundamentals-architecture/3-1-1-oracle-database-introduction-dba-responsibilities.md"
+        },
+        {
+          "id": "3.2-2-oracle-database-architecture",
+          "number": "3.2",
+          "title": "Oracle Database Architecture",
+          "items": [
+            "Major architectural components",
+            "Instance architecture",
+            "Memory structures",
+            "Background processes",
+            "Logical storage structures",
+            "Physical storage structures",
+            "Relationship between logical and physical storage",
+            "Multitenant architecture"
+          ],
+          "file": "track-03-oracle-database-fundamentals-architecture/3-2-2-oracle-database-architecture.md"
+        },
+        {
+          "id": "3.3-3-oracle-memory-process-architecture",
+          "number": "3.3",
+          "title": "Oracle Memory & Process Architecture",
+          "items": [
+            "SGA and PGA",
+            "Oracle memory architecture",
+            "Background processes",
+            "Dynamic SGA and granules",
+            "Memory advisories",
+            "SGA sizing",
+            "Automatic Shared Memory Management (ASMM)",
+            "Automatic Memory Management (AMM)",
+            "Memory monitoring and configuration",
+            "How a Select Statement works",
+            "How a Delete,Update,Insert Statement process"
+          ],
+          "file": "track-03-oracle-database-fundamentals-architecture/3-3-3-oracle-memory-process-architecture.md"
+        },
+        {
+          "id": "3.4-4-data-dictionary-dynamic-performance-views",
+          "number": "3.4",
+          "title": "Data Dictionary & Dynamic Performance Views",
+          "items": [
+            "Oracle-supplied user accounts",
+            "SYS and SYSTEM",
+            "Data Dictionary",
+            "DBA\\_*, ALL\\_* and USER\\_\\* views",
+            "Querying database metadata",
+            "Dynamic Performance Views and V\\$ views",
+            "Server statistics and database metrics"
+          ],
+          "file": "track-03-oracle-database-fundamentals-architecture/3-4-4-data-dictionary-dynamic-performance-views.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "04",
+      "title": "Database Installation, Creation & Multitenant Administration",
+      "topics": [
+        {
+          "id": "4.1-1-database-installation-and-configuration",
+          "number": "4.1",
+          "title": "Database Installation and Configuration",
+          "items": [
+            "Oracle Database installation concepts",
+            "System requirements and environment configuration",
+            "Oracle Database 19c installation and configuration",
+            "Oracle AI Database 26ai installation concepts",
+            "Startup and shutdown modes",
+            "Database configuration and validation"
+          ],
+          "file": "track-04-database-installation-creation-multitenant-administration/4-1-1-database-installation-and-configuration.md"
+        },
+        {
+          "id": "4.2-2-database-creation-configuration",
+          "number": "4.2",
+          "title": "Database Creation & Configuration",
+          "items": [
+            "Oracle database creation methods",
+            "Database creation using DBCA",
+            "Initialization parameters",
+            "Database services",
+            "Creating standard databases",
+            "Database creation tools and methods",
+            "Database configuration and validation",
+            "Database startup stages",
+            "Starting up and shutting down databases"
+          ],
+          "file": "track-04-database-installation-creation-multitenant-administration/4-2-2-database-creation-configuration.md"
+        },
+        {
+          "id": "4.3-3-cdb-pdb-architecture-and-administration",
+          "number": "4.3",
+          "title": "CDB & PDB Architecture and Administration",
+          "items": [
+            "CDB and PDB architecture",
+            "Creating PDBs from the seed",
+            "Creating PDBs using SQL\\*Plus",
+            "Cloning PDBs",
+            "Unplugging and plugging PDBs",
+            "Dropping PDBs",
+            "Opening and closing PDBs",
+            "Common and Local Users",
+            "PDB Services",
+            "Multitenant administration practice"
+          ],
+          "file": "track-04-database-installation-creation-multitenant-administration/4-3-3-cdb-pdb-architecture-and-administration.md"
+        },
+        {
+          "id": "4.4-4-multitenant-administration-in-rac",
+          "number": "4.4",
+          "title": "Multitenant Administration in RAC",
+          "items": [
+            "Multitenant architecture in non-RAC and RAC environments",
+            "Creating a RAC multitenant CDB",
+            "Creating and dropping PDBs in a RAC CDB",
+            "Default CDB and PDB services",
+            "Creating PDB services and associating them with server pools",
+            "Oracle Connectivity, Security & Administration"
+          ],
+          "file": "track-04-database-installation-creation-multitenant-administration/4-4-4-multitenant-administration-in-rac.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "05",
+      "title": "Oracle Connectivity, Security & Administration",
+      "topics": [
+        {
+          "id": "5.1-1-database-access-instance-administration",
+          "number": "5.1",
+          "title": "Database Access & Instance Administration",
+          "items": [
+            "Connecting to Oracle Database",
+            "SQL\\*Plus and database access tools",
+            "Initialization parameter files: PFILE and SPFILE",
+            "Viewing and modifying initialization parameters",
+            "Dynamic Perfirmance Views",
+            "Alert log",
+            "ALTER SYSTEM",
+            "Automatic Diagnostic Repository (ADR)",
+            "Instance administration practice",
+            "Diagnostic information"
+          ],
+          "file": "track-05-oracle-connectivity-security-administration/5-1-1-database-access-instance-administration.md"
+        },
+        {
+          "id": "5.2-2-oracle-net-services-connectivity",
+          "number": "5.2",
+          "title": "Oracle Net Services & Connectivity",
+          "items": [
+            "Oracle Net Services architecture",
+            "Listener operation and configuration",
+            "Dynamic and static service registration",
+            "Local naming",
+            "listener.ora and tnsnames.ora",
+            "Testing connectivity with tnsping",
+            "Database connectivity troubleshooting",
+            "Database links"
+          ],
+          "file": "track-05-oracle-connectivity-security-administration/5-2-2-oracle-net-services-connectivity.md"
+        },
+        {
+          "id": "5.3-3-database-user-security-privilege-administration",
+          "number": "5.3",
+          "title": "Database User Security & Privilege Administration",
+          "items": [
+            "Database user creation and management",
+            "System and object privileges",
+            "Granting and revoking privileges",
+            "Creating and granting roles",
+            "User profiles and profile assignment",
+            "Authentication options",
+            "Password Policies",
+            "User quotas",
+            "Access control List (ACL's)",
+            "Auditing - Database Audit & Unified Auditing",
+            "Database security administration",
+            "Oracle Jobs - dbms_scheduler"
+          ],
+          "file": "track-05-oracle-connectivity-security-administration/5-3-3-database-user-security-privilege-administration.md"
+        },
+        {
+          "id": "5.4-4-transparent-data-encryption-tde",
+          "number": "5.4",
+          "title": "Transparent Data Encryption (TDE)",
+          "items": [
+            "01. TDE Fundamentals & Encryption Architecture",
+            "What Transparent Data Encryption is and why it is used.",
+            "Encryption at rest versus encryption in transit.",
+            "Database encryption versus application-level encryption.",
+            "TDE architecture, components, supported use cases and security boundaries.",
+            "Tablespace encryption versus column-level encryption.",
+            "Operational benefits, limitations and design considerations.",
+            "Oracle 19c and 23ai TDE documentation and feature comparison.",
+            "02. Cryptography Fundamentals for Oracle DBAs",
+            "Symmetric and asymmetric cryptography concepts.",
+            "AES encryption algorithms and key sizes, including AES-128, AES-192 and AES-256 where supported.",
+            "Encryption keys, data encryption keys and master encryption keys.",
+            "Key hierarchy, key identifiers and key versions.",
+            "Hashing versus encryption and why they are not interchangeable.",
+            "Encryption/decryption workflow and cryptographic terminology.",
+            "Algorithm selection and organizational cryptographic policy.",
+            "03. TDE Architecture & Encryption Hierarchy",
+            "Oracle TDE internal architecture and data access workflow.",
+            "Tablespace encryption and column encryption architecture.",
+            "Master encryption key and data encryption key relationship.",
+            "Keystore/wallet role in protecting TDE master keys.",
+            "Encryption metadata and relevant data dictionary views.",
+            "CDB/PDB encryption architecture and key scope.",
+            "Encryption/decryption lifecycle and operational dependencies.",
+            "04. Wallet & Keystore Architecture",
+            "Oracle wallet and TDE keystore terminology.",
+            "Software keystore architecture and password-based keystores.",
+            "Auto-login and local auto-login keystores.",
+            "United mode and isolated mode concepts for multitenant databases.",
+            "Keystore location, WALLET_ROOT and TDE_CONFIGURATION.",
+            "CDB and PDB keystore relationships and considerations.",
+            "Keystore security, access boundaries and deployment patterns.",
+            "05. Software Keystore Configuration",
+            "TDE prerequisites, environment checks and implementation planning.",
+            "Configuring WALLET_ROOT and TDE_CONFIGURATION for the applicable release.",
+            "Creating a password-protected software keystore.",
+            "Opening and closing a keystore.",
+            "Creating auto-login and local auto-login keystores.",
+            "Configuring and validating keystore access in CDB/PDB environments.",
+            "Testing wallet availability after database and host restart.",
+            "Configuration troubleshooting and safe change procedures.",
+            "06. TDE Master Encryption Key Management",
+            "Master encryption key purpose and lifecycle.",
+            "Creating and activating the initial TDE master encryption key.",
+            "Managing keys in CDB and PDB environments.",
+            "Understanding key identifiers, key versions and key metadata.",
+            "Viewing key information using supported dictionary views and commands.",
+            "Key activation validation and operational controls.",
+            "Key custody, separation of duties and secure administration.",
+            "07. Tablespace Encryption",
+            "Tablespace encryption architecture and use cases.",
+            "Creating encrypted tablespaces using supported algorithms.",
+            "Encrypting existing tablespaces and datafiles where supported.",
+            "Online tablespace encryption and conversion considerations by release.",
+            "Moving objects into encrypted tablespaces.",
+            "Tablespace encryption validation and monitoring.",
+            "Restrictions, compatibility, storage and migration considerations.",
+            "Planning encryption for large and multi-terabyte databases.",
+            "08. Column-Level Encryption",
+            "Column-level TDE architecture and appropriate use cases.",
+            "Creating tables with encrypted columns.",
+            "ENCRYPT clause and supported algorithm options.",
+            "SALT and NO SALT behavior and implications.",
+            "Deterministic and non-deterministic encryption concepts where supported.",
+            "Supported datatypes, operations and restrictions.",
+            "Indexing and query behavior for encrypted columns.",
+            "Adding or modifying encrypted columns and validating results.",
+            "09. Auto-Login & Local Auto-Login Keystores",
+            "Auto-login keystore architecture and use cases.",
+            "Creating auto-login keystores.",
+            "Creating local auto-login keystores and host binding implications.",
+            "Password-based versus auto-login security trade-offs.",
+            "Automatic keystore opening and database restart behavior.",
+            "Keystore portability, file protection and access controls.",
+            "CDB/PDB considerations and troubleshooting auto-login failures.",
+            "10. Keystore Backup, Restore & Recovery",
+            "Keystore backup strategy and backup frequency.",
+            "Backing up password-protected and auto-login keystore files appropriately.",
+            "Exporting and importing encryption keys using supported procedures.",
+            "Restoring a keystore and validating key availability.",
+            "Preserving historical keys required to decrypt existing backups or data.",
+            "Database recovery dependencies on keystores.",
+            "Keystore loss, corruption and password-loss scenarios.",
+            "Disaster recovery exercises and backup evidence.",
+            "11. TDE Key Rotation & Rekey Operations",
+            "Reasons and policy drivers for key rotation.",
+            "Master encryption key rotation and supported SET KEY workflows.",
+            "Key rotation prerequisites and keystore backup requirements.",
+            "Historical key retention and key-version management.",
+            "Rotation in CDB and PDB environments.",
+            "Validating new key activation and encrypted data accessibility.",
+            "Production change planning, rollback boundaries and audit evidence.",
+            "12. TDE in RAC & ASM Environments",
+            "TDE architecture in Oracle RAC environments.",
+            "Shared keystore architecture and location planning.",
+            "Wallet availability and consistency across RAC nodes.",
+            "ASM-related keystore placement and configuration considerations.",
+            "Instance startup, service relocation and keystore availability.",
+            "Node synchronization and cluster validation.",
+            "RAC maintenance, patching and rolling-operation considerations.",
+            "RAC-specific TDE diagnostics and incident scenarios.",
+            "13. TDE in Data Guard Environments",
+            "TDE dependencies in Data Guard architecture.",
+            "Primary and standby keystore requirements and synchronization.",
+            "Master encryption key availability on standby databases.",
+            "Redo transport and encrypted data considerations.",
+            "Physical standby configuration and validation.",
+            "Switchover, failover and role-transition readiness.",
+            "Standby wallet testing and disaster recovery drills.",
+            "Diagnosing TDE-related Data Guard issues.",
+            "14. TDE & Oracle Data Pump",
+            "How Data Pump interacts with TDE-protected data.",
+            "Exporting and importing encrypted tablespaces and encrypted columns.",
+            "ENCRYPTION, ENCRYPTION_MODE, ENCRYPTION_PASSWORD and ENCRYPTION_ALGORITHM parameters.",
+            "Dump-file encryption versus TDE encryption at rest.",
+            "Full database and schema export/import considerations.",
+            "Cross-environment key and keystore management.",
+            "Secure dump-file handling, transfer and retention.",
+            "Migration validation and common failure diagnosis.",
+            "15. TDE Performance & Troubleshooting",
+            "Encryption/decryption CPU and I/O considerations.",
+            "Performance impact assessment for OLTP, batch and bulk-load workloads.",
+            "Using AWR, ASH and execution statistics to evaluate impact.",
+            "Keystore availability, password and configuration failures.",
+            "Diagnosing ORA-28353, ORA-28365, ORA-28417, ORA-46627, ORA-46661 and ORA-28374 where applicable.",
+            "Using alert logs, trace files and supported dictionary views.",
+            "Building a repeatable diagnostic sequence and root-cause report.",
+            "Safe remediation and post-fix validation.",
+            "16. External Keystore & HSM Integration",
+            "External keystore architecture and use cases.",
+            "Oracle Key Vault concepts and centralized key management.",
+            "Hardware Security Module fundamentals.",
+            "External key management integration concepts and prerequisites.",
+            "Key lifecycle, rotation and availability considerations.",
+            "High availability and disaster recovery for external keystores.",
+            "Security boundaries, operational ownership and audit requirements.",
+            "Enterprise deployment planning and validation.",
+            "17. TDE Security Auditing & Compliance",
+            "Encryption policy and data classification.",
+            "Keystore access controls and separation of duties.",
+            "Least-privilege administration and credential protection.",
+            "Auditing keystore and key-management operations.",
+            "Monitoring key lifecycle and access events.",
+            "Encryption coverage reporting and evidence collection.",
+            "Compliance mapping for applicable PCI DSS, GDPR and organizational requirements.",
+            "Secure operational procedures, retention and periodic review.",
+            "18. Enterprise TDE Architecture & Production Capstone",
+            "Designing TDE for multi-terabyte and business-critical databases.",
+            "CDB/PDB encryption and keystore architecture.",
+            "RAC, ASM and Data Guard integration design.",
+            "Centralized or external key management architecture.",
+            "Key rotation, backup, recovery and disaster recovery strategy.",
+            "Data Pump migration and encrypted-data movement.",
+            "Production implementation plan, change controls and validation checklist.",
+            "Capstone: implement, test, monitor and document an enterprise TDE solution.",
+            "Oracle Storage, Tablespace, Space & Undo Management"
+          ],
+          "file": "track-05-oracle-connectivity-security-administration/5-4-4-transparent-data-encryption-tde.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "06",
+      "title": "Oracle Storage, Tablespace, Space & Undo Management",
+      "topics": [
+        {
+          "id": "6.1-1-tablespace-datafile-administration",
+          "number": "6.1",
+          "title": "Tablespace & Datafile Administration",
+          "items": [
+            "How table data is stored ( Database Storage Architecture)",
+            "Tablespace architecture",
+            "Creating, dropping and altering tablespaces",
+            "Viewing tablespace information",
+            "Datafiles",
+            "Oracle Managed Files (OMF)",
+            "Moving and renaming online datafiles",
+            "Tablespace encryption",
+            "Bigfile Tablespace",
+            "Tablespace administration practice"
+          ],
+          "file": "track-06-oracle-storage-tablespace-space-undo-management/6-1-1-tablespace-datafile-administration.md"
+        },
+        {
+          "id": "6.2-2-database-space-segment-management",
+          "number": "6.2",
+          "title": "Database Space & Segment Management",
+          "items": [
+            "Oracle space management",
+            "Automatic space management",
+            "Tablespace space usage",
+            "Monitoring free space",
+            "Proactive space management",
+            "Segment creation",
+            "Database storage monitoring",
+            "Compression concepts",
+            "Table and extent space management",
+            "Common Storage issues"
+          ],
+          "file": "track-06-oracle-storage-tablespace-space-undo-management/6-2-2-database-space-segment-management.md"
+        },
+        {
+          "id": "6.3-3-undo-management",
+          "number": "6.3",
+          "title": "Undo Management",
+          "items": [
+            "DML and undo generation",
+            "Undo architecture and data management",
+            "Monitoring and administering undo",
+            "Undo versus redo",
+            "Undo retention configuration",
+            "Guaranteed undo retention",
+            "Temporary undo",
+            "Undo Advisor",
+            "Common undo-related issues"
+          ],
+          "file": "track-06-oracle-storage-tablespace-space-undo-management/6-3-3-undo-management.md"
+        },
+        {
+          "id": "6.4-4-control-file-redo-log-files-datafile-archivelfiles-management",
+          "number": "6.4",
+          "title": "Control file, Redo log files, Datafile, Archivelfiles Management",
+          "items": [
+            "Controlfile Architecture",
+            "Online Redo logs",
+            "Redo log groups and Members",
+            "Log Switching",
+            "Checkpoints",
+            "Archived redo logs",
+            "Common Redo Troubleshooting"
+          ],
+          "file": "track-06-oracle-storage-tablespace-space-undo-management/6-4-4-control-file-redo-log-files-datafile-archivelfiles-management.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "07",
+      "title": "Oracle Partitioning",
+      "topics": [
+        {
+          "id": "7.1-partitioning-partitioning-fundamentals-internal-architecture",
+          "number": "7.1",
+          "title": "Partitioning Fundamentals & Internal Architecture",
+          "items": [
+            "Table partitioning concepts, business drivers and enterprise use cases.",
+            "Logical versus physical table architecture; partitions, subpartitions, segments and extents.",
+            "Partition keys, partition boundaries, high values and data distribution.",
+            "Partition metadata and relevant Oracle data dictionary views.",
+            "Partitioning prerequisites, licensing and feature-eligibility checks.",
+            "Oracle 19c and 23ai documentation comparison and version-specific validation."
+          ],
+          "file": "track-07-oracle-partitioning/7-01-partitioning-fundamentals-internal-architecture.md"
+        },
+        {
+          "id": "7.2-partitioning-range-partitioning",
+          "number": "7.2",
+          "title": "Range Partitioning",
+          "items": [
+            "Range partitioning syntax, architecture and partition-key design.",
+            "Single-column and multi-column partition keys; partition boundaries and HIGH_VALUE.",
+            "Monthly, quarterly and yearly partitioning strategies.",
+            "Adding, splitting, merging, moving and dropping range partitions.",
+            "Historical data retention, archival and purge strategies.",
+            "Operational considerations for automated partition maintenance."
+          ],
+          "file": "track-07-oracle-partitioning/7-02-range-partitioning.md"
+        },
+        {
+          "id": "7.3-partitioning-list-partitioning",
+          "number": "7.3",
+          "title": "List Partitioning",
+          "items": [
+            "List partitioning architecture and value mapping.",
+            "Creating partitions with single and multiple list values.",
+            "DEFAULT partition design and handling unexpected values.",
+            "Adding, splitting and maintaining list partitions.",
+            "Regional, country, business-unit and application-based partition strategies.",
+            "Data distribution validation and operational considerations."
+          ],
+          "file": "track-07-oracle-partitioning/7-03-list-partitioning.md"
+        },
+        {
+          "id": "7.4-partitioning-hash-partitioning",
+          "number": "7.4",
+          "title": "Hash Partitioning",
+          "items": [
+            "Hash partitioning internals and hash partition-key selection.",
+            "Partition count selection and distribution characteristics.",
+            "Using hash partitioning to distribute workloads and reduce segment contention.",
+            "Identifying skew and evaluating distribution across partitions.",
+            "Hash partition maintenance and limitations.",
+            "Comparison of range, list and hash partitioning."
+          ],
+          "file": "track-07-oracle-partitioning/7-04-hash-partitioning.md"
+        },
+        {
+          "id": "7.5-partitioning-composite-partitioning",
+          "number": "7.5",
+          "title": "Composite Partitioning",
+          "items": [
+            "Composite partitioning concepts and two-level partition architecture.",
+            "Range-Hash, Range-List and Range-Range combinations.",
+            "List-Hash and List-List combinations.",
+            "Subpartition templates and subpartition key selection.",
+            "Creating, maintaining and querying composite-partitioned tables.",
+            "Use cases, trade-offs and design validation."
+          ],
+          "file": "track-07-oracle-partitioning/7-05-composite-partitioning.md"
+        },
+        {
+          "id": "7.6-partitioning-interval-partitioning",
+          "number": "7.6",
+          "title": "Interval Partitioning",
+          "items": [
+            "Interval partitioning architecture and automatic partition creation.",
+            "Defining interval expressions and transition from range to interval partitioning.",
+            "Managing automatically created partitions and monitoring partition growth.",
+            "Interval partitioning restrictions, prerequisites and design considerations.",
+            "Retention, archival and maintenance strategies for interval partitions.",
+            "Version-specific behavior to validate in Oracle 19c and 23ai."
+          ],
+          "file": "track-07-oracle-partitioning/7-06-interval-partitioning.md"
+        },
+        {
+          "id": "7.7-partitioning-reference-system-partitioning",
+          "number": "7.7",
+          "title": "Reference & System Partitioning",
+          "items": [
+            "Reference partitioning concepts and parent-child table relationships.",
+            "Referential constraints and requirements for reference partitioning.",
+            "Creating reference-partitioned child tables and understanding partition propagation.",
+            "Maintenance behavior across parent and child tables.",
+            "System partitioning concepts and manual partition routing.",
+            "Partition-directed inserts, use cases and restrictions."
+          ],
+          "file": "track-07-oracle-partitioning/7-07-reference-system-partitioning.md"
+        },
+        {
+          "id": "7.8-partitioning-partitioned-table-architecture-storage",
+          "number": "7.8",
+          "title": "Partitioned Table Architecture & Storage",
+          "items": [
+            "Partition and subpartition segment allocation and storage attributes.",
+            "Tablespace placement and partition-level storage management.",
+            "Compression options and considerations for partitioned objects.",
+            "Segment creation, extent allocation and space monitoring.",
+            "Partition metadata queries and storage reporting.",
+            "Storage design considerations for large tables and lifecycle management."
+          ],
+          "file": "track-07-oracle-partitioning/7-08-partitioned-table-architecture-storage.md"
+        },
+        {
+          "id": "7.9-partitioning-local-and-global-index-architecture",
+          "number": "7.9",
+          "title": "Local and Global Index Architecture",
+          "items": [
+            "Local prefixed and local non-prefixed index concepts.",
+            "Global prefixed and global non-prefixed index concepts.",
+            "Index partition alignment and relationship to table partitions.",
+            "Choosing local versus global indexes for OLTP and reporting workloads.",
+            "Impact of partition maintenance on index availability and usability.",
+            "Index design trade-offs, query access patterns and operational examples."
+          ],
+          "file": "track-07-oracle-partitioning/7-09-local-and-global-index-architecture.md"
+        },
+        {
+          "id": "7.10-partitioning-partitioned-index-administration",
+          "number": "7.10",
+          "title": "Partitioned Index Administration",
+          "items": [
+            "Creating local and global partitioned indexes.",
+            "Index partition status, usability and UNUSABLE indexes.",
+            "Rebuilding index partitions and global indexes.",
+            "Global index maintenance during table partition operations.",
+            "UPDATE GLOBAL INDEXES and deferred maintenance considerations.",
+            "Online index maintenance, validation and monitoring."
+          ],
+          "file": "track-07-oracle-partitioning/7-10-partitioned-index-administration.md"
+        },
+        {
+          "id": "7.11-partitioning-partition-maintenance-operations",
+          "number": "7.11",
+          "title": "Partition Maintenance Operations",
+          "items": [
+            "ADD, DROP and TRUNCATE PARTITION operations.",
+            "SPLIT, MERGE, MOVE and COALESCE PARTITION operations.",
+            "EXCHANGE PARTITION fundamentals and operational prerequisites.",
+            "Online partition maintenance and availability considerations.",
+            "Partition archival, retention, purge and lifecycle management.",
+            "Pre-change checks, post-change validation and recovery planning."
+          ],
+          "file": "track-07-oracle-partitioning/7-11-partition-maintenance-operations.md"
+        },
+        {
+          "id": "7.12-partitioning-partition-pruning-execution-plans",
+          "number": "7.12",
+          "title": "Partition Pruning & Execution Plans",
+          "items": [
+            "Static and dynamic partition pruning concepts.",
+            "Full and partial partition-wise joins.",
+            "Reading PSTART and PSTOP in execution plans.",
+            "Predicate design, datatype alignment and partition-key filtering.",
+            "Bind variables, transformations and pruning behavior.",
+            "Diagnosing missing or ineffective partition pruning using execution plans and SQL diagnostics."
+          ],
+          "file": "track-07-oracle-partitioning/7-12-partition-pruning-execution-plans.md"
+        },
+        {
+          "id": "7.13-partitioning-partition-exchange-bulk-data-loading",
+          "number": "7.13",
+          "title": "Partition Exchange & Bulk Data Loading",
+          "items": [
+            "Partition exchange architecture and metadata-oriented data movement.",
+            "Preparing and validating staging tables for exchange operations.",
+            "EXCHANGE PARTITION, WITHOUT VALIDATION and INCLUDING INDEXES.",
+            "Index compatibility and constraints during exchange operations.",
+            "Using partition exchange for warehouse loads and historical data movement.",
+            "Pre-load, exchange and post-load validation and performance considerations."
+          ],
+          "file": "track-07-oracle-partitioning/7-13-partition-exchange-bulk-data-loading.md"
+        },
+        {
+          "id": "7.14-partitioning-partitioning-with-data-pump-migration",
+          "number": "7.14",
+          "title": "Partitioning with Data Pump & Migration",
+          "items": [
+            "Exporting and importing partitioned tables with Data Pump.",
+            "Table and partition-level export/import strategies.",
+            "PARTITION_OPTIONS and metadata-only migration considerations.",
+            "Partition-level migration planning and validation.",
+            "Cross-version migration considerations between supported Oracle releases.",
+            "Transportable tablespace considerations and migration runbooks."
+          ],
+          "file": "track-07-oracle-partitioning/7-14-partitioning-with-data-pump-migration.md"
+        },
+        {
+          "id": "7.15-partitioning-partitioning-performance-tuning",
+          "number": "7.15",
+          "title": "Partitioning Performance Tuning",
+          "items": [
+            "Partition-key selection and partition size/count optimization.",
+            "Data skew analysis and workload distribution.",
+            "Partition-level statistics and incremental statistics concepts.",
+            "Parallel query and parallel DML considerations.",
+            "Partition-wise joins and execution-plan analysis.",
+            "Using AWR, ASH and SQL Monitor to investigate partition-related performance issues."
+          ],
+          "file": "track-07-oracle-partitioning/7-15-partitioning-performance-tuning.md"
+        },
+        {
+          "id": "7.16-partitioning-partitioning-in-rac-asm-exadata",
+          "number": "7.16",
+          "title": "Partitioning in RAC, ASM & Exadata",
+          "items": [
+            "Partitioned objects and workload behavior in Oracle RAC.",
+            "Parallel execution and global cache considerations.",
+            "ASM storage placement and capacity considerations.",
+            "Partitioning strategies for Exadata environments.",
+            "Partition pruning, storage indexes and Smart Scan interaction where applicable.",
+            "Enterprise design considerations for high availability and large-scale workloads."
+          ],
+          "file": "track-07-oracle-partitioning/7-16-partitioning-in-rac-asm-exadata.md"
+        },
+        {
+          "id": "7.17-partitioning-partitioning-troubleshooting-diagnostics",
+          "number": "7.17",
+          "title": "Partitioning Troubleshooting & Diagnostics",
+          "items": [
+            "Diagnosing ORA-14400, ORA-14074, ORA-14083, ORA-01502 and ORA-14257.",
+            "Investigating unusable indexes after partition maintenance.",
+            "Diagnosing missing partitions and failed partition operations.",
+            "Investigating ineffective partition pruning.",
+            "Using data dictionary views and diagnostic scripts.",
+            "Root-cause analysis, safe remediation and production incident documentation."
+          ],
+          "file": "track-07-oracle-partitioning/7-17-partitioning-troubleshooting-diagnostics.md"
+        },
+        {
+          "id": "7.18-partitioning-enterprise-partitioning-architecture-capstone",
+          "number": "7.18",
+          "title": "Enterprise Partitioning Architecture & Capstone",
+          "items": [
+            "Designing partition strategies for multi-terabyte and high-volume databases.",
+            "High-volume transaction table design and historical data management.",
+            "Monthly partition automation, retention and archival architecture.",
+            "Partition-exchange-based bulk loading and maintenance windows.",
+            "Partitioning migration and modernization strategy.",
+            "Capstone: design, implement, tune and troubleshoot an enterprise partitioned schema.",
+            "Track Capstone Deliverable",
+            "Design and implement a representative large-table partitioning strategy.",
+            "Demonstrate partition maintenance, index management, pruning and bulk-load operations.",
+            "Submit SQL scripts, execution-plan evidence, validation queries and an operational runbook."
+          ],
+          "file": "track-07-oracle-partitioning/7-18-enterprise-partitioning-architecture-capstone.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "08",
+      "title": "Data Movement, Migration & Database Cloning",
+      "topics": [
+        {
+          "id": "7.1-1-data-movement-oracle-data-pump",
+          "number": "8.1",
+          "title": "Data Movement & Oracle Data Pump",
+          "items": [
+            "Methods of moving data",
+            "Oracle Data Pump architecture and concepts",
+            "Export and import",
+            "Parameter file",
+            "Schema Remapping",
+            "Tablespace Remapping",
+            "Schema Level Migration",
+            "Table Levle Migration",
+            "Full Database migration, Between Environments (littel endian,Big Endian,CharacterSet Change)",
+            "Data Pump troubleshooting"
+          ],
+          "file": "track-07-data-movement-migration-database-cloning/7-1-1-data-movement-oracle-data-pump.md"
+        },
+        {
+          "id": "7.2-2-sql-loader-external-tables",
+          "number": "8.2",
+          "title": "SQL\\*Loader & External Tables",
+          "items": [
+            "SQL\\*Loader for loading data from non-Oracle databases or user files",
+            "External tables",
+            "Moving data through platform-independent files"
+          ],
+          "file": "track-07-data-movement-migration-database-cloning/7-2-2-sql-loader-external-tables.md"
+        },
+        {
+          "id": "7.3-3-database-duplication-cloning",
+          "number": "8.3",
+          "title": "Database Duplication & Cloning",
+          "items": [
+            "Database duplication concepts and purposes",
+            "RMAN DUPLICATE",
+            "Creating a duplicate database",
+            "Duplicating from a running instance",
+            "Database cloning scenarios",
+            "RMAN duplication hands-on practice"
+          ],
+          "file": "track-07-data-movement-migration-database-cloning/7-3-3-database-duplication-cloning.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "09",
+      "title": "Database Replication",
+      "topics": [],
+      "technologies": [
+        {
+          "number": "9.1",
+          "title": "Oracle Materialized Views (MViews)",
+          "topics": [
+            {
+              "id": "01-materialized-view-fundamentals-architecture",
+              "number": "01",
+              "title": "Materialized View Fundamentals & Architecture",
+              "items": [
+                "Materialized view concepts and business use cases.",
+                "View versus materialized view and summary-table alternatives.",
+                "Physical storage, master tables and materialized-view containers.",
+                "Refresh mechanisms, dependencies and staleness concepts.",
+                "OLTP versus OLAP use cases and design trade-offs.",
+                "Oracle 19c and 23ai documentation comparison and validation."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/01-materialized-view-fundamentals-architecture.md"
+            },
+            {
+              "id": "02-materialized-view-creation-administration",
+              "number": "02",
+              "title": "Materialized View Creation & Administration",
+              "items": [
+                "CREATE MATERIALIZED VIEW syntax and clauses.",
+                "BUILD IMMEDIATE and BUILD DEFERRED.",
+                "REFRESH clauses and ON COMMIT versus ON DEMAND.",
+                "ENABLE QUERY REWRITE and related configuration.",
+                "ALTER and DROP MATERIALIZED VIEW operations.",
+                "Dictionary views and scripts for MView inventory and status."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/02-materialized-view-creation-administration.md"
+            },
+            {
+              "id": "03-materialized-view-types-design",
+              "number": "03",
+              "title": "Materialized View Types & Design",
+              "items": [
+                "Read-only and updatable materialized views.",
+                "Primary-key and ROWID materialized views.",
+                "Aggregate and join materialized views.",
+                "Nested materialized views and dependency considerations.",
+                "Designing reporting and summary MViews.",
+                "Selecting appropriate MView structures for workload requirements."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/03-materialized-view-types-design.md"
+            },
+            {
+              "id": "04-materialized-view-logs",
+              "number": "04",
+              "title": "Materialized View Logs",
+              "items": [
+                "Materialized view log architecture and purpose.",
+                "CREATE MATERIALIZED VIEW LOG syntax.",
+                "WITH PRIMARY KEY, WITH ROWID and INCLUDING NEW VALUES.",
+                "SEQUENCE and filter-column considerations.",
+                "Log maintenance, space growth and monitoring.",
+                "Diagnosing missing, invalid or unsuitable MView logs."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/04-materialized-view-logs.md"
+            },
+            {
+              "id": "05-complete-refresh-architecture",
+              "number": "05",
+              "title": "Complete Refresh Architecture",
+              "items": [
+                "Complete refresh mechanism and execution flow.",
+                "REFRESH COMPLETE and DBMS_MVIEW.REFRESH.",
+                "Atomic and non-atomic refresh behavior.",
+                "Refresh locking, availability and resource considerations.",
+                "Complete refresh performance and operational limitations.",
+                "Troubleshooting failed complete refresh operations."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/05-complete-refresh-architecture.md"
+            },
+            {
+              "id": "06-fast-refresh-architecture",
+              "number": "06",
+              "title": "Fast Refresh Architecture",
+              "items": [
+                "Incremental refresh architecture and eligibility requirements.",
+                "Materialized view log requirements for fast refresh.",
+                "Aggregate and join fast refresh considerations.",
+                "FAST refresh method selection and restrictions.",
+                "DBMS_MVIEW.EXPLAIN_MVIEW and capability analysis.",
+                "Diagnosing fast-refresh failures and validating refresh results."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/06-fast-refresh-architecture.md"
+            },
+            {
+              "id": "07-force-refresh-refresh-optimization",
+              "number": "07",
+              "title": "Force Refresh & Refresh Optimization",
+              "items": [
+                "FORCE refresh behavior and method selection.",
+                "FAST versus COMPLETE refresh decision-making.",
+                "Refresh optimization and execution behavior.",
+                "Atomic refresh considerations and operational trade-offs.",
+                "Refresh workload management and resource planning.",
+                "Production refresh strategy design."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/07-force-refresh-refresh-optimization.md"
+            },
+            {
+              "id": "08-refresh-modes-groups-scheduling",
+              "number": "08",
+              "title": "Refresh Modes, Groups & Scheduling",
+              "items": [
+                "ON COMMIT and ON DEMAND refresh behavior.",
+                "DBMS_REFRESH and refresh-group concepts.",
+                "Grouping related MViews and synchronization considerations.",
+                "DBMS_SCHEDULER integration and refresh scheduling.",
+                "Refresh dependencies, intervals and monitoring.",
+                "Diagnosing scheduled refresh and job failures."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/08-refresh-modes-groups-scheduling.md"
+            },
+            {
+              "id": "09-query-rewrite-architecture",
+              "number": "09",
+              "title": "Query Rewrite Architecture",
+              "items": [
+                "Query rewrite architecture and optimizer interaction.",
+                "ENABLE QUERY REWRITE and QUERY_REWRITE_ENABLED.",
+                "QUERY_REWRITE_INTEGRITY and integrity modes.",
+                "Cost-based query rewrite and rewrite eligibility.",
+                "EXPLAIN_REWRITE and execution-plan verification.",
+                "Diagnosing why a query does or does not rewrite to an MView."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/09-query-rewrite-architecture.md"
+            },
+            {
+              "id": "10-materialized-view-performance-tuning",
+              "number": "10",
+              "title": "Materialized View Performance Tuning",
+              "items": [
+                "Refresh performance measurement and analysis.",
+                "Parallel refresh and resource management.",
+                "Indexing materialized views for reporting workloads.",
+                "Statistics gathering and optimizer considerations.",
+                "Refresh contention, PGA and TEMP considerations.",
+                "Using execution plans, AWR and ASH to investigate performance."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/10-materialized-view-performance-tuning.md"
+            },
+            {
+              "id": "11-partitioning-partition-change-tracking",
+              "number": "11",
+              "title": "Partitioning & Partition Change Tracking",
+              "items": [
+                "Partitioned master tables and partitioned MViews.",
+                "Partition Change Tracking (PCT) concepts.",
+                "PCT refresh eligibility and requirements.",
+                "Partition maintenance interactions and refresh behavior.",
+                "Partition pruning and incremental refresh considerations.",
+                "Designing large data-warehouse scenarios using partitioning and MViews."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/11-partitioning-partition-change-tracking.md"
+            },
+            {
+              "id": "12-materialized-views-in-data-warehousing",
+              "number": "12",
+              "title": "Materialized Views in Data Warehousing",
+              "items": [
+                "Summary management and aggregate MViews.",
+                "Fact tables, dimension tables and star-schema context.",
+                "Nested MViews and hierarchical summaries.",
+                "ETL integration and data-loading dependencies.",
+                "Data-warehouse refresh architecture and scheduling.",
+                "Reporting performance and summary-design trade-offs."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/12-materialized-views-in-data-warehousing.md"
+            },
+            {
+              "id": "13-materialized-view-dependencies-administration",
+              "number": "13",
+              "title": "Materialized View Dependencies & Administration",
+              "items": [
+                "MView dependency tracking and master-table changes.",
+                "DDL impacts, invalidation and revalidation considerations.",
+                "Staleness tracking and refresh-state interpretation.",
+                "DBA_MVIEWS and DBA_MVIEW_DETAIL_RELATIONS.",
+                "DBA_MVIEW_LOGS and relevant diagnostic dictionary views.",
+                "Administrative scripts for inventory, status and dependency reporting."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/13-materialized-view-dependencies-administration.md"
+            },
+            {
+              "id": "14-troubleshooting-diagnostic-framework",
+              "number": "14",
+              "title": "Troubleshooting & Diagnostic Framework",
+              "items": [
+                "Diagnosing ORA-12008, ORA-12004, ORA-12034 and ORA-12052.",
+                "Investigating ORA-32314 and ORA-32315 where applicable.",
+                "Fast-refresh and complete-refresh failure analysis.",
+                "Refresh job failures and MView log inconsistencies.",
+                "Query rewrite failures and diagnostic procedures.",
+                "Root-cause analysis, corrective action and post-fix validation."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/14-troubleshooting-diagnostic-framework.md"
+            },
+            {
+              "id": "15-enterprise-mview-architecture-capstone",
+              "number": "15",
+              "title": "Enterprise MView Architecture & Capstone",
+              "items": [
+                "Designing MViews for large reporting and analytical workloads.",
+                "Multi-level summary MViews and refresh dependency design.",
+                "Daily, weekly and monthly refresh strategies.",
+                "Refresh windows and handling high volumes of changed rows.",
+                "Refresh performance optimization, monitoring and recovery.",
+                "Capstone: design, implement, tune and troubleshoot an enterprise reporting MView solution.",
+                "Track Capstone Deliverable",
+                "Build representative master tables, materialized-view logs and join/aggregate MViews.",
+                "Demonstrate and compare refresh methods, query rewrite and performance diagnostics.",
+                "Submit SQL scripts, refresh evidence, diagnostic outputs and a production design note."
+              ],
+              "file": "track-08-database-replication/8.1-oracle-materialized-views-mviews/15-enterprise-mview-architecture-capstone.md"
+            }
+          ]
+        },
+        {
+          "number": "9.2",
+          "title": "Oracle GoldenGate",
+          "topics": [
+            {
+              "id": "topic-1-fundamentals-architecture",
+              "number": "",
+              "title": "Fundamentals & Architecture",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-1-fundamentals-architecture.md"
+            },
+            {
+              "id": "topic-2-installation-environment-setup",
+              "number": "",
+              "title": "Installation & Environment Setup",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-2-installation-environment-setup.md"
+            },
+            {
+              "id": "topic-3-manager-administration",
+              "number": "",
+              "title": "Manager Administration",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-3-manager-administration.md"
+            },
+            {
+              "id": "topic-4-initial-data-load",
+              "number": "",
+              "title": "Initial Data Load",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-4-initial-data-load.md"
+            },
+            {
+              "id": "topic-5-online-change-synchronization",
+              "number": "",
+              "title": "Online Change Synchronization",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-5-online-change-synchronization.md"
+            },
+            {
+              "id": "topic-6-parameter-files-commands",
+              "number": "",
+              "title": "Parameter Files & Commands",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-6-parameter-files-commands.md"
+            },
+            {
+              "id": "topic-7-filtering-mapping-transformation",
+              "number": "",
+              "title": "Filtering, Mapping & Transformation",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-7-filtering-mapping-transformation.md"
+            },
+            {
+              "id": "topic-8-ddl-replication",
+              "number": "",
+              "title": "DDL Replication",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-8-ddl-replication.md"
+            },
+            {
+              "id": "topic-9-integrated-classic-capture",
+              "number": "",
+              "title": "Integrated & Classic Capture",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-9-integrated-classic-capture.md"
+            },
+            {
+              "id": "topic-10-monitoring-troubleshooting",
+              "number": "",
+              "title": "Monitoring & Troubleshooting",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-10-monitoring-troubleshooting.md"
+            },
+            {
+              "id": "topic-11-performance-tuning",
+              "number": "",
+              "title": "Performance Tuning",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-11-performance-tuning.md"
+            },
+            {
+              "id": "topic-12-security-wallet-logdump",
+              "number": "",
+              "title": "Security, Wallet & Logdump",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-12-security-wallet-logdump.md"
+            },
+            {
+              "id": "topic-13-rac-high-availability",
+              "number": "",
+              "title": "RAC & High Availability",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-13-rac-high-availability.md"
+            },
+            {
+              "id": "topic-14-migration-upgrade-version-transition",
+              "number": "",
+              "title": "Migration, Upgrade & Version Transition",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-14-migration-upgrade-version-transition.md"
+            },
+            {
+              "id": "topic-15-bidirectional-active-active-replication",
+              "number": "",
+              "title": "Bidirectional / Active-Active Replication",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-15-bidirectional-active-active-replication.md"
+            },
+            {
+              "id": "topic-16-advanced-topologies-enterprise-use-cases",
+              "number": "",
+              "title": "Advanced Topologies & Enterprise Use Cases",
+              "items": [],
+              "file": "track-08-database-replication/8.2-oracle-goldengate/topic-16-advanced-topologies-enterprise-use-cases.md"
+            }
+          ]
+        },
+        {
+          "number": "9.3",
+          "title": "Oracle SharePlex",
+          "topics": [
+            {
+              "id": "topic-1-fundamentals-architecture",
+              "number": "",
+              "title": "Fundamentals & Architecture",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-1-fundamentals-architecture.md"
+            },
+            {
+              "id": "topic-2-installation-environment",
+              "number": "",
+              "title": "Installation & Environment",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-2-installation-environment.md"
+            },
+            {
+              "id": "topic-3-administration",
+              "number": "",
+              "title": "Administration",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-3-administration.md"
+            },
+            {
+              "id": "topic-4-replication-configuration",
+              "number": "",
+              "title": "Replication-configuration",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-4-replication-configuration.md"
+            },
+            {
+              "id": "topic-5-replication-processes",
+              "number": "",
+              "title": "Replication-processes",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-5-replication-processes.md"
+            },
+            {
+              "id": "topic-6-initial-load-synchronization",
+              "number": "",
+              "title": "Initial-load-synchronization",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-6-initial-load-synchronization.md"
+            },
+            {
+              "id": "topic-7-dml-transformation",
+              "number": "",
+              "title": "DML-transformation",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-7-dml-transformation.md"
+            },
+            {
+              "id": "topic-8-ddl-replication",
+              "number": "",
+              "title": "DDL-replication",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-8-ddl-replication.md"
+            },
+            {
+              "id": "topic-9-add-table-in-replication",
+              "number": "",
+              "title": "Add table in replication",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-9-add-table-in-replication.md"
+            },
+            {
+              "id": "topic-10-add-new-schema-in-existing-replication",
+              "number": "",
+              "title": "Add New Schema in existing Replication",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-10-add-new-schema-in-existing-replication.md"
+            },
+            {
+              "id": "topic-11-replication-topologies",
+              "number": "",
+              "title": "Replication-topologies",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-11-replication-topologies.md"
+            },
+            {
+              "id": "topic-12-named-queues",
+              "number": "",
+              "title": "Named-queues",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-12-named-queues.md"
+            },
+            {
+              "id": "topic-13-conflict-resolution",
+              "number": "",
+              "title": "Conflict-resolution",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-13-conflict-resolution.md"
+            },
+            {
+              "id": "topic-14-rac-high-availability",
+              "number": "",
+              "title": "RAC-high-availability",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-14-rac-high-availability.md"
+            },
+            {
+              "id": "topic-15-multitenant-pdb",
+              "number": "",
+              "title": "Multitenant-pdb",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-15-multitenant-pdb.md"
+            },
+            {
+              "id": "topic-16-tde-security",
+              "number": "",
+              "title": "Tde-security",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-16-tde-security.md"
+            },
+            {
+              "id": "topic-17-monitoring-troubleshooting",
+              "number": "",
+              "title": "Monitoring-troubleshooting",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-17-monitoring-troubleshooting.md"
+            },
+            {
+              "id": "topic-18-performance-tuning",
+              "number": "",
+              "title": "Performance-tuning",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-18-performance-tuning.md"
+            },
+            {
+              "id": "topic-19-heterogeneous-replication",
+              "number": "",
+              "title": "Heterogeneous-replication",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-19-heterogeneous-replication.md"
+            },
+            {
+              "id": "topic-20-enterprise-capstone",
+              "number": "",
+              "title": "Enterprise-capstone",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-20-enterprise-capstone.md"
+            },
+            {
+              "id": "topic-21-investigate-out-of-sync",
+              "number": "",
+              "title": "Investigate out of Sync",
+              "items": [],
+              "file": "track-08-database-replication/8.3-oracle-shareplex/topic-21-investigate-out-of-sync.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "10",
+      "title": "Backup, Recovery, RMAN & Flashback",
+      "topics": [
+        {
+          "id": "8.1-1-backup-recovery-fundamentals",
+          "number": "8.1",
+          "title": "Backup & Recovery Fundamentals",
+          "items": [
+            "DBA responsibilities for backup and recovery",
+            "Database failure types",
+            "Backup and recovery strategy",
+            "Instance recovery",
+            "Complete and incomplete recovery",
+            "Recovery scenarios and decision-making"
+          ],
+          "file": "track-09-backup-recovery-rman-flashback/8-1-1-backup-recovery-fundamentals.md"
+        },
+        {
+          "id": "8.2-2-backup-recovery-configuration",
+          "number": "8.2",
+          "title": "Backup & Recovery Configuration",
+          "items": [
+            "Fast Recovery Area (FRA)",
+            "Control file multiplexing",
+            "Redo log multiplexing",
+            "ARCHIVELOG mode",
+            "Backup retention policy",
+            "RMAN backup optimization and CONFIGURE command",
+            "Archived redo log deletion policy"
+          ],
+          "file": "track-09-backup-recovery-rman-flashback/8-2-2-backup-recovery-configuration.md"
+        },
+        {
+          "id": "8.3-3-rman-architecture-configuration",
+          "number": "8.3",
+          "title": "RMAN Architecture & Configuration",
+          "items": [
+            "RMAN architecture and environment",
+            "RMAN command-line client",
+            "RMAN channels and repository",
+            "Media management",
+            "Recovery Catalog relationship",
+            "RMAN configuration practice"
+          ],
+          "file": "track-09-backup-recovery-rman-flashback/8-3-3-rman-architecture-configuration.md"
+        },
+        {
+          "id": "8.4-4-rman-backup-concepts-strategies",
+          "number": "8.4",
+          "title": "RMAN Backup Concepts & Strategies",
+          "items": [
+            "Consistent and inconsistent backups",
+            "Online backups and backup mode",
+            "Backup sets and image copies",
+            "Multiple backup copies",
+            "Control file and SPFILE autobackups",
+            "Incremental backups",
+            "RMAN retention policies"
+          ],
+          "file": "track-09-backup-recovery-rman-flashback/8-4-4-rman-backup-concepts-strategies.md"
+        },
+        {
+          "id": "8.5-5-database-backup-operations",
+          "number": "8.5",
+          "title": "Database Backup Operations",
+          "items": [
+            "RMAN backup workflow and output options",
+            "Backing up database files",
+            "CDB and PDB backups",
+            "Archived redo log backups",
+            "Incremental backup creation and updating",
+            "Backup validation and verification",
+            "Hands-on backup scenarios"
+          ],
+          "file": "track-09-backup-recovery-rman-flashback/8-5-5-database-backup-operations.md"
+        },
+        {
+          "id": "8.6-6-rman-recovery-catalog",
+          "number": "8.6",
+          "title": "RMAN Recovery Catalog",
+          "items": [
+            "Recovery Catalog architecture",
+            "Creating a Recovery Catalog",
+            "Registering databases",
+            "Maintaining and dropping the catalog",
+            "Stored RMAN scripts and script management"
+          ],
+          "file": "track-09-backup-recovery-rman-flashback/8-6-6-rman-recovery-catalog.md"
+        },
+        {
+          "id": "8.7-7-complete-database-recovery",
+          "number": "8.7",
+          "title": "Complete Database Recovery",
+          "items": [
+            "Identifying the need for recovery",
+            "RMAN recovery options",
+            "Data Recovery Advisor",
+            "Recovering datafiles",
+            "Complete database recovery",
+            "CDB recovery",
+            "Critical and non-critical datafile recovery",
+            "Media failure Recovery",
+            "Recovery validation"
+          ],
+          "file": "track-09-backup-recovery-rman-flashback/8-7-7-complete-database-recovery.md"
+        },
+        {
+          "id": "8.8-8-incomplete-recovery-point-in-time-recovery",
+          "number": "8.8",
+          "title": "Incomplete Recovery & Point-in-Time Recovery",
+          "items": [
+            "Incomplete recovery concepts and planning",
+            "Loss of redo logs",
+            "Loss of control files",
+            "Loss of database files / all files",
+            "RMAN incremental backup and recovery scenarios",
+            "Point-in-Time Recovery (PITR)",
+            "RMAN-based PITR practice",
+            "Restore Points",
+            "Guaranteed Restorepoints"
+          ],
+          "file": "track-09-backup-recovery-rman-flashback/8-8-8-incomplete-recovery-point-in-time-recovery.md"
+        },
+        {
+          "id": "8.9-9-flashback-technologies",
+          "number": "8.9",
+          "title": "Flashback Technologies",
+          "items": [
+            "Flashback technology overview and configuration",
+            "Flashback Query",
+            "Flashback Version Query",
+            "Flashback Transaction",
+            "Transaction Backout",
+            "Flashback Table",
+            "Recycle Bin",
+            "Flashback Data Archive",
+            "Restore form UNDO tablespace"
+          ],
+          "file": "track-09-backup-recovery-rman-flashback/8-9-9-flashback-technologies.md"
+        },
+        {
+          "id": "8.10-10-flashback-database",
+          "number": "8.10",
+          "title": "Flashback Database",
+          "items": [
+            "Flashback Database architecture and requirements",
+            "Configuring Flashback Database",
+            "Flashback Database operations",
+            "Database recovery scenarios",
+            "Oracle Data Guard & Disaster Recovery"
+          ],
+          "file": "track-09-backup-recovery-rman-flashback/8-10-10-flashback-database.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "11",
+      "title": "Oracle Data Guard & Disaster Recovery",
+      "topics": [
+        {
+          "id": "9.1-1-high-availability-disaster-recovery-data-guard-architecture",
+          "number": "9.1",
+          "title": "High Availability, Disaster Recovery & Data Guard Architecture",
+          "items": [
+            "High Availability and Disaster Recovery concepts",
+            "Data Guard overview and architecture",
+            "Primary and standby databases",
+            "Physical standby database",
+            "Data Guard components and services",
+            "Redo transport and redo apply",
+            "Data Guard roles and modes"
+          ],
+          "file": "track-10-oracle-data-guard-disaster-recovery/9-1-1-high-availability-disaster-recovery-data-guard-architecture.md"
+        },
+        {
+          "id": "9.2-2-data-guard-configuration",
+          "number": "9.2",
+          "title": "Data Guard Configuration",
+          "items": [
+            "Preparing the primary database",
+            "ARCHIVELOG mode and FORCE LOGGING",
+            "Standby redo logs",
+            "Creating a physical standby",
+            "RMAN-based standby creation",
+            "Configuring redo transport and redo apply",
+            "Verifying the Data Guard configuration"
+          ],
+          "file": "track-10-oracle-data-guard-disaster-recovery/9-2-2-data-guard-configuration.md"
+        },
+        {
+          "id": "9.3-3-data-guard-protection-modes",
+          "number": "9.3",
+          "title": "Data Guard Protection Modes",
+          "items": [
+            "Maximum Performance",
+            "Maximum Availability",
+            "Maximum Protection",
+            "Data protection considerations",
+            "Availability versus performance considerations",
+            "Configuring and monitoring protection modes"
+          ],
+          "file": "track-10-oracle-data-guard-disaster-recovery/9-3-3-data-guard-protection-modes.md"
+        },
+        {
+          "id": "9.4-4-data-guard-administration-monitoring",
+          "number": "9.4",
+          "title": "Data Guard Administration & Monitoring",
+          "items": [
+            "Managing primary and standby databases",
+            "Starting and stopping Data Guard",
+            "Redo transport and redo apply management",
+            "Monitoring transport and apply status",
+            "Gap detection and resolution",
+            "Data Guard views",
+            "Troubleshooting Data Guard"
+          ],
+          "file": "track-10-oracle-data-guard-disaster-recovery/9-4-4-data-guard-administration-monitoring.md"
+        },
+        {
+          "id": "9.5-5-switchover-failover-standby-modes",
+          "number": "9.5",
+          "title": "Switchover, Failover & Standby Modes",
+          "items": [
+            "Planned role transitions and switchover",
+            "Failover and unplanned database failure",
+            "Performing failover",
+            "Reinstate database",
+            "Validating database roles",
+            "Post-role-transition activities",
+            "Snapshot standby configuration",
+            "Switchover and switchback between snapshot and physical standby",
+            "Monitoring snapshot standby databases"
+          ],
+          "file": "track-10-oracle-data-guard-disaster-recovery/9-5-5-switchover-failover-standby-modes.md"
+        },
+        {
+          "id": "9.6-6-data-guard-broker-dgmgrl",
+          "number": "9.6",
+          "title": "Data Guard Broker & DGMGRL",
+          "items": [
+            "Data Guard Broker architecture",
+            "Broker configuration",
+            "DGMGRL",
+            "Creating a broker configuration and adding databases",
+            "Managing database properties",
+            "Monitoring with Broker",
+            "Switchover and failover using Broker",
+            "Broker troubleshooting",
+            "Grid Infrastructure & Clusterware"
+          ],
+          "file": "track-10-oracle-data-guard-disaster-recovery/9-6-6-data-guard-broker-dgmgrl.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "12",
+      "title": "Grid Infrastructure & Clusterware",
+      "topics": [
+        {
+          "id": "10.1-1-cluster-grid-infrastructure-fundamentals",
+          "number": "10.1",
+          "title": "Cluster & Grid Infrastructure Fundamentals",
+          "items": [
+            "Principles and purpose of clusters",
+            "Cluster architecture and hardware considerations",
+            "Grid Infrastructure overview",
+            "Grid Plug and Play",
+            "Oracle Clusterware architecture and components",
+            "Clusterware processes and startup sequence"
+          ],
+          "file": "track-11-grid-infrastructure-clusterware/10-1-1-cluster-grid-infrastructure-fundamentals.md"
+        },
+        {
+          "id": "10.2-2-cluster-networking-architecture",
+          "number": "10.2",
+          "title": "Cluster Networking Architecture",
+          "items": [
+            "VIP architecture and failover",
+            "SCAN name, SCAN VIPs and SCAN listeners",
+            "GNS concepts",
+            "Network settings and cluster communication"
+          ],
+          "file": "track-11-grid-infrastructure-clusterware/10-2-2-cluster-networking-architecture.md"
+        },
+        {
+          "id": "10.3-3-grid-infrastructure-preinstallation-installation",
+          "number": "10.3",
+          "title": "Grid Infrastructure Preinstallation & Installation",
+          "items": [
+            "Preinstallation tasks",
+            "Grid Infrastructure installation",
+            "Image-based installation",
+            "Cluster configuration",
+            "Installation verification",
+            "ASM disk-group integration",
+            "Post-installation verification"
+          ],
+          "file": "track-11-grid-infrastructure-clusterware/10-3-3-grid-infrastructure-preinstallation-installation.md"
+        },
+        {
+          "id": "10.4-4-clusterware-administration-resource-management",
+          "number": "10.4",
+          "title": "Clusterware Administration & Resource Management",
+          "items": [
+            "Cluster startup and shutdown",
+            "Cluster resource management",
+            "Traditional Clusterware management",
+            "Network settings",
+            "What-if command evaluation",
+            "VIP failover",
+            "ASM high availability"
+          ],
+          "file": "track-11-grid-infrastructure-clusterware/10-4-4-clusterware-administration-resource-management.md"
+        },
+        {
+          "id": "10.5-5-oracle-cluster-registry-ocr",
+          "number": "10.5",
+          "title": "Oracle Cluster Registry (OCR)",
+          "items": [
+            "OCR architecture and administration",
+            "OCR backup",
+            "OCR recovery",
+            "OCR troubleshooting"
+          ],
+          "file": "track-11-grid-infrastructure-clusterware/10-5-5-oracle-cluster-registry-ocr.md"
+        },
+        {
+          "id": "10.6-6-flex-clusters",
+          "number": "10.6",
+          "title": "Flex Clusters",
+          "items": [
+            "Flex Cluster architecture and components",
+            "Hub and Leaf concepts",
+            "Node failure in Flex Clusters",
+            "Flex Cluster administration"
+          ],
+          "file": "track-11-grid-infrastructure-clusterware/10-6-6-flex-clusters.md"
+        },
+        {
+          "id": "10.7-7-clusterware-troubleshooting-diagnostics",
+          "number": "10.7",
+          "title": "Clusterware Troubleshooting & Diagnostics",
+          "items": [
+            "Locating Clusterware logs",
+            "Diagnostic collection",
+            "diagcollection.pl",
+            "Resource debugging",
+            "Component-level debugging",
+            "Java-based tool tracing",
+            "OCR troubleshooting",
+            "Clusterware troubleshooting scenarios",
+            "Automatic Storage Management (ASM)"
+          ],
+          "file": "track-11-grid-infrastructure-clusterware/10-7-7-clusterware-troubleshooting-diagnostics.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "13",
+      "title": "Automatic Storage Management (ASM)",
+      "topics": [
+        {
+          "id": "11.1-1-asm-architecture-components",
+          "number": "11.1",
+          "title": "ASM Architecture & Components",
+          "items": [
+            "Automatic Storage Management architecture",
+            "ASM components",
+            "ASM instance architecture",
+            "ASM processes",
+            "ASM instances and initialization parameters"
+          ],
+          "file": "track-12-automatic-storage-management-asm/11-1-1-asm-architecture-components.md"
+        },
+        {
+          "id": "11.2-2-asm-instance-administration-monitoring",
+          "number": "11.2",
+          "title": "ASM Instance Administration & Monitoring",
+          "items": [
+            "Managing ASM instances and associated processes",
+            "ASM initialization parameters",
+            "ASM monitoring",
+            "ASM administration and troubleshooting"
+          ],
+          "file": "track-12-automatic-storage-management-asm/11-2-2-asm-instance-administration-monitoring.md"
+        },
+        {
+          "id": "11.3-3-asm-disk-group-administration",
+          "number": "11.3",
+          "title": "ASM Disk Group Administration",
+          "items": [
+            "Creating and deleting ASM disk groups",
+            "Disk-group attributes",
+            "Failure groups",
+            "Disk maintenance",
+            "Disk-group rebalancing",
+            "ASM storage management"
+          ],
+          "file": "track-12-automatic-storage-management-asm/11-3-3-asm-disk-group-administration.md"
+        },
+        {
+          "id": "11.4-4-flex-asm",
+          "number": "11.4",
+          "title": "Flex ASM",
+          "items": [
+            "Flex ASM architecture and components",
+            "ASM client connectivity",
+            "Installing and configuring Flex ASM",
+            "Administering Flex ASM",
+            "Flex ASM high availability"
+          ],
+          "file": "track-12-automatic-storage-management-asm/11-4-4-flex-asm.md"
+        },
+        {
+          "id": "11.5-5-asm-performance-scalability",
+          "number": "11.5",
+          "title": "ASM Performance & Scalability",
+          "items": [
+            "ASM performance considerations",
+            "Allocation Unit (AU) size",
+            "ASM allocation unit and extent size",
+            "Storage scalability",
+            "ASM monitoring and troubleshooting",
+            "Oracle RAC Administration & High Availability"
+          ],
+          "file": "track-12-automatic-storage-management-asm/11-5-5-asm-performance-scalability.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "14",
+      "title": "Oracle RAC Administration & High Availability",
+      "topics": [
+        {
+          "id": "12.1-1-oracle-rac-architecture-cache-fusion",
+          "number": "12.1",
+          "title": "Oracle RAC Architecture & Cache Fusion",
+          "items": [
+            "Oracle RAC overview, benefits and architecture",
+            "RAC instance architecture",
+            "Global resources",
+            "Global Resource Directory (GRD)",
+            "Global Cache Coordination",
+            "Cache Fusion",
+            "RAC interconnect"
+          ],
+          "file": "track-13-oracle-rac-administration-high-availability/12-1-1-oracle-rac-architecture-cache-fusion.md"
+        },
+        {
+          "id": "12.2-2-global-resource-management",
+          "number": "12.2",
+          "title": "Global Resource Management",
+          "items": [
+            "Global concurrency control",
+            "Global enqueues",
+            "Instance locks",
+            "Global buffer cache management",
+            "RAC global resource access coordination",
+            "RAC resource coordination"
+          ],
+          "file": "track-13-oracle-rac-administration-high-availability/12-2-2-global-resource-management.md"
+        },
+        {
+          "id": "12.3-3-rac-installation-configuration",
+          "number": "12.3",
+          "title": "RAC Installation & Configuration",
+          "items": [
+            "RAC installation prerequisites",
+            "Oracle database software installation",
+            "Creating a cluster database",
+            "Post-database-creation tasks",
+            "RAC configuration verification",
+            "Converting a single-instance database to RAC"
+          ],
+          "file": "track-13-oracle-rac-administration-high-availability/12-3-3-rac-installation-configuration.md"
+        },
+        {
+          "id": "12.4-4-rac-database-instance-administration",
+          "number": "12.4",
+          "title": "RAC Database & Instance Administration",
+          "items": [
+            "RAC database and instance management",
+            "Starting and stopping RAC databases and instances",
+            "RAC initialization parameters",
+            "Redo log files and redo threads in RAC",
+            "Undo tablespaces in RAC",
+            "Local temporary tablespaces",
+            "Enterprise Manager Cluster Database pages",
+            "RAC administration practice"
+          ],
+          "file": "track-13-oracle-rac-administration-high-availability/12-4-4-rac-database-instance-administration.md"
+        },
+        {
+          "id": "12.5-5-rac-backup-recovery",
+          "number": "12.5",
+          "title": "RAC Backup & Recovery",
+          "items": [
+            "ARCHIVELOG mode in RAC",
+            "Fast Recovery Area in RAC",
+            "RMAN for RAC",
+            "RAC backup strategy",
+            "RAC recovery considerations and practice"
+          ],
+          "file": "track-13-oracle-rac-administration-high-availability/12-5-5-rac-backup-recovery.md"
+        },
+        {
+          "id": "12.6-6-rac-services-workload-management",
+          "number": "12.6",
+          "title": "RAC Services & Workload Management",
+          "items": [
+            "RAC services and service creation",
+            "Service placement and management",
+            "Services with client applications",
+            "Services with Database Resource Manager",
+            "Services with Scheduler",
+            "PDB services",
+            "Service aggregation and tracing"
+          ],
+          "file": "track-13-oracle-rac-administration-high-availability/12-6-6-rac-services-workload-management.md"
+        },
+        {
+          "id": "12.7-7-rac-connection-application-high-availability",
+          "number": "12.7",
+          "title": "RAC Connection & Application High Availability",
+          "items": [
+            "Client-side connect-time load balancing",
+            "Client-side connect-time failover",
+            "Server-side connect-time load balancing",
+            "Load Balancing Advisory",
+            "Fast Application Notification (FAN)",
+            "Oracle Notification Service (ONS)",
+            "Transparent Application Failover (TAF)",
+            "Transaction Guard",
+            "Application Continuity",
+            "Application connectivity scenarios"
+          ],
+          "file": "track-13-oracle-rac-administration-high-availability/12-7-7-rac-connection-application-high-availability.md"
+        },
+        {
+          "id": "12.8-8-oracle-rac-one-node",
+          "number": "12.8",
+          "title": "Oracle RAC One Node",
+          "items": [
+            "Online database relocation",
+            "Adding a RAC One Node database to an existing cluster",
+            "Converting RAC One Node to RAC",
+            "Using DBCA to convert a single-instance database to RAC One Node",
+            "Oracle Patching, Upgrade & Lifecycle Management"
+          ],
+          "file": "track-13-oracle-rac-administration-high-availability/12-8-8-oracle-rac-one-node.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "15",
+      "title": "Oracle Patching, Upgrade & Lifecycle Management",
+      "topics": [
+        {
+          "id": "13.1-1-oracle-patch-upgrade-fundamentals",
+          "number": "13.1",
+          "title": "Oracle Patch & Upgrade Fundamentals",
+          "items": [
+            "Types of Oracle patches and upgrades",
+            "Patch planning",
+            "Rolling patches and rolling upgrades",
+            "Comparing software versions with the active version",
+            "Test-system planning"
+          ],
+          "file": "track-14-oracle-patching-upgrade-lifecycle-management/13-1-1-oracle-patch-upgrade-fundamentals.md"
+        },
+        {
+          "id": "13.2-2-grid-infrastructure-patching-upgrade",
+          "number": "13.2",
+          "title": "Grid Infrastructure Patching & Upgrade",
+          "items": [
+            "Grid Infrastructure patching",
+            "OPatch",
+            "Image-based and supported patch workflows as covered by the source",
+            "curriculum",
+            "Grid Infrastructure upgrade practice",
+            "Clusterware upgrade scenarios"
+          ],
+          "file": "track-14-oracle-patching-upgrade-lifecycle-management/13-2-2-grid-infrastructure-patching-upgrade.md"
+        },
+        {
+          "id": "13.3-3-oracle-rac-database-patching",
+          "number": "13.3",
+          "title": "Oracle RAC & Database Patching",
+          "items": [
+            "Oracle RAC patch types",
+            "Oracle Universal Installer (OUI)",
+            "OPatch",
+            "RAC patching concepts",
+            "Rolling patches and rolling upgrades",
+            "Database patching and upgrade practice"
+          ],
+          "file": "track-14-oracle-patching-upgrade-lifecycle-management/13-3-3-oracle-rac-database-patching.md"
+        },
+        {
+          "id": "13.4-4-exadata-patching-support-lifecycle",
+          "number": "13.4",
+          "title": "Exadata Patching & Support Lifecycle",
+          "items": [
+            "Exadata patching",
+            "Software maintenance",
+            "Patch planning",
+            "Test systems",
+            "Auto Service Request (ASR)",
+            "Automated support ecosystem",
+            "ORACLE ENTERPRISE MANAGER (OEM)"
+          ],
+          "file": "track-14-oracle-patching-upgrade-lifecycle-management/13-4-4-exadata-patching-support-lifecycle.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "16",
+      "title": "Oracle Enterprise Manager (OEM)",
+      "topics": [
+        {
+          "id": "01-oem-fundamentals-enterprise-architecture",
+          "number": "01",
+          "title": "OEM Fundamentals & Enterprise Architecture",
+          "items": [
+            "Oracle Enterprise Manager Cloud Control purpose, capabilities and architecture.",
+            "OMS, Management Repository (OMR) and Management Agent roles.",
+            "WebLogic components and management-service communication flows.",
+            "Agent-to-OMS communication, secure channels and target relationships.",
+            "OEM architecture diagrams and deployment patterns.",
+            "OEM release, database-target compatibility and certification concepts."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/01-oem-fundamentals-enterprise-architecture.md"
+        },
+        {
+          "id": "02-oem-installation-configuration",
+          "number": "02",
+          "title": "OEM Installation & Configuration",
+          "items": [
+            "Installation prerequisites, operating-system requirements and sizing.",
+            "Repository database preparation and installation-user requirements.",
+            "OMS installation workflow and configuration assistant.",
+            "Software Library configuration and initial OEM setup.",
+            "Installation logs, prerequisite checks and failure diagnosis.",
+            "Upgrade planning and environment-readiness validation."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/02-oem-installation-configuration.md"
+        },
+        {
+          "id": "03-management-repository-administration",
+          "number": "03",
+          "title": "Management Repository Administration",
+          "items": [
+            "Repository architecture, schemas and key repository components.",
+            "Repository tablespace and growth management.",
+            "Repository statistics and performance monitoring.",
+            "Repository housekeeping and management considerations.",
+            "Repository backup and recovery planning.",
+            "Diagnosing repository capacity and performance problems."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/03-management-repository-administration.md"
+        },
+        {
+          "id": "04-oms-administration-weblogic",
+          "number": "04",
+          "title": "OMS Administration & WebLogic",
+          "items": [
+            "OMS startup, shutdown and status administration.",
+            "EMCTL commands and OMS configuration management.",
+            "WebLogic Server administration concepts relevant to OEM.",
+            "OMS logs, trace files and diagnostic workflow.",
+            "OMS performance monitoring and capacity considerations.",
+            "Multiple OMS instances and high-availability architecture."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/04-oms-administration-weblogic.md"
+        },
+        {
+          "id": "05-management-agent-administration",
+          "number": "05",
+          "title": "Management Agent Administration",
+          "items": [
+            "Agent architecture, deployment methods and prerequisites.",
+            "Interactive and silent agent deployment.",
+            "Agent registration, secure communication and upload flow.",
+            "Agent startup, shutdown, status and resynchronization.",
+            "Agent patching, upgrade and lifecycle management.",
+            "Agent log analysis and communication troubleshooting."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/05-management-agent-administration.md"
+        },
+        {
+          "id": "06-target-discovery-configuration",
+          "number": "06",
+          "title": "Target Discovery & Configuration",
+          "items": [
+            "Discovering Oracle database and RAC targets.",
+            "Discovering ASM, listeners and host targets.",
+            "Manual target addition and target configuration.",
+            "Target properties, monitoring credentials and preferred credentials.",
+            "Target relationships, status and availability validation.",
+            "Discovery troubleshooting and target synchronization."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/06-target-discovery-configuration.md"
+        },
+        {
+          "id": "07-database-rac-asm-host-monitoring",
+          "number": "07",
+          "title": "Database, RAC, ASM & Host Monitoring",
+          "items": [
+            "Database availability and status monitoring.",
+            "Tablespace, datafile, FRA and space-usage monitoring.",
+            "ASM disk group and storage monitoring.",
+            "RAC instance, service and cluster monitoring.",
+            "Listener, host CPU, memory and filesystem monitoring.",
+            "Blocking sessions, database growth, backups and Data Guard monitoring."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/07-database-rac-asm-host-monitoring.md"
+        },
+        {
+          "id": "08-metrics-thresholds-monitoring-templates",
+          "number": "08",
+          "title": "Metrics, Thresholds & Monitoring Templates",
+          "items": [
+            "Metric collection architecture and collection schedules.",
+            "Warning and critical thresholds and their operational meaning.",
+            "Metric extensions and custom monitoring metrics.",
+            "Monitoring templates and template deployment.",
+            "Threshold tuning, alert noise reduction and standardization.",
+            "Validating metric collection and troubleshooting missing metrics."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/08-metrics-thresholds-monitoring-templates.md"
+        },
+        {
+          "id": "09-incident-event-problem-management",
+          "number": "09",
+          "title": "Incident, Event & Problem Management",
+          "items": [
+            "Event and incident lifecycle in OEM.",
+            "Incident rules, event handling and incident correlation.",
+            "Problem identification, grouping and prioritization.",
+            "Incident suppression, escalation and acknowledgment.",
+            "Event history, incident analysis and operational workflows.",
+            "Designing repeatable incident response procedures."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/09-incident-event-problem-management.md"
+        },
+        {
+          "id": "10-performance-monitoring-diagnostics",
+          "number": "10",
+          "title": "Performance Monitoring & Diagnostics",
+          "items": [
+            "Database performance pages and Performance Hub.",
+            "ASH and AWR analytics and interpretation.",
+            "Wait-event analysis and bottleneck identification.",
+            "CPU, memory and I/O performance monitoring.",
+            "SQL monitoring and top SQL identification.",
+            "RAC performance analysis and baseline comparison."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/10-performance-monitoring-diagnostics.md"
+        },
+        {
+          "id": "11-sql-tuning-database-performance-analysis",
+          "number": "11",
+          "title": "SQL Tuning & Database Performance Analysis",
+          "items": [
+            "SQL Monitoring and execution monitoring workflows.",
+            "SQL Tuning Advisor and SQL Access Advisor capabilities.",
+            "Execution-plan analysis and plan comparison.",
+            "SQL performance regression identification.",
+            "SQL Plan Management concepts and OEM workflows.",
+            "Turning OEM findings into validated tuning actions."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/11-sql-tuning-database-performance-analysis.md"
+        },
+        {
+          "id": "12-jobs-blackouts-automation",
+          "number": "12",
+          "title": "Jobs, Blackouts & Automation",
+          "items": [
+            "OEM job system and job lifecycle.",
+            "SQL execution and operating-system command jobs.",
+            "Named credentials, preferred credentials and job security.",
+            "Job libraries, scheduling and reusable job definitions.",
+            "Job failure diagnosis and execution-output review.",
+            "Blackout configuration, maintenance windows and monitoring suppression."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/12-jobs-blackouts-automation.md"
+        },
+        {
+          "id": "13-notifications-incident-rule-sets",
+          "number": "13",
+          "title": "Notifications & Incident Rule Sets",
+          "items": [
+            "Notification methods and email configuration concepts.",
+            "Incident rule sets and rule conditions.",
+            "Notification schedules and delivery preferences.",
+            "Escalation policies and event-driven notifications.",
+            "Testing notification workflows and delivery troubleshooting.",
+            "Operational standards for actionable alerts."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/13-notifications-incident-rule-sets.md"
+        },
+        {
+          "id": "14-oem-security-credentials-access-control",
+          "number": "14",
+          "title": "OEM Security, Credentials & Access Control",
+          "items": [
+            "OEM administrator accounts, roles and privileges.",
+            "Named credentials and preferred credentials.",
+            "Authentication and access restrictions.",
+            "Credential storage and least-privilege practices.",
+            "Auditing and security administration.",
+            "Reviewing access and credential-management risks."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/14-oem-security-credentials-access-control.md"
+        },
+        {
+          "id": "15-oem-backup-recovery-patching-troubleshooting",
+          "number": "15",
+          "title": "OEM Backup, Recovery, Patching & Troubleshooting",
+          "items": [
+            "OMS and repository backup strategy.",
+            "Repository recovery and OMS recovery planning.",
+            "Agent recovery and redeployment considerations.",
+            "OEM, OMS and agent patching workflows.",
+            "OMS and agent log analysis.",
+            "EMCLI administration and automation fundamentals.",
+            "Common OEM failures, diagnostic sequence and recovery validation."
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/15-oem-backup-recovery-patching-troubleshooting.md"
+        },
+        {
+          "id": "16-enterprise-oem-architecture-production-capstone",
+          "number": "16",
+          "title": "Enterprise OEM Architecture & Production Capstone",
+          "items": [
+            "Designing monitoring for a fleet of 100 or more databases.",
+            "Centralized monitoring and multi-OMS architecture.",
+            "Monitoring RAC, ASM, Data Guard and mixed database estates.",
+            "Database fleet monitoring standards and template governance.",
+            "OEM capacity planning, repository growth and alert management.",
+            "Capstone: design, deploy, monitor and troubleshoot an enterprise OEM environment.",
+            "Track Capstone Deliverable",
+            "Design and deploy an OEM environment appropriate for a supported lab topology.",
+            "Onboard database targets, configure monitoring, alerts, jobs and incident workflows.",
+            "Submit architecture diagrams, configuration evidence, troubleshooting notes and an operations runbook.",
+            "Oracle Exadata Administration & Architecture"
+          ],
+          "file": "track-15-oracle-enterprise-manager-oem/16-enterprise-oem-architecture-production-capstone.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "17",
+      "title": "Oracle Exadata Administration & Architecture",
+      "topics": [
+        {
+          "id": "14.1-1-exadata-database-machine-overview",
+          "number": "14.1",
+          "title": "Exadata Database Machine Overview",
+          "items": [
+            "Exadata Database Machine architecture",
+            "Database Servers and Storage Servers",
+            "Exadata X8M hardware",
+            "X8M-2 and X8M-8 configurations",
+            "Exadata Database Machine configurations",
+            "Capacity and performance specifications",
+            "Integration with Oracle Database, RAC and ASM"
+          ],
+          "file": "track-16-oracle-exadata-administration-architecture/14-1-1-exadata-database-machine-overview.md"
+        },
+        {
+          "id": "14.2-2-exadata-networking-architecture",
+          "number": "14.2",
+          "title": "Exadata Networking Architecture",
+          "items": [
+            "Exadata network architecture",
+            "RDMA over Converged Ethernet (RoCE)",
+            "Database network",
+            "Storage network",
+            "Management network",
+            "Rack interconnect",
+            "Interconnecting multiple Exadata racks",
+            "Exadata X8M RoCE high-priority networking"
+          ],
+          "file": "track-16-oracle-exadata-administration-architecture/14-2-2-exadata-networking-architecture.md"
+        },
+        {
+          "id": "14.3-3-exadata-storage-architecture",
+          "number": "14.3",
+          "title": "Exadata Storage Architecture",
+          "items": [
+            "Exadata Storage Server",
+            "Cell Disks",
+            "Grid Disks",
+            "ASM disk groups",
+            "Storage entities and relationships",
+            "Disk-group configuration"
+          ],
+          "file": "track-16-oracle-exadata-administration-architecture/14-3-3-exadata-storage-architecture.md"
+        },
+        {
+          "id": "14.4-4-exadata-configuration-administration",
+          "number": "14.4",
+          "title": "Exadata Configuration & Administration",
+          "items": [
+            "Initial and default configuration",
+            "OEDACLI",
+            "Exadata Storage Server software configuration",
+            "Storage Server configuration",
+            "ASM configuration on Exadata",
+            "Creating and configuring ASM disk groups using Exadata storage"
+          ],
+          "file": "track-16-oracle-exadata-administration-architecture/14-4-4-exadata-configuration-administration.md"
+        },
+        {
+          "id": "14.5-5-exadata-smart-technologies",
+          "number": "14.5",
+          "title": "Exadata Smart Technologies",
+          "items": [
+            "Smart Scan",
+            "Storage Indexes",
+            "Hybrid Columnar Compression (HCC)",
+            "Smart Flash Cache",
+            "Smart Flash Log",
+            "Persistent Memory (PMEM)",
+            "In-Memory Columnar Cache",
+            "Exafusion / Direct-to-Wire Protocol"
+          ],
+          "file": "track-16-oracle-exadata-administration-architecture/14-5-5-exadata-smart-technologies.md"
+        },
+        {
+          "id": "14.6-6-exadata-i-o-resource-management-iorm",
+          "number": "14.6",
+          "title": "Exadata I/O Resource Management (IORM)",
+          "items": [
+            "IORM architecture",
+            "I/O Resource Management",
+            "IORM with CDB",
+            "IORM for multiple databases",
+            "Flash Cache resource control",
+            "Flash Log resource control",
+            "PMEM resource control",
+            "IORM monitoring with AWR"
+          ],
+          "file": "track-16-oracle-exadata-administration-architecture/14-6-6-exadata-i-o-resource-management-iorm.md"
+        },
+        {
+          "id": "14.7-7-smart-scan-sql-offload",
+          "number": "14.7",
+          "title": "Smart Scan & SQL Offload",
+          "items": [
+            "Smart Scan architecture",
+            "Query processing offload",
+            "Smart Scan requirements",
+            "Conditions preventing Smart Scan",
+            "Identifying Smart Scan in execution plans",
+            "Database statistics and wait events to validate query processing"
+          ],
+          "file": "track-16-oracle-exadata-administration-architecture/14-7-7-smart-scan-sql-offload.md"
+        },
+        {
+          "id": "14.8-8-exadata-consolidation-migration",
+          "number": "14.8",
+          "title": "Exadata Consolidation & Migration",
+          "items": [
+            "Database consolidation",
+            "Storage configuration",
+            "Cluster configuration",
+            "CPU and memory management",
+            "Capacity planning",
+            "Exadata migration approaches"
+          ],
+          "file": "track-16-oracle-exadata-administration-architecture/14-8-8-exadata-consolidation-migration.md"
+        },
+        {
+          "id": "14.9-9-exadata-monitoring-diagnostics",
+          "number": "14.9",
+          "title": "Exadata Monitoring & Diagnostics",
+          "items": [
+            "Exadata metrics, thresholds and alerts",
+            "ILOM",
+            "SNMP",
+            "Cell Disk I/O",
+            "Enterprise Manager Cloud Control",
+            "ExaWatcher",
+            "Exachk",
+            "TFA Collector"
+          ],
+          "file": "track-16-oracle-exadata-administration-architecture/14-9-9-exadata-monitoring-diagnostics.md"
+        },
+        {
+          "id": "14.10-10-exadata-backup-maintenance-hardware-operations",
+          "number": "14.10",
+          "title": "Exadata Backup, Maintenance & Hardware Operations",
+          "items": [
+            "Exadata backup architecture",
+            "Disk and tape backup",
+            "RMAN best practices",
+            "Storage Server maintenance",
+            "Physical disk replacement",
+            "Flash card maintenance",
+            "PMEM maintenance",
+            "Oracle Database & Exadata Performance Engineering"
+          ],
+          "file": "track-16-oracle-exadata-administration-architecture/14-10-10-exadata-backup-maintenance-hardware-operations.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "18",
+      "title": "Oracle Database & Exadata Performance Engineering",
+      "topics": [
+        {
+          "id": "15.1-1-performance-fundamentals-methodology",
+          "number": "15.1",
+          "title": "Performance Fundamentals & Methodology",
+          "items": [
+            "Oracle performance fundamentals",
+            "Performance monitoring methodology",
+            "Performance views",
+            "Server statistics and database metrics",
+            "Identifying performance issues",
+            "DBA performance troubleshooting"
+          ],
+          "file": "track-17-oracle-database-exadata-performance-engineering/15-1-1-performance-fundamentals-methodology.md"
+        },
+        {
+          "id": "15.2-2-awr-ash-addm-real-time-diagnostics",
+          "number": "15.2",
+          "title": "AWR, ASH, ADDM & Real-Time Diagnostics",
+          "items": [
+            "AWR architecture and snapshots",
+            "AWR reports",
+            "Compare Periods",
+            "ADDM",
+            "Active Session History (ASH)",
+            "Real-Time ADDM",
+            "Performance analysis"
+          ],
+          "file": "track-17-oracle-database-exadata-performance-engineering/15-2-2-awr-ash-addm-real-time-diagnostics.md"
+        },
+        {
+          "id": "15.3-3-real-time-database-operations",
+          "number": "15.3",
+          "title": "Real-Time Database Operations",
+          "items": [
+            "Database operation concepts",
+            "Defining database operations",
+            "Composite database operations",
+            "Monitoring database operations",
+            "Operation analysis"
+          ],
+          "file": "track-17-oracle-database-exadata-performance-engineering/15-3-3-real-time-database-operations.md"
+        },
+        {
+          "id": "15.4-4-application-service-performance-monitoring",
+          "number": "15.4",
+          "title": "Application & Service Performance Monitoring",
+          "items": [
+            "Services, attributes and types",
+            "Service creation",
+            "Client applications",
+            "Services with PDBs",
+            "Service monitoring and tracing"
+          ],
+          "file": "track-17-oracle-database-exadata-performance-engineering/15-4-4-application-service-performance-monitoring.md"
+        },
+        {
+          "id": "15.5-5-sql-performance-analysis-monitoring",
+          "number": "15.5",
+          "title": "SQL Performance Analysis & Monitoring",
+          "items": [
+            "SQL processing phases",
+            "Identifying problem SQL",
+            "Top SQL reports",
+            "SQL Monitoring",
+            "Execution plans",
+            "Execution plan analysis"
+          ],
+          "file": "track-17-oracle-database-exadata-performance-engineering/15-5-5-sql-performance-analysis-monitoring.md"
+        },
+        {
+          "id": "15.6-6-optimizer-sql-tuning",
+          "number": "15.6",
+          "title": "Optimizer & SQL Tuning",
+          "items": [
+            "Oracle Optimizer",
+            "Selectivity, cardinality and cost",
+            "Optimizer statistics and extended statistics",
+            "Optimizer parameters and features",
+            "SQL tuning methodology",
+            "Collecting and managing optimizer statistics",
+            "SQL Tuning Advisor",
+            "SQL Access Advisor",
+            "Identifying SQL performance issues",
+            "SQL tuning practice"
+          ],
+          "file": "track-17-oracle-database-exadata-performance-engineering/15-6-6-optimizer-sql-tuning.md"
+        },
+        {
+          "id": "15.7-7-execution-plans-database-tracing",
+          "number": "15.7",
+          "title": "Execution Plans & Database Tracing",
+          "items": [
+            "Execution plan operations",
+            "Reading and analyzing execution plans",
+            "DBMS_XPLAN",
+            "Database tracing",
+            "Services and tracing",
+            "trcsess",
+            "tkprof"
+          ],
+          "file": "track-17-oracle-database-exadata-performance-engineering/15-7-7-execution-plans-database-tracing.md"
+        },
+        {
+          "id": "15.8-8-sql-index-table-storage-optimization",
+          "number": "15.8",
+          "title": "SQL, Index, Table & Storage Optimization",
+          "items": [
+            "Reducing SQL operation cost",
+            "Index maintenance and index usage",
+            "Table maintenance and reorganization",
+            "SQL Access Advisor",
+            "Space and extent management",
+            "Data storage",
+            "Compression concepts"
+          ],
+          "file": "track-17-oracle-database-exadata-performance-engineering/15-8-8-sql-index-table-storage-optimization.md"
+        },
+        {
+          "id": "15.9-9-oracle-memory-performance",
+          "number": "15.9",
+          "title": "Oracle Memory Performance",
+          "items": [
+            "Oracle memory architecture",
+            "Dynamic SGA",
+            "Granules",
+            "Memory advisories",
+            "SGA sizing",
+            "Automatic Shared Memory Management",
+            "Memory performance analysis"
+          ],
+          "file": "track-17-oracle-database-exadata-performance-engineering/15-9-9-oracle-memory-performance.md"
+        },
+        {
+          "id": "15.10-10-exadata-performance-optimization",
+          "number": "15.10",
+          "title": "Exadata Performance Optimization",
+          "items": [
+            "ASM and Oracle Database best practices",
+            "Persistent memory usage",
+            "Flash memory usage",
+            "In-Memory Columnar Cache usage",
+            "Compression and index usage",
+            "ASM allocation unit and extent size",
+            "Exadata-specific system statistics",
+            "I/O timeout threshold",
+            "Smart Scan and offload validation",
+            "IORM monitoring and resource control"
+          ],
+          "file": "track-17-oracle-database-exadata-performance-engineering/15-10-10-exadata-performance-optimization.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "19",
+      "title": "Oracle Database Upgradation and Migration",
+      "topics": [
+        {
+          "id": "topic-1-oracle-database-upgradation-and-migration",
+          "number": "",
+          "title": "Oracle Database Upgradation and Migration",
+          "items": [],
+          "file": "track-18-oracle-database-upgradation-and-migration/topic-1-oracle-database-upgradation-and-migration.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "20",
+      "title": "Oracle Cloud Infrastructure (OCI) for DBAs",
+      "topics": [
+        {
+          "id": "16.1-1-oci-cloud-fundamentals",
+          "number": "16.1",
+          "title": "OCI & Cloud Fundamentals",
+          "items": [
+            "OCI overview and cloud computing fundamentals",
+            "OCI regions and availability domains",
+            "Compartments and tenancy",
+            "OCI Console and core services"
+          ],
+          "file": "track-19-oracle-cloud-infrastructure-oci-for-dbas/16-1-1-oci-cloud-fundamentals.md"
+        },
+        {
+          "id": "16.2-2-oci-identity-network-foundations",
+          "number": "16.2",
+          "title": "OCI Identity & Network Foundations",
+          "items": [
+            "Identity and Access Management (IAM)",
+            "Users, groups and policies",
+            "Virtual Cloud Network (VCN)",
+            "Subnets and route tables",
+            "Security lists",
+            "Internet Gateway and NAT Gateway",
+            "Network connectivity fundamentals"
+          ],
+          "file": "track-19-oracle-cloud-infrastructure-oci-for-dbas/16-2-2-oci-identity-network-foundations.md"
+        },
+        {
+          "id": "16.3-3-oracle-database-services-on-oci",
+          "number": "16.3",
+          "title": "Oracle Database Services on OCI",
+          "items": [
+            "Oracle Database options on OCI",
+            "OCI Base Database Service",
+            "Oracle Database Service architecture",
+            "Autonomous Database overview",
+            "Exadata Database Service overview",
+            "Selecting the appropriate database service",
+            "Compute, storage and networking concepts for DBAs",
+            "Database provisioning concepts",
+            "Database lifecycle management"
+          ],
+          "file": "track-19-oracle-cloud-infrastructure-oci-for-dbas/16-3-3-oracle-database-services-on-oci.md"
+        },
+        {
+          "id": "16.4-4-provisioning-connecting-to-oci-databases",
+          "number": "16.4",
+          "title": "Provisioning & Connecting to OCI Databases",
+          "items": [
+            "Provisioning an Oracle Database on OCI",
+            "Database configuration options",
+            "Connecting to cloud databases",
+            "SQL\\*Plus connectivity",
+            "Oracle Net connectivity in OCI",
+            "Private and public connectivity concepts",
+            "Cloud database security",
+            "Connectivity troubleshooting"
+          ],
+          "file": "track-19-oracle-cloud-infrastructure-oci-for-dbas/16-4-4-provisioning-connecting-to-oci-databases.md"
+        },
+        {
+          "id": "16.5-5-oci-database-operations",
+          "number": "16.5",
+          "title": "OCI Database Operations",
+          "items": [
+            "OCI database backup concepts",
+            "Automatic and manual backups",
+            "Recovery fundamentals",
+            "Database monitoring",
+            "Metrics and alarms",
+            "Database health monitoring",
+            "Logging fundamentals",
+            "Patching concepts",
+            "Database maintenance",
+            "Cloud DBA operational practices"
+          ],
+          "file": "track-19-oracle-cloud-infrastructure-oci-for-dbas/16-5-5-oci-database-operations.md"
+        },
+        {
+          "id": "16.6-6-oci-hands-on-for-oracle-dbas",
+          "number": "16.6",
+          "title": "OCI Hands-on for Oracle DBAs",
+          "items": [
+            "OCI Console navigation",
+            "Creating and managing compartments",
+            "Configuring IAM policies",
+            "Creating a VCN and subnet",
+            "Configuring database connectivity",
+            "Provisioning an Oracle Database service",
+            "Connecting to the database",
+            "Monitoring database resources",
+            "Configuring backup",
+            "Basic database administration on OCI",
+            "Oracle AI Database 26ai & AI Workloads"
+          ],
+          "file": "track-19-oracle-cloud-infrastructure-oci-for-dbas/16-6-6-oci-hands-on-for-oracle-dbas.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "21",
+      "title": "Oracle AI Database 26ai & AI Workloads",
+      "topics": [
+        {
+          "id": "17.1-1-oracle-ai-database-26ai-introduction",
+          "number": "17.1",
+          "title": "Oracle AI Database 26ai Introduction",
+          "items": [
+            "Oracle AI Database 26ai overview",
+            "Evolution from traditional Oracle Database to AI Database",
+            "Key new capabilities for DBAs",
+            "AI workloads inside the database",
+            "AI-ready database architecture",
+            "AI and database convergence",
+            "New database administration considerations"
+          ],
+          "file": "track-20-oracle-ai-database-26ai-ai-workloads/17-1-1-oracle-ai-database-26ai-introduction.md"
+        },
+        {
+          "id": "17.2-2-vector-data-vector-search",
+          "number": "17.2",
+          "title": "Vector Data & Vector Search",
+          "items": [
+            "Vector data fundamentals",
+            "Vector datatype",
+            "Embeddings and vectors",
+            "Vector storage in Oracle Database",
+            "Vector indexes",
+            "Vector search concepts",
+            "Similarity search",
+            "Distance metrics",
+            "SQL-based vector search",
+            "DBA considerations for vector workloads"
+          ],
+          "file": "track-20-oracle-ai-database-26ai-ai-workloads/17-2-2-vector-data-vector-search.md"
+        },
+        {
+          "id": "17.3-3-generative-ai-llms-rag-architecture",
+          "number": "17.3",
+          "title": "Generative AI, LLMs & RAG Architecture",
+          "items": [
+            "Generative AI fundamentals for DBAs",
+            "Large Language Models (LLMs)",
+            "Embeddings",
+            "Retrieval-Augmented Generation (RAG)",
+            "Oracle Database as a RAG data store",
+            "AI application architecture",
+            "Relational and vector data",
+            "AI workloads inside Oracle Database",
+            "Data security considerations for AI workloads"
+          ],
+          "file": "track-20-oracle-ai-database-26ai-ai-workloads/17-3-3-generative-ai-llms-rag-architecture.md"
+        },
+        {
+          "id": "17.4-4-managing-ai-ready-oracle-databases",
+          "number": "17.4",
+          "title": "Managing AI-Ready Oracle Databases",
+          "items": [
+            "AI Database administration concepts",
+            "Managing vector data",
+            "Storage considerations",
+            "Index management",
+            "Vector search performance considerations",
+            "Monitoring AI/database workloads",
+            "Security and access control",
+            "Backup and recovery considerations",
+            "Database lifecycle considerations",
+            "DBA responsibilities in AI-enabled environments"
+          ],
+          "file": "track-20-oracle-ai-database-26ai-ai-workloads/17-4-4-managing-ai-ready-oracle-databases.md"
+        },
+        {
+          "id": "17.5-5-oracle-ai-database-26ai-hands-on",
+          "number": "17.5",
+          "title": "Oracle AI Database 26ai Hands-on",
+          "items": [
+            "Create and manage vector data",
+            "Work with vector datatype",
+            "Generate and use embeddings",
+            "Create vector indexes",
+            "Perform similarity searches",
+            "Execute vector SQL queries",
+            "Build a basic RAG workflow",
+            "Monitor AI-related database operations",
+            "Explore AI Database DBA scenarios",
+            "AI Database hands-on project"
+          ],
+          "file": "track-20-oracle-ai-database-26ai-ai-workloads/17-5-5-oracle-ai-database-26ai-hands-on.md"
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "number": "22",
+      "title": "Database Automations",
+      "topics": [
+        {
+          "id": "01-database-automation-fundamentals-architecture",
+          "number": "01",
+          "title": "Database Automation Fundamentals & Architecture",
+          "items": [
+            "What database automation means and why enterprise DBA teams automate repetitive operations.",
+            "Manual versus automated DBA workflows; benefits, risks and operational boundaries.",
+            "Oracle-native automation versus external automation platforms.",
+            "Schedule-driven, event-driven and workflow-driven automation patterns.",
+            "Automation architecture, components, execution identities and dependencies.",
+            "Idempotency, repeatability, observability and safe execution principles.",
+            "Least privilege, credential protection, auditability and change governance.",
+            "Oracle 19c and 23ai considerations for automation design."
+          ],
+          "file": "track-21-database-automations/01-database-automation-fundamentals-architecture.md"
+        },
+        {
+          "id": "02-sql-pl-sql-automation",
+          "number": "02",
+          "title": "SQL & PL/SQL Automation",
+          "items": [
+            "SQL scripts for repeatable DBA activities and operational reporting.",
+            "PL/SQL procedures, functions and packages for reusable DBA utilities.",
+            "Dynamic SQL and safe construction of administrative statements.",
+            "Cursor processing, bulk operations and performance considerations.",
+            "Exception handling, error propagation and transaction boundaries.",
+            "Autonomous transactions for carefully designed logging use cases.",
+            "SQL*Plus and SQLcl scripting, substitution variables and exit codes.",
+            "Reusable utility packages, deployment and validation standards."
+          ],
+          "file": "track-21-database-automations/02-sql-pl-sql-automation.md"
+        },
+        {
+          "id": "03-oracle-data-dictionary-dynamic-monitoring-automation",
+          "number": "03",
+          "title": "Oracle Data Dictionary & Dynamic Monitoring Automation",
+          "items": [
+            "Using DBA_, ALL_ and USER_ dictionary views for inventory and monitoring.",
+            "Using V$ and GV$ dynamic performance views, including RAC-aware queries.",
+            "Automated tablespace, datafile and database growth reports.",
+            "Invalid object, user account and privilege inventory reports.",
+            "Session, blocking session, long-running operation and transaction monitoring.",
+            "FRA, archive log, redo and recovery-area monitoring.",
+            "RAC instance, service and cluster status reporting.",
+            "Generating CSV, HTML and other operational reports."
+          ],
+          "file": "track-21-database-automations/03-oracle-data-dictionary-dynamic-monitoring-automation.md"
+        },
+        {
+          "id": "04-dbms-scheduler-architecture-administration",
+          "number": "04",
+          "title": "DBMS_SCHEDULER Architecture & Administration",
+          "items": [
+            "DBMS_SCHEDULER architecture, components and privileges.",
+            "Creating, altering, enabling, disabling and dropping scheduler jobs.",
+            "Programs, schedules, job classes, windows and window groups.",
+            "Calendar expressions, repeat intervals and time-zone considerations.",
+            "Job chains, steps, rules and dependencies.",
+            "Event-based scheduling and file-watcher concepts where supported.",
+            "Credentials, external jobs and secure execution design.",
+            "Job logging, run details, failure diagnosis and notifications.",
+            "Scheduler administration, resource controls and operational standards."
+          ],
+          "file": "track-21-database-automations/04-dbms-scheduler-architecture-administration.md"
+        },
+        {
+          "id": "05-dbms-job-legacy-job-migration",
+          "number": "05",
+          "title": "DBMS_JOB & Legacy Job Migration",
+          "items": [
+            "DBMS_JOB architecture and legacy scheduling concepts.",
+            "Creating, submitting, changing, breaking and removing legacy jobs.",
+            "NEXT_DATE, INTERVAL and legacy job execution behavior.",
+            "Monitoring DBA_JOBS and DBA_JOBS_RUNNING.",
+            "Troubleshooting failed, broken and delayed legacy jobs.",
+            "DBMS_JOB versus DBMS_SCHEDULER capability comparison.",
+            "Planning migration from DBMS_JOB to DBMS_SCHEDULER.",
+            "Testing migrated jobs and validating schedules, privileges and outcomes."
+          ],
+          "file": "track-21-database-automations/05-dbms-job-legacy-job-migration.md"
+        },
+        {
+          "id": "06-automated-database-health-checks",
+          "number": "06",
+          "title": "Automated Database Health Checks",
+          "items": [
+            "Automated database, instance and service availability checks.",
+            "Tablespace utilization and free-space threshold monitoring.",
+            "FRA utilization, archive destinations and archive generation checks.",
+            "Invalid objects, unusable indexes and failed job checks.",
+            "Blocking sessions, long-running transactions and session pressure checks.",
+            "Database growth, uptime and resource utilization reporting.",
+            "Alert-log and diagnostic-destination monitoring approaches.",
+            "Health-check scoring, exception handling and HTML/CSV reporting.",
+            "Email or enterprise notification integration and escalation."
+          ],
+          "file": "track-21-database-automations/06-automated-database-health-checks.md"
+        },
+        {
+          "id": "07-tablespace-storage-capacity-automation",
+          "number": "07",
+          "title": "Tablespace, Storage & Capacity Automation",
+          "items": [
+            "Tablespace and datafile utilization collection.",
+            "Monitoring autoextend settings, maximum sizes and free-space headroom.",
+            "ASM disk group capacity and rebalance status monitoring.",
+            "FRA and filesystem capacity monitoring.",
+            "Segment growth analysis and historical capacity tracking.",
+            "Capacity forecasting and threshold-based alerting.",
+            "Automated storage reports and trend analysis.",
+            "Safe automation for datafile addition or storage changes, with approval gates."
+          ],
+          "file": "track-21-database-automations/07-tablespace-storage-capacity-automation.md"
+        },
+        {
+          "id": "08-backup-recovery-automation",
+          "number": "08",
+          "title": "Backup & Recovery Automation",
+          "items": [
+            "Automating RMAN full, incremental and archive-log backups.",
+            "Scheduling backup workflows and coordinating dependencies.",
+            "RMAN backup status, duration and failure monitoring.",
+            "CROSSCHECK, retention policy and obsolete-backup management.",
+            "Backup validation and restore validation concepts.",
+            "Monitoring control-file, SPFILE and recovery-catalog protection.",
+            "Backup failure notification and escalation.",
+            "Automated recovery-readiness reporting and restore drills.",
+            "Disaster recovery automation controls and runbook validation."
+          ],
+          "file": "track-21-database-automations/08-backup-recovery-automation.md"
+        },
+        {
+          "id": "09-performance-monitoring-tuning-automation",
+          "number": "09",
+          "title": "Performance Monitoring & Tuning Automation",
+          "items": [
+            "Automated AWR and ASH report generation where licensed and enabled.",
+            "Top SQL, wait-event and execution-plan reporting.",
+            "CPU, memory, SGA, PGA and I/O monitoring.",
+            "Blocking session and resource-pressure alerts.",
+            "SQL performance regression detection and baseline comparison.",
+            "Automated collection of performance snapshots and evidence.",
+            "Using OEM and database views for complementary monitoring.",
+            "Safe recommendations versus automatic tuning actions; approval controls."
+          ],
+          "file": "track-21-database-automations/09-performance-monitoring-tuning-automation.md"
+        },
+        {
+          "id": "10-user-role-security-administration-automation",
+          "number": "10",
+          "title": "User, Role & Security Administration Automation",
+          "items": [
+            "Automated user provisioning and deprovisioning workflows.",
+            "Role creation and controlled privilege assignment.",
+            "Monitoring expired, locked and inactive accounts.",
+            "Password profile and policy compliance checks.",
+            "Privilege inventory, access review and least-privilege reporting.",
+            "Automating approved profile and role changes.",
+            "Auditing administrative actions and preserving evidence.",
+            "Separation of duties, approval workflows and secure credential handling."
+          ],
+          "file": "track-21-database-automations/10-user-role-security-administration-automation.md"
+        },
+        {
+          "id": "11-database-maintenance-housekeeping-automation",
+          "number": "11",
+          "title": "Database Maintenance & Housekeeping Automation",
+          "items": [
+            "DBMS_STATS scheduling and statistics maintenance.",
+            "Index and object health assessment before maintenance.",
+            "Segment growth and space-reclamation assessment.",
+            "Temporary tablespace and undo monitoring.",
+            "Audit-record and diagnostic-file retention management.",
+            "Scheduler job and log housekeeping.",
+            "Partition maintenance automation and retention workflows.",
+            "Maintenance windows, blackout coordination and post-maintenance validation.",
+            "Change controls for operations that can affect availability or performance."
+          ],
+          "file": "track-21-database-automations/11-database-maintenance-housekeeping-automation.md"
+        },
+        {
+          "id": "12-data-pump-export-import-automation",
+          "number": "12",
+          "title": "Data Pump Export & Import Automation",
+          "items": [
+            "Automating expdp and impdp execution.",
+            "Generating parameter files and environment-specific configurations.",
+            "Schema, table, tablespace and metadata export strategies.",
+            "Parallelism, job naming, logging and resumable operations.",
+            "Monitoring export/import progress and job status.",
+            "Automated validation of dump files and imported objects.",
+            "Secure credential handling and dump-file protection.",
+            "Object-count, row-count and metadata validation after import.",
+            "Automated refresh and migration reporting, including S3 workflows where supported."
+          ],
+          "file": "track-21-database-automations/12-data-pump-export-import-automation.md"
+        },
+        {
+          "id": "13-linux-shell-scripting-for-oracle-dbas",
+          "number": "13",
+          "title": "Linux Shell Scripting for Oracle DBAs",
+          "items": [
+            "Bash fundamentals: shebang, variables, quoting and environment setup.",
+            "Conditional statements, loops, functions and reusable libraries.",
+            "Exit codes, pipelines, signals and robust script control flow.",
+            "SQL*Plus and SQLcl integration from shell scripts.",
+            "RMAN command execution and output capture.",
+            "Process, CPU, memory, filesystem and mount-point monitoring.",
+            "Log parsing, pattern matching, rotation and alert detection.",
+            "Cron scheduling and environment management.",
+            "Secure authentication, wallet-based approaches and secret-handling practices.",
+            "Testing, debugging, logging and production script standards."
+          ],
+          "file": "track-21-database-automations/13-linux-shell-scripting-for-oracle-dbas.md"
+        },
+        {
+          "id": "14-python-automation-for-oracle-dbas",
+          "number": "14",
+          "title": "Python Automation for Oracle DBAs",
+          "items": [
+            "Python foundations relevant to DBA automation.",
+            "Oracle connectivity using supported drivers such as python-oracledb.",
+            "Executing SQL and PL/SQL safely from Python.",
+            "Automated database inventory and health checks.",
+            "Tablespace, session, backup and performance reporting.",
+            "CSV, JSON and Excel report generation.",
+            "Parsing RMAN, Data Pump and operating-system output.",
+            "Email, REST API and notification integration.",
+            "Configuration management, logging, exception handling and retries.",
+            "Credential security, connection pooling and deployment considerations."
+          ],
+          "file": "track-21-database-automations/14-python-automation-for-oracle-dbas.md"
+        },
+        {
+          "id": "15-oem-enterprise-monitoring-automation",
+          "number": "15",
+          "title": "OEM & Enterprise Monitoring Automation",
+          "items": [
+            "OEM job system and job automation workflows.",
+            "EMCLI fundamentals and supported command workflows.",
+            "Target discovery and target inventory automation.",
+            "Agent deployment and lifecycle workflows.",
+            "Monitoring template and metric-extension deployment.",
+            "Incident rules, notifications and blackout automation.",
+            "Automated fleet reports and monitoring compliance.",
+            "OEM API and integration options where supported.",
+            "Credential management, permissions and audit considerations."
+          ],
+          "file": "track-21-database-automations/15-oem-enterprise-monitoring-automation.md"
+        },
+        {
+          "id": "16-rac-asm-data-guard-automation",
+          "number": "16",
+          "title": "RAC, ASM & Data Guard Automation",
+          "items": [
+            "Automated RAC instance, service and cluster resource checks.",
+            "ASM disk group, capacity and rebalance monitoring.",
+            "Service placement and availability validation.",
+            "Data Guard transport lag, apply lag and role monitoring.",
+            "Archive gap detection and standby synchronization checks.",
+            "Switchover readiness and validation workflows.",
+            "Failover readiness reporting and controlled orchestration principles.",
+            "Clusterware and Data Guard command integration.",
+            "Safe automation boundaries for role transitions and high-impact actions."
+          ],
+          "file": "track-21-database-automations/16-rac-asm-data-guard-automation.md"
+        },
+        {
+          "id": "17-configuration-management-with-ansible",
+          "number": "17",
+          "title": "Configuration Management with Ansible",
+          "items": [
+            "Configuration-management concepts and Ansible architecture.",
+            "Inventory, groups, variables and connection methods.",
+            "YAML syntax, playbooks, tasks, handlers and templates.",
+            "Roles, collections and reusable automation structure.",
+            "Linux prerequisite and Oracle environment configuration.",
+            "Automating approved database configuration and administrative tasks.",
+            "Idempotency, check mode, validation and controlled execution.",
+            "Ansible Vault and secret-management practices.",
+            "Patch orchestration concepts, approvals and rollback planning."
+          ],
+          "file": "track-21-database-automations/17-configuration-management-with-ansible.md"
+        },
+        {
+          "id": "18-git-ci-cd-database-devops-automation",
+          "number": "18",
+          "title": "Git, CI/CD & Database DevOps Automation",
+          "items": [
+            "Git fundamentals, repository layout and branching workflows.",
+            "Versioning SQL, PL/SQL, shell and Python DBA scripts.",
+            "Code review, pull requests and change traceability.",
+            "SQL and script linting, static checks and test environments.",
+            "Database deployment pipeline concepts.",
+            "Jenkins and GitHub Actions integration patterns.",
+            "Deployment approvals, release promotion and environment controls.",
+            "Rollback planning, database change risks and post-deployment validation.",
+            "Secrets handling and audit evidence in CI/CD pipelines."
+          ],
+          "file": "track-21-database-automations/18-git-ci-cd-database-devops-automation.md"
+        },
+        {
+          "id": "19-automation-framework-logging-error-handling",
+          "number": "19",
+          "title": "Automation Framework, Logging & Error Handling",
+          "items": [
+            "Designing reusable, modular DBA automation frameworks.",
+            "Configuration-driven execution across multiple databases.",
+            "Centralized logging, execution identifiers and audit trails.",
+            "Structured error handling, retries, timeouts and failure classification.",
+            "Idempotent design and safe re-runs.",
+            "Job dependencies, concurrency limits and resource controls.",
+            "Notification, escalation and incident integration.",
+            "Credential management and secrets protection.",
+            "Unit, integration and failure-injection testing.",
+            "Production readiness reviews, documentation and operational ownership."
+          ],
+          "file": "track-21-database-automations/19-automation-framework-logging-error-handling.md"
+        },
+        {
+          "id": "20-enterprise-dba-automation-architecture-capstone",
+          "number": "20",
+          "title": "Enterprise DBA Automation Architecture & Capstone",
+          "items": [
+            "Designing centralized automation for a fleet of Oracle databases.",
+            "Automated health checks, capacity monitoring and alerting.",
+            "RMAN backup monitoring and recovery-readiness reporting.",
+            "Automated performance reporting and SQL diagnostics.",
+            "RAC, ASM and Data Guard monitoring workflows.",
+            "Integration of DBMS_SCHEDULER, Linux, Python, Ansible and OEM.",
+            "Git-based script management, CI/CD and approval workflows.",
+            "Central execution logs, audit, access controls and reporting.",
+            "Capstone: build, test, document and demonstrate an enterprise DBA automation framework."
+          ],
+          "file": "track-21-database-automations/20-enterprise-dba-automation-architecture-capstone.md"
+        }
+      ],
+      "technologies": []
+    }
+  ]
+}

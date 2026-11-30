@@ -1,0 +1,135 @@
+# Oracle Partitioning
+
+## Learning objectives
+
+- 01. Partitioning Fundamentals & Internal Architecture
+- Table partitioning concepts, business drivers and enterprise use cases.
+- Logical versus physical table architecture; partitions, subpartitions, segments and extents.
+- Partition keys, partition boundaries, high values and data distribution.
+- Partition metadata and relevant Oracle data dictionary views.
+- Partitioning prerequisites, licensing and feature-eligibility checks.
+- Oracle 19c and 23ai documentation comparison and version-specific validation.
+- 02. Range Partitioning
+- Range partitioning syntax, architecture and partition-key design.
+- Single-column and multi-column partition keys; partition boundaries and HIGH_VALUE.
+- Monthly, quarterly and yearly partitioning strategies.
+- Adding, splitting, merging, moving and dropping range partitions.
+- Historical data retention, archival and purge strategies.
+- Operational considerations for automated partition maintenance.
+- 03. List Partitioning
+- List partitioning architecture and value mapping.
+- Creating partitions with single and multiple list values.
+- DEFAULT partition design and handling unexpected values.
+- Adding, splitting and maintaining list partitions.
+- Regional, country, business-unit and application-based partition strategies.
+- Data distribution validation and operational considerations.
+- 04. Hash Partitioning
+- Hash partitioning internals and hash partition-key selection.
+- Partition count selection and distribution characteristics.
+- Using hash partitioning to distribute workloads and reduce segment contention.
+- Identifying skew and evaluating distribution across partitions.
+- Hash partition maintenance and limitations.
+- Comparison of range, list and hash partitioning.
+- 05. Composite Partitioning
+- Composite partitioning concepts and two-level partition architecture.
+- Range-Hash, Range-List and Range-Range combinations.
+- List-Hash and List-List combinations.
+- Subpartition templates and subpartition key selection.
+- Creating, maintaining and querying composite-partitioned tables.
+- Use cases, trade-offs and design validation.
+- 06. Interval Partitioning
+- Interval partitioning architecture and automatic partition creation.
+- Defining interval expressions and transition from range to interval partitioning.
+- Managing automatically created partitions and monitoring partition growth.
+- Interval partitioning restrictions, prerequisites and design considerations.
+- Retention, archival and maintenance strategies for interval partitions.
+- Version-specific behavior to validate in Oracle 19c and 23ai.
+- 07. Reference & System Partitioning
+- Reference partitioning concepts and parent-child table relationships.
+- Referential constraints and requirements for reference partitioning.
+- Creating reference-partitioned child tables and understanding partition propagation.
+- Maintenance behavior across parent and child tables.
+- System partitioning concepts and manual partition routing.
+- Partition-directed inserts, use cases and restrictions.
+- 08. Partitioned Table Architecture & Storage
+- Partition and subpartition segment allocation and storage attributes.
+- Tablespace placement and partition-level storage management.
+- Compression options and considerations for partitioned objects.
+- Segment creation, extent allocation and space monitoring.
+- Partition metadata queries and storage reporting.
+- Storage design considerations for large tables and lifecycle management.
+- 09. Local and Global Index Architecture
+- Local prefixed and local non-prefixed index concepts.
+- Global prefixed and global non-prefixed index concepts.
+- Index partition alignment and relationship to table partitions.
+- Choosing local versus global indexes for OLTP and reporting workloads.
+- Impact of partition maintenance on index availability and usability.
+- Index design trade-offs, query access patterns and operational examples.
+- 10. Partitioned Index Administration
+- Creating local and global partitioned indexes.
+- Index partition status, usability and UNUSABLE indexes.
+- Rebuilding index partitions and global indexes.
+- Global index maintenance during table partition operations.
+- UPDATE GLOBAL INDEXES and deferred maintenance considerations.
+- Online index maintenance, validation and monitoring.
+- 11. Partition Maintenance Operations
+- ADD, DROP and TRUNCATE PARTITION operations.
+- SPLIT, MERGE, MOVE and COALESCE PARTITION operations.
+- EXCHANGE PARTITION fundamentals and operational prerequisites.
+- Online partition maintenance and availability considerations.
+- Partition archival, retention, purge and lifecycle management.
+- Pre-change checks, post-change validation and recovery planning.
+- 12. Partition Pruning & Execution Plans
+- Static and dynamic partition pruning concepts.
+- Full and partial partition-wise joins.
+- Reading PSTART and PSTOP in execution plans.
+- Predicate design, datatype alignment and partition-key filtering.
+- Bind variables, transformations and pruning behavior.
+- Diagnosing missing or ineffective partition pruning using execution plans and SQL diagnostics.
+- 13. Partition Exchange & Bulk Data Loading
+- Partition exchange architecture and metadata-oriented data movement.
+- Preparing and validating staging tables for exchange operations.
+- EXCHANGE PARTITION, WITHOUT VALIDATION and INCLUDING INDEXES.
+- Index compatibility and constraints during exchange operations.
+- Using partition exchange for warehouse loads and historical data movement.
+- Pre-load, exchange and post-load validation and performance considerations.
+- 14. Partitioning with Data Pump & Migration
+- Exporting and importing partitioned tables with Data Pump.
+- Table and partition-level export/import strategies.
+- PARTITION_OPTIONS and metadata-only migration considerations.
+- Partition-level migration planning and validation.
+- Cross-version migration considerations between supported Oracle releases.
+- Transportable tablespace considerations and migration runbooks.
+- 15. Partitioning Performance Tuning
+- Partition-key selection and partition size/count optimization.
+- Data skew analysis and workload distribution.
+- Partition-level statistics and incremental statistics concepts.
+- Parallel query and parallel DML considerations.
+- Partition-wise joins and execution-plan analysis.
+- Using AWR, ASH and SQL Monitor to investigate partition-related performance issues.
+- 16. Partitioning in RAC, ASM & Exadata
+- Partitioned objects and workload behavior in Oracle RAC.
+- Parallel execution and global cache considerations.
+- ASM storage placement and capacity considerations.
+- Partitioning strategies for Exadata environments.
+- Partition pruning, storage indexes and Smart Scan interaction where applicable.
+- Enterprise design considerations for high availability and large-scale workloads.
+- 17. Partitioning Troubleshooting & Diagnostics
+- Diagnosing ORA-14400, ORA-14074, ORA-14083, ORA-01502 and ORA-14257.
+- Investigating unusable indexes after partition maintenance.
+- Diagnosing missing partitions and failed partition operations.
+- Investigating ineffective partition pruning.
+- Using data dictionary views and diagnostic scripts.
+- Root-cause analysis, safe remediation and production incident documentation.
+- 18. Enterprise Partitioning Architecture & Capstone
+- Designing partition strategies for multi-terabyte and high-volume databases.
+- High-volume transaction table design and historical data management.
+- Monthly partition automation, retention and archival architecture.
+- Partition-exchange-based bulk loading and maintenance windows.
+- Partitioning migration and modernization strategy.
+- Capstone: design, implement, tune and troubleshoot an enterprise partitioned schema.
+- Track Capstone Deliverable
+- Design and implement a representative large-table partitioning strategy.
+- Demonstrate partition maintenance, index management, pruning and bulk-load operations.
+- Submit SQL scripts, execution-plan evidence, validation queries and an operational runbook.
+- Data Movement, Migration & Database Cloning

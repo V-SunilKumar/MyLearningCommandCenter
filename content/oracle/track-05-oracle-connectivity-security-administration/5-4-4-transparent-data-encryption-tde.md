@@ -1,0 +1,160 @@
+# Transparent Data Encryption (TDE)
+
+## Learning objectives
+
+- 01. TDE Fundamentals & Encryption Architecture
+- What Transparent Data Encryption is and why it is used.
+- Encryption at rest versus encryption in transit.
+- Database encryption versus application-level encryption.
+- TDE architecture, components, supported use cases and security boundaries.
+- Tablespace encryption versus column-level encryption.
+- Operational benefits, limitations and design considerations.
+- Oracle 19c and 23ai TDE documentation and feature comparison.
+- 02. Cryptography Fundamentals for Oracle DBAs
+- Symmetric and asymmetric cryptography concepts.
+- AES encryption algorithms and key sizes, including AES-128, AES-192 and AES-256 where supported.
+- Encryption keys, data encryption keys and master encryption keys.
+- Key hierarchy, key identifiers and key versions.
+- Hashing versus encryption and why they are not interchangeable.
+- Encryption/decryption workflow and cryptographic terminology.
+- Algorithm selection and organizational cryptographic policy.
+- 03. TDE Architecture & Encryption Hierarchy
+- Oracle TDE internal architecture and data access workflow.
+- Tablespace encryption and column encryption architecture.
+- Master encryption key and data encryption key relationship.
+- Keystore/wallet role in protecting TDE master keys.
+- Encryption metadata and relevant data dictionary views.
+- CDB/PDB encryption architecture and key scope.
+- Encryption/decryption lifecycle and operational dependencies.
+- 04. Wallet & Keystore Architecture
+- Oracle wallet and TDE keystore terminology.
+- Software keystore architecture and password-based keystores.
+- Auto-login and local auto-login keystores.
+- United mode and isolated mode concepts for multitenant databases.
+- Keystore location, WALLET_ROOT and TDE_CONFIGURATION.
+- CDB and PDB keystore relationships and considerations.
+- Keystore security, access boundaries and deployment patterns.
+- 05. Software Keystore Configuration
+- TDE prerequisites, environment checks and implementation planning.
+- Configuring WALLET_ROOT and TDE_CONFIGURATION for the applicable release.
+- Creating a password-protected software keystore.
+- Opening and closing a keystore.
+- Creating auto-login and local auto-login keystores.
+- Configuring and validating keystore access in CDB/PDB environments.
+- Testing wallet availability after database and host restart.
+- Configuration troubleshooting and safe change procedures.
+- 06. TDE Master Encryption Key Management
+- Master encryption key purpose and lifecycle.
+- Creating and activating the initial TDE master encryption key.
+- Managing keys in CDB and PDB environments.
+- Understanding key identifiers, key versions and key metadata.
+- Viewing key information using supported dictionary views and commands.
+- Key activation validation and operational controls.
+- Key custody, separation of duties and secure administration.
+- 07. Tablespace Encryption
+- Tablespace encryption architecture and use cases.
+- Creating encrypted tablespaces using supported algorithms.
+- Encrypting existing tablespaces and datafiles where supported.
+- Online tablespace encryption and conversion considerations by release.
+- Moving objects into encrypted tablespaces.
+- Tablespace encryption validation and monitoring.
+- Restrictions, compatibility, storage and migration considerations.
+- Planning encryption for large and multi-terabyte databases.
+- 08. Column-Level Encryption
+- Column-level TDE architecture and appropriate use cases.
+- Creating tables with encrypted columns.
+- ENCRYPT clause and supported algorithm options.
+- SALT and NO SALT behavior and implications.
+- Deterministic and non-deterministic encryption concepts where supported.
+- Supported datatypes, operations and restrictions.
+- Indexing and query behavior for encrypted columns.
+- Adding or modifying encrypted columns and validating results.
+- 09. Auto-Login & Local Auto-Login Keystores
+- Auto-login keystore architecture and use cases.
+- Creating auto-login keystores.
+- Creating local auto-login keystores and host binding implications.
+- Password-based versus auto-login security trade-offs.
+- Automatic keystore opening and database restart behavior.
+- Keystore portability, file protection and access controls.
+- CDB/PDB considerations and troubleshooting auto-login failures.
+- 10. Keystore Backup, Restore & Recovery
+- Keystore backup strategy and backup frequency.
+- Backing up password-protected and auto-login keystore files appropriately.
+- Exporting and importing encryption keys using supported procedures.
+- Restoring a keystore and validating key availability.
+- Preserving historical keys required to decrypt existing backups or data.
+- Database recovery dependencies on keystores.
+- Keystore loss, corruption and password-loss scenarios.
+- Disaster recovery exercises and backup evidence.
+- 11. TDE Key Rotation & Rekey Operations
+- Reasons and policy drivers for key rotation.
+- Master encryption key rotation and supported SET KEY workflows.
+- Key rotation prerequisites and keystore backup requirements.
+- Historical key retention and key-version management.
+- Rotation in CDB and PDB environments.
+- Validating new key activation and encrypted data accessibility.
+- Production change planning, rollback boundaries and audit evidence.
+- 12. TDE in RAC & ASM Environments
+- TDE architecture in Oracle RAC environments.
+- Shared keystore architecture and location planning.
+- Wallet availability and consistency across RAC nodes.
+- ASM-related keystore placement and configuration considerations.
+- Instance startup, service relocation and keystore availability.
+- Node synchronization and cluster validation.
+- RAC maintenance, patching and rolling-operation considerations.
+- RAC-specific TDE diagnostics and incident scenarios.
+- 13. TDE in Data Guard Environments
+- TDE dependencies in Data Guard architecture.
+- Primary and standby keystore requirements and synchronization.
+- Master encryption key availability on standby databases.
+- Redo transport and encrypted data considerations.
+- Physical standby configuration and validation.
+- Switchover, failover and role-transition readiness.
+- Standby wallet testing and disaster recovery drills.
+- Diagnosing TDE-related Data Guard issues.
+- 14. TDE & Oracle Data Pump
+- How Data Pump interacts with TDE-protected data.
+- Exporting and importing encrypted tablespaces and encrypted columns.
+- ENCRYPTION, ENCRYPTION_MODE, ENCRYPTION_PASSWORD and ENCRYPTION_ALGORITHM parameters.
+- Dump-file encryption versus TDE encryption at rest.
+- Full database and schema export/import considerations.
+- Cross-environment key and keystore management.
+- Secure dump-file handling, transfer and retention.
+- Migration validation and common failure diagnosis.
+- 15. TDE Performance & Troubleshooting
+- Encryption/decryption CPU and I/O considerations.
+- Performance impact assessment for OLTP, batch and bulk-load workloads.
+- Using AWR, ASH and execution statistics to evaluate impact.
+- Keystore availability, password and configuration failures.
+- Diagnosing ORA-28353, ORA-28365, ORA-28417, ORA-46627, ORA-46661 and ORA-28374 where applicable.
+- Using alert logs, trace files and supported dictionary views.
+- Building a repeatable diagnostic sequence and root-cause report.
+- Safe remediation and post-fix validation.
+- 16. External Keystore & HSM Integration
+- External keystore architecture and use cases.
+- Oracle Key Vault concepts and centralized key management.
+- Hardware Security Module fundamentals.
+- External key management integration concepts and prerequisites.
+- Key lifecycle, rotation and availability considerations.
+- High availability and disaster recovery for external keystores.
+- Security boundaries, operational ownership and audit requirements.
+- Enterprise deployment planning and validation.
+- 17. TDE Security Auditing & Compliance
+- Encryption policy and data classification.
+- Keystore access controls and separation of duties.
+- Least-privilege administration and credential protection.
+- Auditing keystore and key-management operations.
+- Monitoring key lifecycle and access events.
+- Encryption coverage reporting and evidence collection.
+- Compliance mapping for applicable PCI DSS, GDPR and organizational requirements.
+- Secure operational procedures, retention and periodic review.
+- 18. Enterprise TDE Architecture & Production Capstone
+- Designing TDE for multi-terabyte and business-critical databases.
+- CDB/PDB encryption and keystore architecture.
+- RAC, ASM and Data Guard integration design.
+- Centralized or external key management architecture.
+- Key rotation, backup, recovery and disaster recovery strategy.
+- Data Pump migration and encrypted-data movement.
+- Production implementation plan, change controls and validation checklist.
+- Capstone: implement, test, monitor and document an enterprise TDE solution.
+- Oracle Storage, Tablespace, Space & Undo Management
