@@ -1,0 +1,294 @@
+{
+  "title": "PostgreSQL DBA v.17",
+  "subtitle": "PostgreSQL 17 • Administration • Security • Backup & PITR • High Availability • Performance • AWS RDS • Oracle Migration",
+  "source": "PostgreSQL DBA v.17 training brochure supplied by the user (curriculum pages 7–12). Topic numbering and listed objectives follow the source.",
+  "modules": [
+    {
+      "number": "01",
+      "title": "PostgreSQL Administration – Introduction",
+      "topics": [
+        {
+          "id": "pg01-postgresql-administration-introduction",
+          "number": "1",
+          "title": "PostgreSQL Administration - Introduction",
+          "items": [
+            "History of PostgreSQL",
+            "Major Features",
+            "New Features in PostgreSQL 17",
+            "Multi-Version Concurrency Control (MVCC)",
+            "Write-Ahead Logging (WAL)",
+            "Architectural Overview",
+            "PostgreSQL Limits and Scalability Considerations"
+          ],
+          "file": "track-01-postgresql-administration-introduction/postgresql-administration-introduction.md"
+        },
+        {
+          "id": "pg02-postgresql-system-architecture",
+          "number": "2",
+          "title": "PostgreSQL System Architecture",
+          "items": [
+            "Architectural Summary",
+            "Shared Memory & Local Memory Management",
+            "Statement Processing (Parsing, Planning, Execution)",
+            "Utility Processes (Autovacuum, Checkpointer, WAL Writer, Background Writer)",
+            "Commit, Checkpoint & WAL Archival Process",
+            "Physical Database Architecture",
+            "Data Directory Layout & Structure",
+            "Installation Directory Layout",
+            "Page Layout and Tuple Storage"
+          ],
+          "file": "track-01-postgresql-administration-introduction/postgresql-system-architecture.md"
+        },
+        {
+          "id": "pg03-installation",
+          "number": "3",
+          "title": "Installation",
+          "items": [
+            "OS User & Permissions Setup",
+            "Installing PostgreSQL on Linux (CentOS, RHEL, Ubuntu)",
+            "Setting Environment Variables",
+            "Database Cluster Concepts",
+            "Creating a Database Cluster (initdb)",
+            "Starting and Stopping the Server (pg_ctl)",
+            "Connecting to the Server using psql",
+            "Using PostgreSQL Service on Systemd-based Linux"
+          ],
+          "file": "track-01-postgresql-administration-introduction/installation.md"
+        },
+        {
+          "id": "pg04-database-clusters",
+          "number": "4",
+          "title": "Database Clusters",
+          "items": [
+            "Creating a Database Cluster",
+            "initdb Utility and Default Configurations",
+            "Starting, Stopping, and Restarting a Database Cluster",
+            "Connecting to a Database Cluster via psql and pgAdmin",
+            "Reloading PostgreSQL Configuration without Restart",
+            "Viewing Cluster Control Information"
+          ],
+          "file": "track-01-postgresql-administration-introduction/database-clusters.md"
+        },
+        {
+          "id": "pg05-configuration",
+          "number": "5",
+          "title": "Configuration",
+          "items": [
+            "PostgreSQL Configuration File Overview (postgresql.conf, pg_hba.conf, pg_ident.conf)",
+            "Setting PostgreSQL Parameters for Performance",
+            "Access Control & Connection Security (pg_hba.conf)",
+            "Authentication Mechanisms (MD5, SCRAM-SHA-256, Certificate Authentication)",
+            "Memory & Performance Tuning (shared_buffers, work_mem, maintenance_work_mem)",
+            "Query Planner Settings (enable_seqscan, enable_nestloop, random_page_cost)",
+            "WAL Settings for Durability & Replication (wal_level, checkpoint_timeout, archive_mode)",
+            "Log Management & Performance Monitoring",
+            "Background Writer Settings",
+            "Statement Behavior & Execution Costs",
+            "Autovacuum Settings for Database Health"
+          ],
+          "file": "track-01-postgresql-administration-introduction/configuration.md"
+        },
+        {
+          "id": "pg06-creating-and-managing-databases",
+          "number": "6",
+          "title": "Creating and Managing Databases",
+          "items": [
+            "PostgreSQL Object Hierarchy (Cluster → Database → Schema → Table)",
+            "Creating and Managing Databases",
+            "Understanding & Managing Schemas",
+            "Schema Search Path & Best Practices",
+            "Managing Roles, Users & Groups",
+            "Role-Based Access Control (RBAC) & Security Best Practices"
+          ],
+          "file": "track-01-postgresql-administration-introduction/creating-and-managing-databases.md"
+        },
+        {
+          "id": "pg07-postgresql-data-dictionary",
+          "number": "7",
+          "title": "PostgreSQL Data Dictionary",
+          "items": [
+            "Understanding System Catalog Schema (pg_catalog)",
+            "System Information Views & Tables (pg_stat_activity, pg_indexes, pg_tables)",
+            "System Information Functions for Monitoring & Debugging"
+          ],
+          "file": "track-01-postgresql-administration-introduction/postgresql-data-dictionary.md"
+        }
+      ]
+    },
+    {
+      "number": "02",
+      "title": "PostgreSQL Administration & Security",
+      "topics": [
+        {
+          "id": "pg08-psql-introduction",
+          "number": "8",
+          "title": "PSQL - Introduction",
+          "items": [
+            "Command-Line Conventions",
+            "Connecting to PostgreSQL via psql",
+            "Using PSQL Command-Line Parameters",
+            "Entering SQL & PSQL Commands",
+            "PSQL Meta-Commands (\\l, \\dt, \\df)",
+            "Configuring PSQL SET Parameters",
+            "Information Commands & Debugging Queries"
+          ],
+          "file": "track-02-postgresql-administration-security/psql-introduction.md"
+        },
+        {
+          "id": "pg09-pgadmin-iv",
+          "number": "9",
+          "title": "pgAdmin IV",
+          "items": [
+            "Registering a Server & Connecting to PostgreSQL",
+            "Viewing & Editing Data with GUI Tools",
+            "Using the Query Tool for SQL Execution",
+            "Managing Databases, Schemas, Tables, Indexes, Sequences",
+            "Maintaining PostgreSQL Objects (Triggers, Rules, Views)",
+            "Managing PostgreSQL Security & User Permissions"
+          ],
+          "file": "track-02-postgresql-administration-security/pgadmin-iv.md"
+        },
+        {
+          "id": "pg10-security",
+          "number": "10",
+          "title": "Security",
+          "items": [
+            "Authentication vs. Authorization in PostgreSQL",
+            "PostgreSQL Security Layers & Best Practices",
+            "Managing pg_hba.conf for Secure Access",
+            "Users & Object Ownership",
+            "Role-Based Security & Privileges",
+            "Application-Level Security & Secure Connection Parameters"
+          ],
+          "file": "track-02-postgresql-administration-security/security.md"
+        }
+      ]
+    },
+    {
+      "number": "03",
+      "title": "Backup, Recovery & Point-in-Time Recovery",
+      "topics": [
+        {
+          "id": "pg11-backup-and-recovery-point-in-time-recovery-pitr",
+          "number": "11",
+          "title": "Backup and Recovery & Point-in-Time Recovery (PITR)",
+          "items": [
+            "Understanding PostgreSQL Backup Types",
+            "Logical Backups (pg_dump, pg_dumpall)",
+            "Cluster-Wide Backup Strategies",
+            "Offline Copy Backup Methods",
+            "Continuous Archiving & WAL Archival Strategies",
+            "Using pg_basebackup for Physical Backups",
+            "Point-in-Time Recovery (PITR) Hands-On"
+          ],
+          "file": "track-03-backup-recovery-point-in-time-recovery/backup-and-recovery-point-in-time-recovery-pitr.md"
+        },
+        {
+          "id": "pg12-routine-maintenance",
+          "number": "12",
+          "title": "Routine Maintenance",
+          "items": [
+            "Understanding EXPLAIN & EXPLAIN ANALYZE for Query Tuning",
+            "Table Statistics & Performance Monitoring",
+            "Updating Planner Statistics (ANALYZE)",
+            "Vacuuming & Autovacuum Scheduling",
+            "Preventing Transaction ID Wraparound Failures",
+            "Understanding the Visibility Map",
+            "Routine Reindexing & Table Optimization"
+          ],
+          "file": "track-03-backup-recovery-point-in-time-recovery/routine-maintenance.md"
+        },
+        {
+          "id": "pg13-moving-data",
+          "number": "13",
+          "title": "Moving Data",
+          "items": [
+            "Using the COPY Command for Bulk Data Operations",
+            "Real-World Data Migration Examples"
+          ],
+          "file": "track-03-backup-recovery-point-in-time-recovery/moving-data.md"
+        }
+      ]
+    },
+    {
+      "number": "04",
+      "title": "Advanced PostgreSQL Administration & High Availability",
+      "topics": [
+        {
+          "id": "pg14-transactions-and-concurrency",
+          "number": "14",
+          "title": "Transactions and Concurrency",
+          "items": [
+            "ACID Properties in PostgreSQL",
+            "Understanding Transaction Isolation Levels",
+            "Effects of Concurrency on Transactions",
+            "Handling Deadlocks & Transaction Blocking"
+          ],
+          "file": "track-04-advanced-postgresql-administration-high-availability/transactions-and-concurrency.md"
+        },
+        {
+          "id": "pg15-postgresql-upgrades",
+          "number": "15",
+          "title": "PostgreSQL Upgrades",
+          "items": [
+            "Types of Upgrades",
+            "Pre-Upgrade Considerations",
+            "Upgrade Methods (pg_upgrade, pg_dump and pg_restore)",
+            "Performing a Major Version Upgrade",
+            "Handling Post-Upgrade Issues"
+          ],
+          "file": "track-04-advanced-postgresql-administration-high-availability/postgresql-upgrades.md"
+        },
+        {
+          "id": "pg16-high-availability-failover-replication",
+          "number": "16",
+          "title": "High Availability, Failover & Replication",
+          "items": [
+            "Overview of High Availability in PostgreSQL",
+            "Understanding Replication Concepts",
+            "Streaming Replication (Synchronous vs. Asynchronous)",
+            "Logical Replication & Use Cases",
+            "Using Patroni for Automatic Failover",
+            "Pgpool-II & HAProxy for Load Balancing",
+            "Performance Tuning for Replication & HA",
+            "PostgreSQL Performance Optimization: Hardware Configuration; OS-Level Optimization (HugePages, I/O Tuning); Server Parameter Tuning (work_mem, maintenance_work_mem); WAL Parameters & Checkpoint Tuning; Index Tuning & Query Performance Improvement",
+            "Hands-On Labs for Replication & HA"
+          ],
+          "file": "track-04-advanced-postgresql-administration-high-availability/high-availability-failover-replication.md"
+        }
+      ]
+    },
+    {
+      "number": "05",
+      "title": "Cloud Deployment & Oracle to PostgreSQL Migration",
+      "topics": [
+        {
+          "id": "pg17-aws-rds-for-postgresql",
+          "number": "17",
+          "title": "AWS RDS for PostgreSQL",
+          "items": [
+            "Introduction to AWS RDS & Aurora for PostgreSQL",
+            "Setting Up PostgreSQL on AWS RDS",
+            "Automated Backups & High Availability"
+          ],
+          "file": "track-05-cloud-deployment-oracle-to-postgresql-migration/aws-rds-for-postgresql.md"
+        },
+        {
+          "id": "pg18-oracle-to-postgresql-migration",
+          "number": "18",
+          "title": "Oracle to PostgreSQL Migration",
+          "items": [
+            "Understanding Differences Between Oracle & PostgreSQL",
+            "Schema Conversion Using ora2pg",
+            "Migrating Data Using ora2pg & AWS DMS",
+            "Handling PL/SQL to PL/pgSQL Conversion",
+            "Best Practices & Troubleshooting Migration Issues",
+            "Performance Optimization After Migration",
+            "Live Migration Demonstration"
+          ],
+          "file": "track-05-cloud-deployment-oracle-to-postgresql-migration/oracle-to-postgresql-migration.md"
+        }
+      ]
+    }
+  ]
+}
