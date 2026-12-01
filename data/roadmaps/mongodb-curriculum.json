@@ -1,0 +1,951 @@
+{
+  "title": "MongoDB Database Administrator Curriculum",
+  "subtitle": "MongoDB DBA • Architecture • Administration • HA • Sharding • Atlas • Performance",
+  "source": "mongodb-administration.pdf (AKSWAVE Global IT Training), 5 pages. Module titles and listed objectives transcribed from the supplied syllabus.",
+  "modules": [
+    {
+      "number": "01",
+      "title": "Introduction to MongoDB: Basic Architecture and Installation",
+      "topics": [
+        {
+          "id": "database-fundamentals",
+          "number": "1.1",
+          "title": "Understanding the Fundamentals of Databases",
+          "items": [],
+          "file": "track-01-introduction-to-mongodb-basic-architecture-and-installation/01-database-fundamentals.md"
+        },
+        {
+          "id": "database-categories-nosql",
+          "number": "1.2",
+          "title": "Database Categories: What is NoSQL and Why NoSQL?",
+          "items": [],
+          "file": "track-01-introduction-to-mongodb-basic-architecture-and-installation/02-database-categories-nosql.md"
+        },
+        {
+          "id": "benefits-nosql",
+          "number": "1.3",
+          "title": "Benefits of NoSQL over RDBMS",
+          "items": [],
+          "file": "track-01-introduction-to-mongodb-basic-architecture-and-installation/03-benefits-nosql.md"
+        },
+        {
+          "id": "nosql-types-sql-comparison",
+          "number": "1.4",
+          "title": "Types of NoSQL Databases and SQL vs NoSQL Comparison",
+          "items": [],
+          "file": "track-01-introduction-to-mongodb-basic-architecture-and-installation/04-nosql-types-sql-comparison.md"
+        },
+        {
+          "id": "mongodb-design-architecture",
+          "number": "1.5",
+          "title": "Overview of MongoDB: Design Goals, Tools, and Architecture",
+          "items": [],
+          "file": "track-01-introduction-to-mongodb-basic-architecture-and-installation/05-mongodb-design-architecture.md"
+        },
+        {
+          "id": "mongodb-key-concepts",
+          "number": "1.6",
+          "title": "Understanding Key Concepts: Collections, Documents, and Key/Value Pairs",
+          "items": [],
+          "file": "track-01-introduction-to-mongodb-basic-architecture-and-installation/06-mongodb-key-concepts.md"
+        },
+        {
+          "id": "json-bson",
+          "number": "1.7",
+          "title": "Introduction to JSON and BSON Documents",
+          "items": [],
+          "file": "track-01-introduction-to-mongodb-basic-architecture-and-installation/07-json-bson.md"
+        },
+        {
+          "id": "hands-on-environment-setup",
+          "number": "1.8",
+          "title": "Live Hands-On Environment Setup with MongoDB Tools",
+          "items": [],
+          "file": "track-01-introduction-to-mongodb-basic-architecture-and-installation/08-hands-on-environment-setup.md"
+        }
+      ]
+    },
+    {
+      "number": "02",
+      "title": "CRUD Operations",
+      "topics": [
+        {
+          "id": "crud-fundamentals",
+          "number": "2.1",
+          "title": "Fundamentals of CRUD Operations (Create, Read, Update, Delete)",
+          "items": [],
+          "file": "track-02-crud-operations/01-crud-fundamentals.md"
+        },
+        {
+          "id": "crud-concepts-syntax",
+          "number": "2.2",
+          "title": "MongoDB CRUD Concepts and Syntax",
+          "items": [],
+          "file": "track-02-crud-operations/02-crud-concepts-syntax.md"
+        },
+        {
+          "id": "read-write-concerns",
+          "number": "2.3",
+          "title": "Read and Write Concerns: Journaling, Concern Levels",
+          "items": [],
+          "file": "track-02-crud-operations/03-read-write-concerns.md"
+        },
+        {
+          "id": "query-optimization-cursors",
+          "number": "2.4",
+          "title": "Query Optimization and Cursor Behavior in MongoDB",
+          "items": [],
+          "file": "track-02-crud-operations/04-query-optimization-cursors.md"
+        },
+        {
+          "id": "distributed-read-write-queries",
+          "number": "2.5",
+          "title": "Distributed Read & Write Queries",
+          "items": [],
+          "file": "track-02-crud-operations/05-distributed-read-write-queries.md"
+        },
+        {
+          "id": "mongodb-datatypes-crud",
+          "number": "2.6",
+          "title": "MongoDB Datatypes and CRUD Query Syntax (Live Hands-On)",
+          "items": [],
+          "file": "track-02-crud-operations/06-mongodb-datatypes-crud.md"
+        },
+        {
+          "id": "bulk-insert",
+          "number": "2.7",
+          "title": "Batch Insert Operations: Ordered vs Unordered Bulk Insert",
+          "items": [],
+          "file": "track-02-crud-operations/07-bulk-insert.md"
+        },
+        {
+          "id": "retrieving-documents",
+          "number": "2.8",
+          "title": "Retrieving Documents with Equality and Condition Filters",
+          "items": [],
+          "file": "track-02-crud-operations/08-retrieving-documents.md"
+        },
+        {
+          "id": "advanced-query-options",
+          "number": "2.9",
+          "title": "Advanced Query Options: $in, $and, $or Operators; Regular Expressions; Pagination with Cursors",
+          "items": [],
+          "file": "track-02-crud-operations/09-advanced-query-options.md"
+        },
+        {
+          "id": "update-operations",
+          "number": "2.10",
+          "title": "Update Operations: $set, $unset, $inc Modifiers; Upsert Operation",
+          "items": [],
+          "file": "track-02-crud-operations/10-update-operations.md"
+        },
+        {
+          "id": "remove-documents",
+          "number": "2.11",
+          "title": "Removing Documents and Bulk Delete Operations",
+          "items": [],
+          "file": "track-02-crud-operations/11-remove-documents.md"
+        }
+      ]
+    },
+    {
+      "number": "03",
+      "title": "MongoDB Administration",
+      "topics": [
+        {
+          "id": "administration-concepts",
+          "number": "3.1",
+          "title": "Key Administration Concepts in MongoDB",
+          "items": [],
+          "file": "track-03-mongodb-administration/01-administration-concepts.md"
+        },
+        {
+          "id": "database-monitoring",
+          "number": "3.2",
+          "title": "Database Monitoring at Server, Collection, and Database Levels",
+          "items": [],
+          "file": "track-03-mongodb-administration/02-database-monitoring.md"
+        },
+        {
+          "id": "performance-metrics",
+          "number": "3.3",
+          "title": "Performance Metrics: Profiling, Locks, Memory Usage, Page Faults",
+          "items": [],
+          "file": "track-03-mongodb-administration/03-performance-metrics.md"
+        },
+        {
+          "id": "backup-recovery-methods",
+          "number": "3.4",
+          "title": "Backup & Recovery Methods: Exporting & Importing Data, mongodump, mongorestore, and Snapshot Methods",
+          "items": [],
+          "file": "track-03-mongodb-administration/04-backup-recovery-methods.md"
+        },
+        {
+          "id": "runtime-configuration",
+          "number": "3.5",
+          "title": "Runtime Configuration & Best Practices for Production Environments",
+          "items": [],
+          "file": "track-03-mongodb-administration/05-runtime-configuration.md"
+        },
+        {
+          "id": "capped-ttl-collections",
+          "number": "3.6",
+          "title": "Managing Data in MongoDB: Capped Collections, TTL Collections",
+          "items": [],
+          "file": "track-03-mongodb-administration/06-capped-ttl-collections.md"
+        },
+        {
+          "id": "gridfs",
+          "number": "3.7",
+          "title": "GridFS for File Storage",
+          "items": [],
+          "file": "track-03-mongodb-administration/07-gridfs.md"
+        },
+        {
+          "id": "journaling-storage-engines",
+          "number": "3.8",
+          "title": "Journaling Mechanics and Storage Engines",
+          "items": [],
+          "file": "track-03-mongodb-administration/08-journaling-storage-engines.md"
+        },
+        {
+          "id": "performance-diagnosis",
+          "number": "3.9",
+          "title": "Performance Diagnosis and Optimization Strategies",
+          "items": [],
+          "file": "track-03-mongodb-administration/09-performance-diagnosis.md"
+        },
+        {
+          "id": "commands-utilities",
+          "number": "3.10",
+          "title": "MongoDB Commands & Utilities",
+          "items": [],
+          "file": "track-03-mongodb-administration/10-commands-utilities.md"
+        },
+        {
+          "id": "mongodb-management-service",
+          "number": "3.11",
+          "title": "MongoDB Management Service (MMS)",
+          "items": [],
+          "file": "track-03-mongodb-administration/11-mongodb-management-service.md"
+        },
+        {
+          "id": "backup-strategies",
+          "number": "3.12",
+          "title": "Data Backup Strategies: Fsync & Lock, Ops Manager Backup",
+          "items": [],
+          "file": "track-03-mongodb-administration/12-backup-strategies.md"
+        },
+        {
+          "id": "security-implementation",
+          "number": "3.13",
+          "title": "Security Implementation: Authentication, Authorization, and Auditing",
+          "items": [],
+          "file": "track-03-mongodb-administration/13-security-implementation.md"
+        }
+      ]
+    },
+    {
+      "number": "04",
+      "title": "User Management",
+      "topics": [
+        {
+          "id": "indexing-introduction",
+          "number": "4.1",
+          "title": "Introduction to Indexing in MongoDB",
+          "items": [],
+          "file": "track-04-user-management/01-indexing-introduction.md"
+        },
+        {
+          "id": "index-concepts-properties",
+          "number": "4.2",
+          "title": "Index Concepts and Properties",
+          "items": [],
+          "file": "track-04-user-management/02-index-concepts-properties.md"
+        },
+        {
+          "id": "index-types-use-cases",
+          "number": "4.3",
+          "title": "Different Types of Indexes and their Use Cases",
+          "items": [],
+          "file": "track-04-user-management/03-index-types-use-cases.md"
+        },
+        {
+          "id": "index-replica-sets",
+          "number": "4.4",
+          "title": "Index Creation and Management on Replica Sets",
+          "items": [],
+          "file": "track-04-user-management/04-index-replica-sets.md"
+        },
+        {
+          "id": "sorting-text-indexes",
+          "number": "4.5",
+          "title": "Sorting and Text Indexes for Full-Text Search",
+          "items": [],
+          "file": "track-04-user-management/05-sorting-text-indexes.md"
+        },
+        {
+          "id": "index-lifecycle",
+          "number": "4.6",
+          "title": "Creating, Removing, and Rebuilding Indexes",
+          "items": [],
+          "file": "track-04-user-management/06-index-lifecycle.md"
+        },
+        {
+          "id": "index-reporting",
+          "number": "4.7",
+          "title": "Listing and Reporting Index Usage",
+          "items": [],
+          "file": "track-04-user-management/07-index-reporting.md"
+        },
+        {
+          "id": "geospatial-indexing",
+          "number": "4.8",
+          "title": "Geospatial Indexing and MongoDB Query Operators",
+          "items": [],
+          "file": "track-04-user-management/08-geospatial-indexing.md"
+        }
+      ]
+    },
+    {
+      "number": "05",
+      "title": "MongoDB Security",
+      "topics": [
+        {
+          "id": "security-fundamentals",
+          "number": "5.1",
+          "title": "MongoDB Security Fundamentals",
+          "items": [],
+          "file": "track-05-mongodb-security/01-security-fundamentals.md"
+        },
+        {
+          "id": "authentication-authorization",
+          "number": "5.2",
+          "title": "Authentication & Authorization Mechanisms",
+          "items": [],
+          "file": "track-05-mongodb-security/02-authentication-authorization.md"
+        },
+        {
+          "id": "rbac",
+          "number": "5.3",
+          "title": "Role-Based Access Control (RBAC) in MongoDB",
+          "items": [],
+          "file": "track-05-mongodb-security/03-rbac.md"
+        },
+        {
+          "id": "security-best-practices",
+          "number": "5.4",
+          "title": "Security Best Practices for Production Environments",
+          "items": [],
+          "file": "track-05-mongodb-security/04-security-best-practices.md"
+        },
+        {
+          "id": "auditing-compliance",
+          "number": "5.5",
+          "title": "End-to-End Auditing for Compliance",
+          "items": [],
+          "file": "track-05-mongodb-security/05-auditing-compliance.md"
+        },
+        {
+          "id": "encryption-data-protection",
+          "number": "5.6",
+          "title": "Encryption and Data Protection Techniques",
+          "items": [],
+          "file": "track-05-mongodb-security/06-encryption-data-protection.md"
+        }
+      ]
+    },
+    {
+      "number": "06",
+      "title": "Indexing in MongoDB",
+      "topics": [
+        {
+          "id": "indexing-overview",
+          "number": "6.1",
+          "title": "Overview of Indexing and Its Importance",
+          "items": [],
+          "file": "track-06-indexing-in-mongodb/01-indexing-overview.md"
+        },
+        {
+          "id": "index-types-scenarios",
+          "number": "6.2",
+          "title": "Index Types and Usage Scenarios",
+          "items": [],
+          "file": "track-06-indexing-in-mongodb/02-index-types-scenarios.md"
+        },
+        {
+          "id": "single-compound-multikey-geospatial",
+          "number": "6.3",
+          "title": "Single Field, Compound, Multikey, and Geospatial Indexes",
+          "items": [],
+          "file": "track-06-indexing-in-mongodb/03-single-compound-multikey-geospatial.md"
+        },
+        {
+          "id": "text-indexing",
+          "number": "6.4",
+          "title": "Text Indexing and Full-Text Search",
+          "items": [],
+          "file": "track-06-indexing-in-mongodb/04-text-indexing.md"
+        },
+        {
+          "id": "index-management-replica-sets",
+          "number": "6.5",
+          "title": "Index Creation and Management on Replica Sets",
+          "items": [],
+          "file": "track-06-indexing-in-mongodb/05-index-management-replica-sets.md"
+        },
+        {
+          "id": "removing-rebuilding-indexes",
+          "number": "6.6",
+          "title": "Removing and Rebuilding Indexes",
+          "items": [],
+          "file": "track-06-indexing-in-mongodb/06-removing-rebuilding-indexes.md"
+        },
+        {
+          "id": "index-use-measurement",
+          "number": "6.7",
+          "title": "Index Use Measurement and Optimization",
+          "items": [],
+          "file": "track-06-indexing-in-mongodb/07-index-use-measurement.md"
+        },
+        {
+          "id": "index-use-reporting-control",
+          "number": "6.8",
+          "title": "Index Use Reporting & Control",
+          "items": [],
+          "file": "track-06-indexing-in-mongodb/08-index-use-reporting-control.md"
+        }
+      ]
+    },
+    {
+      "number": "07",
+      "title": "High Availability with Replication",
+      "topics": [
+        {
+          "id": "replication-introduction",
+          "number": "7.1",
+          "title": "Introduction to Replication and High Availability",
+          "items": [],
+          "file": "track-07-high-availability-with-replication/01-replication-introduction.md"
+        },
+        {
+          "id": "replica-set-concepts",
+          "number": "7.2",
+          "title": "Replica Sets and Master-Slave Replication Concepts",
+          "items": [],
+          "file": "track-07-high-availability-with-replication/02-replica-set-concepts.md"
+        },
+        {
+          "id": "replication-types",
+          "number": "7.3",
+          "title": "Types of Replication in MongoDB",
+          "items": [],
+          "file": "track-07-high-availability-with-replication/03-replication-types.md"
+        },
+        {
+          "id": "replica-set-setup",
+          "number": "7.4",
+          "title": "Setting Up and Managing Replica Sets",
+          "items": [],
+          "file": "track-07-high-availability-with-replication/04-replica-set-setup.md"
+        },
+        {
+          "id": "automatic-failover",
+          "number": "7.5",
+          "title": "Automatic Failover Mechanism in MongoDB",
+          "items": [],
+          "file": "track-07-high-availability-with-replication/05-automatic-failover.md"
+        },
+        {
+          "id": "write-concerns-levels",
+          "number": "7.6",
+          "title": "Write Concerns and Write Concern Levels",
+          "items": [],
+          "file": "track-07-high-availability-with-replication/06-write-concerns-levels.md"
+        },
+        {
+          "id": "modify-write-concern",
+          "number": "7.7",
+          "title": "Modifying Default Write Concern",
+          "items": [],
+          "file": "track-07-high-availability-with-replication/07-modify-write-concern.md"
+        },
+        {
+          "id": "read-preferences",
+          "number": "7.8",
+          "title": "Read Preferences and Read Preference Modes",
+          "items": [],
+          "file": "track-07-high-availability-with-replication/08-read-preferences.md"
+        },
+        {
+          "id": "blocking-tag-sets",
+          "number": "7.9",
+          "title": "Blocking for Replication & Tag Sets Configuration",
+          "items": [],
+          "file": "track-07-high-availability-with-replication/09-blocking-tag-sets.md"
+        },
+        {
+          "id": "replica-deployment",
+          "number": "7.10",
+          "title": "Deployment Strategies for Replica Sets",
+          "items": [],
+          "file": "track-07-high-availability-with-replication/10-replica-deployment.md"
+        },
+        {
+          "id": "oplog-local-database",
+          "number": "7.11",
+          "title": "Oplog File and Local Database in Replication",
+          "items": [],
+          "file": "track-07-high-availability-with-replication/11-oplog-local-database.md"
+        },
+        {
+          "id": "replication-administration",
+          "number": "7.12",
+          "title": "Replication Administration and Best Practices",
+          "items": [],
+          "file": "track-07-high-availability-with-replication/12-replication-administration.md"
+        }
+      ]
+    },
+    {
+      "number": "08",
+      "title": "Backup & Recovery Strategies",
+      "topics": [
+        {
+          "id": "import-export-data",
+          "number": "8.1",
+          "title": "Importing and Exporting MongoDB Data",
+          "items": [],
+          "file": "track-08-backup-recovery-strategies/01-import-export-data.md"
+        },
+        {
+          "id": "backup-restore-methods",
+          "number": "8.2",
+          "title": "MongoDB Backup and Restore Methods",
+          "items": [],
+          "file": "track-08-backup-recovery-strategies/02-backup-restore-methods.md"
+        },
+        {
+          "id": "point-in-time-recovery",
+          "number": "8.3",
+          "title": "Point-in-Time Recovery for MongoDB",
+          "items": [],
+          "file": "track-08-backup-recovery-strategies/03-point-in-time-recovery.md"
+        },
+        {
+          "id": "restore-replica-sets",
+          "number": "8.4",
+          "title": "Restoring Replica Sets from Backups",
+          "items": [],
+          "file": "track-08-backup-recovery-strategies/04-restore-replica-sets.md"
+        },
+        {
+          "id": "unexpected-shutdown-recovery",
+          "number": "8.5",
+          "title": "Data Recovery after Unexpected Shutdowns",
+          "items": [],
+          "file": "track-08-backup-recovery-strategies/05-unexpected-shutdown-recovery.md"
+        },
+        {
+          "id": "filesystem-snapshots",
+          "number": "8.6",
+          "title": "File System Snapshots for Backup",
+          "items": [],
+          "file": "track-08-backup-recovery-strategies/06-filesystem-snapshots.md"
+        },
+        {
+          "id": "backup-restore-tools",
+          "number": "8.7",
+          "title": "MongoDB Tools for Backup and Restore",
+          "items": [],
+          "file": "track-08-backup-recovery-strategies/07-backup-restore-tools.md"
+        },
+        {
+          "id": "sharded-cluster-backup",
+          "number": "8.8",
+          "title": "Sharded Cluster Backup and Recovery",
+          "items": [],
+          "file": "track-08-backup-recovery-strategies/08-sharded-cluster-backup.md"
+        }
+      ]
+    },
+    {
+      "number": "09",
+      "title": "Aggregation Framework in MongoDB",
+      "topics": [
+        {
+          "id": "aggregation-introduction",
+          "number": "9.1",
+          "title": "Introduction to MongoDB Aggregation Framework",
+          "items": [],
+          "file": "track-09-aggregation-framework-in-mongodb/01-aggregation-introduction.md"
+        },
+        {
+          "id": "aggregation-approaches",
+          "number": "9.2",
+          "title": "Approaches to Aggregation: Pipeline, MapReduce, Single Purpose",
+          "items": [],
+          "file": "track-09-aggregation-framework-in-mongodb/02-aggregation-approaches.md"
+        },
+        {
+          "id": "aggregation-performance",
+          "number": "9.3",
+          "title": "Performance Tuning Techniques",
+          "items": [],
+          "file": "track-09-aggregation-framework-in-mongodb/03-aggregation-performance.md"
+        },
+        {
+          "id": "array-match-projection",
+          "number": "9.4",
+          "title": "Array Exact Match and Projection Operators",
+          "items": [],
+          "file": "track-09-aggregation-framework-in-mongodb/04-array-match-projection.md"
+        },
+        {
+          "id": "where-queries-modifiers",
+          "number": "9.5",
+          "title": "$where Queries and Advanced Modifiers",
+          "items": [],
+          "file": "track-09-aggregation-framework-in-mongodb/05-where-queries-modifiers.md"
+        },
+        {
+          "id": "push-addtoset",
+          "number": "9.6",
+          "title": "$push and $addToSet for Array Operations",
+          "items": [],
+          "file": "track-09-aggregation-framework-in-mongodb/06-push-addtoset.md"
+        },
+        {
+          "id": "positional-array-modifications",
+          "number": "9.7",
+          "title": "Positional Array Modifications",
+          "items": [],
+          "file": "track-09-aggregation-framework-in-mongodb/07-positional-array-modifications.md"
+        },
+        {
+          "id": "pipeline-stages-operators",
+          "number": "9.8",
+          "title": "Aggregation Pipeline Stages and Operators",
+          "items": [],
+          "file": "track-09-aggregation-framework-in-mongodb/08-pipeline-stages-operators.md"
+        },
+        {
+          "id": "indexes-aggregations",
+          "number": "9.9",
+          "title": "Using Indexes in Aggregations",
+          "items": [],
+          "file": "track-09-aggregation-framework-in-mongodb/09-indexes-aggregations.md"
+        },
+        {
+          "id": "geowithin",
+          "number": "9.10",
+          "title": "$GeoWithin Operator and Geospatial Aggregation",
+          "items": [],
+          "file": "track-09-aggregation-framework-in-mongodb/10-geowithin.md"
+        }
+      ]
+    },
+    {
+      "number": "10",
+      "title": "Sharding in MongoDB",
+      "topics": [
+        {
+          "id": "sharding-introduction",
+          "number": "10.1",
+          "title": "What is Sharding? Understanding MongoDB Sharding",
+          "items": [],
+          "file": "track-10-sharding-in-mongodb/01-sharding-introduction.md"
+        },
+        {
+          "id": "sharding-concepts",
+          "number": "10.2",
+          "title": "Concepts: Shards, Shard Keys, Config Servers, Query Routers",
+          "items": [],
+          "file": "track-10-sharding-in-mongodb/02-sharding-concepts.md"
+        },
+        {
+          "id": "sharded-cluster-setup",
+          "number": "10.3",
+          "title": "Setting Up Sharding and Managing Sharded Clusters",
+          "items": [],
+          "file": "track-10-sharding-in-mongodb/03-sharded-cluster-setup.md"
+        },
+        {
+          "id": "sharding-types",
+          "number": "10.4",
+          "title": "Types of Sharding: Hash-Based Sharding; Range-Based Sharding",
+          "items": [],
+          "file": "track-10-sharding-in-mongodb/04-sharding-types.md"
+        },
+        {
+          "id": "shard-key-selection",
+          "number": "10.5",
+          "title": "Choosing the Right Shard Key",
+          "items": [],
+          "file": "track-10-sharding-in-mongodb/05-shard-key-selection.md"
+        },
+        {
+          "id": "shard-key-performance",
+          "number": "10.6",
+          "title": "Impact of Shard Keys on Cluster Performance",
+          "items": [],
+          "file": "track-10-sharding-in-mongodb/06-shard-key-performance.md"
+        },
+        {
+          "id": "production-cluster-architecture",
+          "number": "10.7",
+          "title": "Production Cluster Deployment and Architecture",
+          "items": [],
+          "file": "track-10-sharding-in-mongodb/07-production-cluster-architecture.md"
+        },
+        {
+          "id": "config-server-availability",
+          "number": "10.8",
+          "title": "Config Server Availability and Deployment Patterns",
+          "items": [],
+          "file": "track-10-sharding-in-mongodb/08-config-server-availability.md"
+        },
+        {
+          "id": "splitting-balancing-chunks",
+          "number": "10.9",
+          "title": "Splitting and Balancing Chunks",
+          "items": [],
+          "file": "track-10-sharding-in-mongodb/09-splitting-balancing-chunks.md"
+        },
+        {
+          "id": "shard-balancing-distribution",
+          "number": "10.10",
+          "title": "Shard Balancing and Customized Data Distribution",
+          "items": [],
+          "file": "track-10-sharding-in-mongodb/10-shard-balancing-distribution.md"
+        },
+        {
+          "id": "tag-aware-sharding",
+          "number": "10.11",
+          "title": "Tag-Aware Sharding for Controlled Distribution",
+          "items": [],
+          "file": "track-10-sharding-in-mongodb/11-tag-aware-sharding.md"
+        }
+      ]
+    },
+    {
+      "number": "11",
+      "title": "MongoDB on the Cloud (Atlas) & Ops Manager",
+      "topics": [
+        {
+          "id": "atlas-introduction",
+          "number": "11.1",
+          "title": "Introduction to MongoDB Atlas for Cloud Deployments",
+          "items": [],
+          "file": "track-11-mongodb-on-the-cloud-atlas-ops-manager/01-atlas-introduction.md"
+        },
+        {
+          "id": "mongodb-cloud-products",
+          "number": "11.2",
+          "title": "Exploring MongoDB Cloud Products",
+          "items": [],
+          "file": "track-11-mongodb-on-the-cloud-atlas-ops-manager/02-mongodb-cloud-products.md"
+        },
+        {
+          "id": "atlas-migration",
+          "number": "11.3",
+          "title": "Migrating to MongoDB Atlas from Other Cloud Platforms",
+          "items": [],
+          "file": "track-11-mongodb-on-the-cloud-atlas-ops-manager/03-atlas-migration.md"
+        },
+        {
+          "id": "ops-manager",
+          "number": "11.4",
+          "title": "Using MongoDB Ops Manager for Database Management",
+          "items": [],
+          "file": "track-11-mongodb-on-the-cloud-atlas-ops-manager/04-ops-manager.md"
+        },
+        {
+          "id": "cloud-best-practices",
+          "number": "11.5",
+          "title": "Best Practices for MongoDB Cloud Deployments",
+          "items": [],
+          "file": "track-11-mongodb-on-the-cloud-atlas-ops-manager/05-cloud-best-practices.md"
+        }
+      ]
+    },
+    {
+      "number": "12",
+      "title": "MongoDB Rolling Upgrades",
+      "topics": [
+        {
+          "id": "zero-downtime-upgrades",
+          "number": "12.1",
+          "title": "Achieving Zero-Downtime Rolling Upgrades",
+          "items": [],
+          "file": "track-12-mongodb-rolling-upgrades/01-zero-downtime-upgrades.md"
+        },
+        {
+          "id": "upgrade-process",
+          "number": "12.2",
+          "title": "Step-by-Step MongoDB Upgrade Process",
+          "items": [],
+          "file": "track-12-mongodb-rolling-upgrades/02-upgrade-process.md"
+        },
+        {
+          "id": "replica-sharded-upgrades",
+          "number": "12.3",
+          "title": "Managing Upgrades on Replica Sets and Sharded Clusters",
+          "items": [],
+          "file": "track-12-mongodb-rolling-upgrades/03-replica-sharded-upgrades.md"
+        },
+        {
+          "id": "upgrade-checks",
+          "number": "12.4",
+          "title": "Pre and Post Upgrade Checks",
+          "items": [],
+          "file": "track-12-mongodb-rolling-upgrades/04-upgrade-checks.md"
+        }
+      ]
+    },
+    {
+      "number": "13",
+      "title": "Diagnostics & Troubleshooting",
+      "topics": [
+        {
+          "id": "slow-query-troubleshooting",
+          "number": "13.1",
+          "title": "Troubleshooting Slow Queries in MongoDB",
+          "items": [],
+          "file": "track-13-diagnostics-troubleshooting/01-slow-query-troubleshooting.md"
+        },
+        {
+          "id": "connectivity-latency",
+          "number": "13.2",
+          "title": "Diagnosing Connectivity Issues and Query Latency",
+          "items": [],
+          "file": "track-13-diagnostics-troubleshooting/02-connectivity-latency.md"
+        },
+        {
+          "id": "diagnostic-tools-logs",
+          "number": "13.3",
+          "title": "Understanding Diagnostic Tools and Logs",
+          "items": [],
+          "file": "track-13-diagnostics-troubleshooting/03-diagnostic-tools-logs.md"
+        },
+        {
+          "id": "production-issues",
+          "number": "13.4",
+          "title": "Common Production Issues and Their Solutions",
+          "items": [],
+          "file": "track-13-diagnostics-troubleshooting/04-production-issues.md"
+        },
+        {
+          "id": "realtime-diagnostics",
+          "number": "13.5",
+          "title": "Real-Time Diagnostics with CurrentOp(), ServerStatus(), dbStats()",
+          "items": [],
+          "file": "track-13-diagnostics-troubleshooting/05-realtime-diagnostics.md"
+        },
+        {
+          "id": "oplog-analysis",
+          "number": "13.6",
+          "title": "Analyzing MongoDB Oplog for Issue Identification",
+          "items": [],
+          "file": "track-13-diagnostics-troubleshooting/06-oplog-analysis.md"
+        }
+      ]
+    },
+    {
+      "number": "14",
+      "title": "Debugging & Performance Optimization",
+      "topics": [
+        {
+          "id": "debugging-pitfalls",
+          "number": "14.1",
+          "title": "Debugging in MongoDB: Common Pitfalls and Fixes",
+          "items": [],
+          "file": "track-14-debugging-performance-optimization/01-debugging-pitfalls.md"
+        },
+        {
+          "id": "performance-optimization",
+          "number": "14.2",
+          "title": "Performance Optimization Techniques",
+          "items": [],
+          "file": "track-14-debugging-performance-optimization/02-performance-optimization.md"
+        },
+        {
+          "id": "performance-tools",
+          "number": "14.3",
+          "title": "Tools for Identifying Performance Issues",
+          "items": [],
+          "file": "track-14-debugging-performance-optimization/03-performance-tools.md"
+        },
+        {
+          "id": "performance-factors",
+          "number": "14.4",
+          "title": "Factors Influencing Database Performance",
+          "items": [],
+          "file": "track-14-debugging-performance-optimization/04-performance-factors.md"
+        },
+        {
+          "id": "mvcc",
+          "number": "14.5",
+          "title": "MVCC (Multiversion Concurrency Control) in MongoDB",
+          "items": [],
+          "file": "track-14-debugging-performance-optimization/05-mvcc.md"
+        },
+        {
+          "id": "cloud-tools-performance",
+          "number": "14.6",
+          "title": "Using Cloud Tools: Ops, Atlas, Compass, Studio 3T",
+          "items": [],
+          "file": "track-14-debugging-performance-optimization/06-cloud-tools-performance.md"
+        },
+        {
+          "id": "log-performance-analysis",
+          "number": "14.7",
+          "title": "Interpreting MongoDB Logs for Performance Analysis",
+          "items": [],
+          "file": "track-14-debugging-performance-optimization/07-log-performance-analysis.md"
+        }
+      ]
+    },
+    {
+      "number": "15",
+      "title": "Miscellaneous Concepts",
+      "topics": [
+        {
+          "id": "latest-features-queryable-encryption",
+          "number": "15.1",
+          "title": "Latest Features in MongoDB (including Queryable Encryption)",
+          "items": [],
+          "file": "track-15-miscellaneous-concepts/01-latest-features-queryable-encryption.md"
+        },
+        {
+          "id": "cap-theorem",
+          "number": "15.2",
+          "title": "CAP Theorem with MongoDB",
+          "items": [],
+          "file": "track-15-miscellaneous-concepts/02-cap-theorem.md"
+        },
+        {
+          "id": "acid-base",
+          "number": "15.3",
+          "title": "Understanding ACID & BASE Properties in NoSQL",
+          "items": [],
+          "file": "track-15-miscellaneous-concepts/03-acid-base.md"
+        },
+        {
+          "id": "mongodb-support",
+          "number": "15.4",
+          "title": "Engaging MongoDB Support (MongoDB Inc) for Issue Resolution",
+          "items": [],
+          "file": "track-15-miscellaneous-concepts/04-mongodb-support.md"
+        },
+        {
+          "id": "emerging-trends",
+          "number": "15.5",
+          "title": "Special Topics and Emerging Trends in MongoDB",
+          "items": [],
+          "file": "track-15-miscellaneous-concepts/05-emerging-trends.md"
+        }
+      ]
+    }
+  ]
+}
