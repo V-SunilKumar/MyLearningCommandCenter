@@ -1,0 +1,55 @@
+/* OCI Fullscreen Workspace Fix — fills the complete browser viewport */
+body.oci-learning-active {
+  overflow: hidden !important;
+}
+body.oci-learning-active #contentView {
+  display: block !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 999999 !important;
+  width: 100vw !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  height: 100vh !important;
+  height: 100dvh !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  overflow: auto !important;
+  background: #fff !important;
+}
+body.oci-learning-active #contentView > .oracle-fresh {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: 100% !important;
+  min-height: 100% !important;
+  max-height: none !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+body.oci-learning-active #contentView .of-header {
+  flex: 0 0 auto !important;
+  width: 100% !important;
+}
+body.oci-learning-active #contentView .of-main {
+  flex: 1 1 auto !important;
+  width: 100% !important;
+  min-height: 0 !important;
+  height: auto !important;
+  max-height: none !important;
+}
+body.oci-learning-active #contentView .of-sidebar,
+body.oci-learning-active #contentView .of-notes-panel {
+  min-height: 0 !important;
+}
+body.oci-learning-active #contentView .of-notes-panel {
+  overflow: auto !important;
+}

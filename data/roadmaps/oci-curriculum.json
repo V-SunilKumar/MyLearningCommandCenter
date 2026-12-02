@@ -1,0 +1,1112 @@
+{
+  "title": "Oracle Cloud Infrastructure Curriculum",
+  "subtitle": "OCI Architecture · IAM · Networking · Compute · Storage · Databases · High Availability · Automation",
+  "source": "Oracle-cloud-Infrastructure-syllabus.pdf (7 pages). Source module order and objective wording preserved.",
+  "modules": [
+    {
+      "number": "01",
+      "title": "Introduction to Cloud Computing",
+      "description": "Module 01: Introduction to Cloud Computing",
+      "objectives": [
+        {
+          "id": "oci-01-01",
+          "number": "01",
+          "title": "What is Cloud Computing",
+          "markdownPath": "01/01-01.md"
+        },
+        {
+          "id": "oci-01-02",
+          "number": "02",
+          "title": "Service Models & types of Cloud",
+          "markdownPath": "01/01-02.md"
+        },
+        {
+          "id": "oci-01-03",
+          "number": "03",
+          "title": "Cloud Terminology",
+          "markdownPath": "01/01-03.md"
+        },
+        {
+          "id": "oci-01-04",
+          "number": "04",
+          "title": "Cloud Providers",
+          "markdownPath": "01/01-04.md"
+        },
+        {
+          "id": "oci-01-05",
+          "number": "05",
+          "title": "How Cloud Computing converts CAPITAL EXPENDITURE to OPERATIONAL EXPENDITURE?",
+          "markdownPath": "01/01-05.md"
+        }
+      ]
+    },
+    {
+      "number": "02",
+      "title": "Oracle Cloud Infrastructure Architecture",
+      "description": "Module 02: Oracle Cloud Infrastructure Architecture",
+      "objectives": [
+        {
+          "id": "oci-02-01",
+          "number": "01",
+          "title": "Why OCI?",
+          "markdownPath": "02/02-01.md"
+        },
+        {
+          "id": "oci-02-02",
+          "number": "02",
+          "title": "OCI Global Footprint",
+          "markdownPath": "02/02-02.md"
+        },
+        {
+          "id": "oci-02-03",
+          "number": "03",
+          "title": "OCI Architecture – Regions, Availability Domains (AD) and Fault Domains (FD)",
+          "markdownPath": "02/02-03.md"
+        },
+        {
+          "id": "oci-02-04",
+          "number": "04",
+          "title": "OCI Regions with one AD regions",
+          "markdownPath": "02/02-04.md"
+        },
+        {
+          "id": "oci-02-05",
+          "number": "05",
+          "title": "What factors to consider while choosing a region?",
+          "markdownPath": "02/02-05.md"
+        },
+        {
+          "id": "oci-02-06",
+          "number": "06",
+          "title": "How to avoid single points of failure?",
+          "markdownPath": "02/02-06.md"
+        },
+        {
+          "id": "oci-02-07",
+          "number": "07",
+          "title": "How to design High Availability, Scale and Performance Network within AD",
+          "markdownPath": "02/02-07.md"
+        },
+        {
+          "id": "oci-02-08",
+          "number": "08",
+          "title": "OCI Services Overview",
+          "markdownPath": "02/02-08.md"
+        },
+        {
+          "id": "oci-02-09",
+          "number": "09",
+          "title": "High level overview of the course content",
+          "markdownPath": "02/02-09.md"
+        }
+      ]
+    },
+    {
+      "number": "03",
+      "title": "Oracle Cloud Account Sign Up Process & OCI Console Overview",
+      "description": "Module 03: Oracle Cloud Account Sign Up Process & OCI Console Overview",
+      "objectives": [
+        {
+          "id": "oci-03-01",
+          "number": "01",
+          "title": "Oracle Cloud Account Sign Up Process for Free Tier Account",
+          "markdownPath": "03/03-01.md"
+        },
+        {
+          "id": "oci-03-02",
+          "number": "02",
+          "title": "Oracle Cloud Infrastructure Console Overview",
+          "markdownPath": "03/03-02.md"
+        }
+      ]
+    },
+    {
+      "number": "04",
+      "title": "Identity and Access Management (IAM)",
+      "description": "Module 04: Identity and Access Management (IAM)",
+      "objectives": [
+        {
+          "id": "oci-04-01",
+          "number": "01",
+          "title": "Domains, Users and Groups",
+          "markdownPath": "04/04-01.md"
+        },
+        {
+          "id": "oci-04-02",
+          "number": "02",
+          "title": "Authentication and Authorization in IAM",
+          "markdownPath": "04/04-02.md"
+        },
+        {
+          "id": "oci-04-03",
+          "number": "03",
+          "title": "IAM Policies, Policy Syntax and Verbs & Permissions",
+          "markdownPath": "04/04-03.md"
+        },
+        {
+          "id": "oci-04-04",
+          "number": "04",
+          "title": "IAM Common Policies, Advanced IAM Policies & Advanced Policy Syntax",
+          "markdownPath": "04/04-04.md"
+        },
+        {
+          "id": "oci-04-05",
+          "number": "05",
+          "title": "IAM Compartments, Policy Inheritance and Attachment for Compartments",
+          "markdownPath": "04/04-05.md"
+        },
+        {
+          "id": "oci-04-06",
+          "number": "06",
+          "title": "Moving Compartments and Policy Implications to consider while moving Compartments.",
+          "markdownPath": "04/04-06.md"
+        },
+        {
+          "id": "oci-04-07",
+          "number": "07",
+          "title": "Understand how to use Tags and Audit Service effectively.",
+          "markdownPath": "04/04-07.md"
+        }
+      ]
+    },
+    {
+      "number": "05",
+      "title": "Virtual Cloud Network (VCN)",
+      "description": "Module 05: Virtual Cloud Network (VCN)",
+      "objectives": [
+        {
+          "id": "oci-05-01",
+          "number": "01",
+          "title": "Introduction to Networking Concepts",
+          "markdownPath": "05/05-01.md"
+        },
+        {
+          "id": "oci-05-02",
+          "number": "02",
+          "title": "CIDR Basics",
+          "markdownPath": "05/05-02.md"
+        },
+        {
+          "id": "oci-05-03",
+          "number": "03",
+          "title": "Introduction to Virtual Cloud Network",
+          "markdownPath": "05/05-03.md"
+        },
+        {
+          "id": "oci-05-04",
+          "number": "04",
+          "title": "IP Address range for VCN, Public and Private IP Addresses",
+          "markdownPath": "05/05-04.md"
+        },
+        {
+          "id": "oci-05-05",
+          "number": "05",
+          "title": "Subnets, Gateways and Route Tables",
+          "markdownPath": "05/05-05.md"
+        },
+        {
+          "id": "oci-05-06",
+          "number": "06",
+          "title": "Internet, NAT, Service, Dynamic Gateways",
+          "markdownPath": "05/05-06.md"
+        },
+        {
+          "id": "oci-05-07",
+          "number": "07",
+          "title": "Peering, Local and Remote Peering",
+          "markdownPath": "05/05-07.md"
+        },
+        {
+          "id": "oci-05-08",
+          "number": "08",
+          "title": "Transit Routing, Hub and Spoke & private access.",
+          "markdownPath": "05/05-08.md"
+        },
+        {
+          "id": "oci-05-09",
+          "number": "09",
+          "title": "Security List (SL) and Network Security Group (NSG)",
+          "markdownPath": "05/05-09.md"
+        },
+        {
+          "id": "oci-05-10",
+          "number": "10",
+          "title": "Stateful and Stateless Security Rules",
+          "markdownPath": "05/05-10.md"
+        },
+        {
+          "id": "oci-05-11",
+          "number": "11",
+          "title": "Virtual Cloud Network Summary",
+          "markdownPath": "05/05-11.md"
+        }
+      ]
+    },
+    {
+      "number": "06",
+      "title": "OCI Load Balancer",
+      "description": "Module 06: OCI Load Balancer",
+      "objectives": [
+        {
+          "id": "oci-06-01",
+          "number": "01",
+          "title": "Introduction to OCI Load Balancing Service",
+          "markdownPath": "06/06-01.md"
+        },
+        {
+          "id": "oci-06-02",
+          "number": "02",
+          "title": "Public and Private Load Balancer",
+          "markdownPath": "06/06-02.md"
+        },
+        {
+          "id": "oci-06-03",
+          "number": "03",
+          "title": "Regional Subnets and AD Specific Subnets",
+          "markdownPath": "06/06-03.md"
+        },
+        {
+          "id": "oci-06-04",
+          "number": "04",
+          "title": "Load Balancing Policies and Health Checks",
+          "markdownPath": "06/06-04.md"
+        }
+      ]
+    },
+    {
+      "number": "07",
+      "title": "OCI Compute Service",
+      "description": "Module 07: OCI Compute Service",
+      "objectives": [
+        {
+          "id": "oci-07-01",
+          "number": "01",
+          "title": "Introduction to OCI Compute Service",
+          "markdownPath": "07/07-01.md"
+        },
+        {
+          "id": "oci-07-02",
+          "number": "02",
+          "title": "Bare Metal, VM and Dedicated Hosts",
+          "markdownPath": "07/07-02.md"
+        },
+        {
+          "id": "oci-07-03",
+          "number": "03",
+          "title": "Machine Images, Custom Images and Oracle Provided Images",
+          "markdownPath": "07/07-03.md"
+        },
+        {
+          "id": "oci-07-04",
+          "number": "04",
+          "title": "Image Import/Export, Bring your own Image (BYOI)",
+          "markdownPath": "07/07-04.md"
+        },
+        {
+          "id": "oci-07-05",
+          "number": "05",
+          "title": "Custom Boot Volume, Custom Image versus Boot Volume Backup",
+          "markdownPath": "07/07-05.md"
+        },
+        {
+          "id": "oci-07-06",
+          "number": "06",
+          "title": "Instance Configurations, Pools, Autoscaling",
+          "markdownPath": "07/07-06.md"
+        },
+        {
+          "id": "oci-07-07",
+          "number": "07",
+          "title": "Autoscaling Configurations",
+          "markdownPath": "07/07-07.md"
+        },
+        {
+          "id": "oci-07-08",
+          "number": "08",
+          "title": "Instance Metadata",
+          "markdownPath": "07/07-08.md"
+        },
+        {
+          "id": "oci-07-09",
+          "number": "09",
+          "title": "Instance Lifecycle",
+          "markdownPath": "07/07-09.md"
+        },
+        {
+          "id": "oci-07-10",
+          "number": "10",
+          "title": "OCI Compute Service Summary",
+          "markdownPath": "07/07-10.md"
+        }
+      ]
+    },
+    {
+      "number": "08",
+      "title": "Object Storage",
+      "description": "Module 08: Object Storage",
+      "objectives": [
+        {
+          "id": "oci-08-01",
+          "number": "01",
+          "title": "Introduction",
+          "markdownPath": "08/08-01.md"
+        },
+        {
+          "id": "oci-08-02",
+          "number": "02",
+          "title": "Object Storage Service",
+          "markdownPath": "08/08-02.md"
+        },
+        {
+          "id": "oci-08-03",
+          "number": "03",
+          "title": "Use cases for Object Storage usage.",
+          "markdownPath": "08/08-03.md"
+        },
+        {
+          "id": "oci-08-04",
+          "number": "04",
+          "title": "Object Naming",
+          "markdownPath": "08/08-04.md"
+        },
+        {
+          "id": "oci-08-05",
+          "number": "05",
+          "title": "Object Storage Tiers and Capabilities",
+          "markdownPath": "08/08-05.md"
+        },
+        {
+          "id": "oci-08-06",
+          "number": "06",
+          "title": "Object Storage Access and Authentication",
+          "markdownPath": "08/08-06.md"
+        },
+        {
+          "id": "oci-08-07",
+          "number": "07",
+          "title": "Object lifecycle management",
+          "markdownPath": "08/08-07.md"
+        },
+        {
+          "id": "oci-08-08",
+          "number": "08",
+          "title": "Copying objects from one region to another",
+          "markdownPath": "08/08-08.md"
+        },
+        {
+          "id": "oci-08-09",
+          "number": "09",
+          "title": "Object Storage Summary",
+          "markdownPath": "08/08-09.md"
+        }
+      ]
+    },
+    {
+      "number": "09",
+      "title": "Block & Boot Volumes",
+      "description": "Module 09: Block & Boot Volumes",
+      "objectives": [
+        {
+          "id": "oci-09-01",
+          "number": "01",
+          "title": "Introduction to OCI Storage Services",
+          "markdownPath": "09/09-01.md"
+        },
+        {
+          "id": "oci-09-02",
+          "number": "02",
+          "title": "Block Volume Service",
+          "markdownPath": "09/09-02.md"
+        },
+        {
+          "id": "oci-09-03",
+          "number": "03",
+          "title": "Creating and Attaching Block Volumes",
+          "markdownPath": "09/09-03.md"
+        },
+        {
+          "id": "oci-09-04",
+          "number": "04",
+          "title": "Detaching and Deleting Block Volumes",
+          "markdownPath": "09/09-04.md"
+        },
+        {
+          "id": "oci-09-05",
+          "number": "05",
+          "title": "Block Volume Resize, Back Up and Restoration",
+          "markdownPath": "09/09-05.md"
+        },
+        {
+          "id": "oci-09-06",
+          "number": "06",
+          "title": "Clone, Volume Groups & Boot Volumes",
+          "markdownPath": "09/09-06.md"
+        }
+      ]
+    },
+    {
+      "number": "10",
+      "title": "File Storage Service",
+      "description": "Module 10: File Storage Service",
+      "objectives": [
+        {
+          "id": "oci-10-01",
+          "number": "01",
+          "title": "Introduction to OCI Storage Services",
+          "markdownPath": "10/10-01.md"
+        },
+        {
+          "id": "oci-10-02",
+          "number": "02",
+          "title": "File Storage Service Use Cases",
+          "markdownPath": "10/10-02.md"
+        },
+        {
+          "id": "oci-10-03",
+          "number": "03",
+          "title": "File Storage service Features",
+          "markdownPath": "10/10-03.md"
+        },
+        {
+          "id": "oci-10-04",
+          "number": "04",
+          "title": "Mount Target",
+          "markdownPath": "10/10-04.md"
+        },
+        {
+          "id": "oci-10-05",
+          "number": "05",
+          "title": "File System, FSS Paths, Mounting an OCI File System",
+          "markdownPath": "10/10-05.md"
+        },
+        {
+          "id": "oci-10-06",
+          "number": "06",
+          "title": "File Storage Service Security",
+          "markdownPath": "10/10-06.md"
+        },
+        {
+          "id": "oci-10-07",
+          "number": "07",
+          "title": "Security Lists, Export Option and Snapshots",
+          "markdownPath": "10/10-07.md"
+        }
+      ]
+    },
+    {
+      "number": "11",
+      "title": "Databases",
+      "description": "Module 11: Databases",
+      "objectives": [
+        {
+          "id": "oci-11-01",
+          "number": "01",
+          "title": "Introduction to OCI Database Service",
+          "markdownPath": "11/11-01.md"
+        },
+        {
+          "id": "oci-11-02",
+          "number": "02",
+          "title": "Virtual Machine (VM) Database (DB) Systems",
+          "markdownPath": "11/11-02.md"
+        },
+        {
+          "id": "oci-11-03",
+          "number": "03",
+          "title": "VM DB Systems Storage Architecture",
+          "markdownPath": "11/11-03.md"
+        },
+        {
+          "id": "oci-11-04",
+          "number": "04",
+          "title": "Bare Metal DB Systems",
+          "markdownPath": "11/11-04.md"
+        },
+        {
+          "id": "oci-11-05",
+          "number": "05",
+          "title": "Bare Metal DB Systems Storage Architecture",
+          "markdownPath": "11/11-05.md"
+        },
+        {
+          "id": "oci-11-06",
+          "number": "06",
+          "title": "DB Systems – VM, BM, Exadata",
+          "markdownPath": "11/11-06.md"
+        },
+        {
+          "id": "oci-11-07",
+          "number": "07",
+          "title": "Database Editions, Versions and Options",
+          "markdownPath": "11/11-07.md"
+        },
+        {
+          "id": "oci-11-08",
+          "number": "08",
+          "title": "Managing & Patching DB Systems",
+          "markdownPath": "11/11-08.md"
+        },
+        {
+          "id": "oci-11-09",
+          "number": "09",
+          "title": "Patching DB Systems",
+          "markdownPath": "11/11-09.md"
+        },
+        {
+          "id": "oci-11-10",
+          "number": "10",
+          "title": "Automatic Backup and Restore",
+          "markdownPath": "11/11-10.md"
+        },
+        {
+          "id": "oci-11-11",
+          "number": "11",
+          "title": "High Availability and Scalability",
+          "markdownPath": "11/11-11.md"
+        },
+        {
+          "id": "oci-11-12",
+          "number": "12",
+          "title": "Oracle Data Guard",
+          "markdownPath": "11/11-12.md"
+        }
+      ]
+    },
+    {
+      "number": "12",
+      "title": "Autonomous Databases",
+      "description": "Module 12: Autonomous Databases",
+      "objectives": [
+        {
+          "id": "oci-12-01",
+          "number": "01",
+          "title": "Introduction to OCI Database Service",
+          "markdownPath": "12/12-01.md"
+        },
+        {
+          "id": "oci-12-02",
+          "number": "02",
+          "title": "Autonomous Database Options",
+          "markdownPath": "12/12-02.md"
+        },
+        {
+          "id": "oci-12-03",
+          "number": "03",
+          "title": "Autonomous Database Cloud Deployment Options",
+          "markdownPath": "12/12-03.md"
+        },
+        {
+          "id": "oci-12-04",
+          "number": "04",
+          "title": "Autonomous Database – Fully-Managed and Serverless",
+          "markdownPath": "12/12-04.md"
+        },
+        {
+          "id": "oci-12-05",
+          "number": "05",
+          "title": "Automated Tuning in Autonomous Database",
+          "markdownPath": "12/12-05.md"
+        },
+        {
+          "id": "oci-12-06",
+          "number": "06",
+          "title": "Autonomous Data Warehouse: Architecture",
+          "markdownPath": "12/12-06.md"
+        },
+        {
+          "id": "oci-12-07",
+          "number": "07",
+          "title": "Autonomous Transaction Processing: Architecture",
+          "markdownPath": "12/12-07.md"
+        },
+        {
+          "id": "oci-12-08",
+          "number": "08",
+          "title": "Getting Started with Autonomous Database",
+          "markdownPath": "12/12-08.md"
+        },
+        {
+          "id": "oci-12-09",
+          "number": "09",
+          "title": "Auto Scaling & Securing Autonomous Database (ADB)",
+          "markdownPath": "12/12-09.md"
+        },
+        {
+          "id": "oci-12-10",
+          "number": "10",
+          "title": "Connecting to ADB & troubleshooting connectivity issues",
+          "markdownPath": "12/12-10.md"
+        },
+        {
+          "id": "oci-12-11",
+          "number": "11",
+          "title": "Scaling Your Database & Monitoring",
+          "markdownPath": "12/12-11.md"
+        },
+        {
+          "id": "oci-12-12",
+          "number": "12",
+          "title": "Autonomous Database (ADB) Cloud – Backup and recovery",
+          "markdownPath": "12/12-12.md"
+        },
+        {
+          "id": "oci-12-13",
+          "number": "13",
+          "title": "Autonomous Database Cloud – Cloning",
+          "markdownPath": "12/12-13.md"
+        }
+      ]
+    },
+    {
+      "number": "13",
+      "title": "High Availability and Disaster Recovery",
+      "description": "Module 13: High Availability and Disaster Recovery",
+      "objectives": [
+        {
+          "id": "oci-13-01",
+          "number": "01",
+          "title": "Introduction to High Availability Concepts",
+          "markdownPath": "13/13-01.md"
+        },
+        {
+          "id": "oci-13-02",
+          "number": "02",
+          "title": "Availability Domains & Fault Domains",
+          "markdownPath": "13/13-02.md"
+        },
+        {
+          "id": "oci-13-03",
+          "number": "03",
+          "title": "Avoid Single Points-of-Failure.",
+          "markdownPath": "13/13-03.md"
+        },
+        {
+          "id": "oci-13-04",
+          "number": "04",
+          "title": "Regional and AD Specific Subnets",
+          "markdownPath": "13/13-04.md"
+        },
+        {
+          "id": "oci-13-05",
+          "number": "05",
+          "title": "High Availability for OCI: Connectivity",
+          "markdownPath": "13/13-05.md"
+        },
+        {
+          "id": "oci-13-06",
+          "number": "06",
+          "title": "Configure Load Balancer for High Availability",
+          "markdownPath": "13/13-06.md"
+        }
+      ]
+    },
+    {
+      "number": "14",
+      "title": "Cost Management with Budgets and Quotas",
+      "description": "Module 14: Cost Management with Budgets and Quotas",
+      "objectives": [
+        {
+          "id": "oci-14-01",
+          "number": "01",
+          "title": "Create and Access OCI Budgets",
+          "markdownPath": "14/14-01.md"
+        },
+        {
+          "id": "oci-14-02",
+          "number": "02",
+          "title": "Set up Budgets Alert Emails",
+          "markdownPath": "14/14-02.md"
+        },
+        {
+          "id": "oci-14-03",
+          "number": "03",
+          "title": "Accessing Usage Reports",
+          "markdownPath": "14/14-03.md"
+        },
+        {
+          "id": "oci-14-04",
+          "number": "04",
+          "title": "Service Limits and Usage",
+          "markdownPath": "14/14-04.md"
+        },
+        {
+          "id": "oci-14-05",
+          "number": "05",
+          "title": "Compartment Quotas",
+          "markdownPath": "14/14-05.md"
+        },
+        {
+          "id": "oci-14-06",
+          "number": "06",
+          "title": "Quota Policies with Examples",
+          "markdownPath": "14/14-06.md"
+        },
+        {
+          "id": "oci-14-07",
+          "number": "07",
+          "title": "Cost Management Best Practices",
+          "markdownPath": "14/14-07.md"
+        }
+      ]
+    },
+    {
+      "number": "15",
+      "title": "OCI API, SDK, & CLI",
+      "description": "Module 15: OCI API, SDK, & CLI",
+      "objectives": [
+        {
+          "id": "oci-15-01",
+          "number": "01",
+          "title": "Different Ways to Access OCI",
+          "markdownPath": "15/15-01.md"
+        },
+        {
+          "id": "oci-15-02",
+          "number": "02",
+          "title": "Developer Tools with OCI",
+          "markdownPath": "15/15-02.md"
+        },
+        {
+          "id": "oci-15-03",
+          "number": "03",
+          "title": "Command Line Interface (CLI)",
+          "markdownPath": "15/15-03.md"
+        },
+        {
+          "id": "oci-15-04",
+          "number": "04",
+          "title": "Software Development Tool Kits (SDKs)",
+          "markdownPath": "15/15-04.md"
+        },
+        {
+          "id": "oci-15-05",
+          "number": "05",
+          "title": "Installing & Configuring Oracle Cloud Infrastructure CLI",
+          "markdownPath": "15/15-05.md"
+        },
+        {
+          "id": "oci-15-06",
+          "number": "06",
+          "title": "Working with OCI Services with CLI - Check Connectivity",
+          "markdownPath": "15/15-06.md"
+        }
+      ]
+    },
+    {
+      "number": "16",
+      "title": "OCI Monitoring and Notification Service",
+      "description": "Module 16: OCI Monitoring and Notification Service",
+      "objectives": [
+        {
+          "id": "oci-16-01",
+          "number": "01",
+          "title": "Introduction to OCI Monitoring Service",
+          "markdownPath": "16/16-01.md"
+        },
+        {
+          "id": "oci-16-02",
+          "number": "02",
+          "title": "Metrics, Metric Queries & Alarms",
+          "markdownPath": "16/16-02.md"
+        },
+        {
+          "id": "oci-16-03",
+          "number": "03",
+          "title": "Use cases for OCI Monitoring Service",
+          "markdownPath": "16/16-03.md"
+        },
+        {
+          "id": "oci-16-04",
+          "number": "04",
+          "title": "Introduction to OCI Notification Service",
+          "markdownPath": "16/16-04.md"
+        },
+        {
+          "id": "oci-16-05",
+          "number": "05",
+          "title": "OCI Notifications Use Cases",
+          "markdownPath": "16/16-05.md"
+        }
+      ]
+    },
+    {
+      "number": "17",
+      "title": "Tagging in OCI",
+      "description": "Module 17: Tagging in OCI",
+      "objectives": [
+        {
+          "id": "oci-17-01",
+          "number": "01",
+          "title": "Why do I need tags?",
+          "markdownPath": "17/17-01.md"
+        },
+        {
+          "id": "oci-17-02",
+          "number": "02",
+          "title": "Tags Details & Tag Namespace",
+          "markdownPath": "17/17-02.md"
+        },
+        {
+          "id": "oci-17-03",
+          "number": "03",
+          "title": "Searching and Securing Tags",
+          "markdownPath": "17/17-03.md"
+        },
+        {
+          "id": "oci-17-04",
+          "number": "04",
+          "title": "Automating Tag Application",
+          "markdownPath": "17/17-04.md"
+        },
+        {
+          "id": "oci-17-05",
+          "number": "05",
+          "title": "Working with Defined Tags",
+          "markdownPath": "17/17-05.md"
+        },
+        {
+          "id": "oci-17-06",
+          "number": "06",
+          "title": "Defined Tags Work with Policies",
+          "markdownPath": "17/17-06.md"
+        }
+      ]
+    },
+    {
+      "number": "18",
+      "title": "Career preparation",
+      "description": "Module 18: Career preparation",
+      "objectives": [
+        {
+          "id": "oci-18-01",
+          "number": "01",
+          "title": "OCI Cloud Engineer",
+          "markdownPath": "18/18-01.md"
+        },
+        {
+          "id": "oci-18-02",
+          "number": "02",
+          "title": "Oracle Cloud Infrastructure Administrator",
+          "markdownPath": "18/18-02.md"
+        },
+        {
+          "id": "oci-18-03",
+          "number": "03",
+          "title": "OCI Solutions Architect",
+          "markdownPath": "18/18-03.md"
+        },
+        {
+          "id": "oci-18-04",
+          "number": "04",
+          "title": "OCI Cloud Operations Engineer",
+          "markdownPath": "18/18-04.md"
+        },
+        {
+          "id": "oci-18-05",
+          "number": "05",
+          "title": "OCI Infrastructure Engineer",
+          "markdownPath": "18/18-05.md"
+        },
+        {
+          "id": "oci-18-06",
+          "number": "06",
+          "title": "Cloud Support Engineer",
+          "markdownPath": "18/18-06.md"
+        },
+        {
+          "id": "oci-18-07",
+          "number": "07",
+          "title": "OCI DevOps Engineer",
+          "markdownPath": "18/18-07.md"
+        },
+        {
+          "id": "oci-18-08",
+          "number": "08",
+          "title": "Cloud Database Administrator",
+          "markdownPath": "18/18-08.md"
+        },
+        {
+          "id": "oci-18-09",
+          "number": "09",
+          "title": "Oracle Cloud Security Engineer",
+          "markdownPath": "18/18-09.md"
+        },
+        {
+          "id": "oci-18-10",
+          "number": "10",
+          "title": "Cloud Migration Engineer",
+          "markdownPath": "18/18-10.md"
+        }
+      ]
+    },
+    {
+      "number": "19",
+      "title": "Tools & Technologies Covered",
+      "description": "Module 19: Tools & Technologies Covered",
+      "objectives": [
+        {
+          "id": "oci-19-01",
+          "number": "01",
+          "title": "Oracle Cloud Infrastructure (OCI)",
+          "markdownPath": "19/19-01.md"
+        },
+        {
+          "id": "oci-19-02",
+          "number": "02",
+          "title": "OCI Compute",
+          "markdownPath": "19/19-02.md"
+        },
+        {
+          "id": "oci-19-03",
+          "number": "03",
+          "title": "OCI Virtual Cloud Network (VCN)",
+          "markdownPath": "19/19-03.md"
+        },
+        {
+          "id": "oci-19-04",
+          "number": "04",
+          "title": "Subnets, Route Tables & Security Lists",
+          "markdownPath": "19/19-04.md"
+        },
+        {
+          "id": "oci-19-05",
+          "number": "05",
+          "title": "Internet Gateway & NAT Gateway",
+          "markdownPath": "19/19-05.md"
+        },
+        {
+          "id": "oci-19-06",
+          "number": "06",
+          "title": "OCI Load Balancer",
+          "markdownPath": "19/19-06.md"
+        },
+        {
+          "id": "oci-19-07",
+          "number": "07",
+          "title": "OCI Object Storage",
+          "markdownPath": "19/19-07.md"
+        },
+        {
+          "id": "oci-19-08",
+          "number": "08",
+          "title": "OCI Block Volume",
+          "markdownPath": "19/19-08.md"
+        },
+        {
+          "id": "oci-19-09",
+          "number": "09",
+          "title": "OCI File Storage",
+          "markdownPath": "19/19-09.md"
+        },
+        {
+          "id": "oci-19-10",
+          "number": "10",
+          "title": "OCI Autonomous Database",
+          "markdownPath": "19/19-10.md"
+        },
+        {
+          "id": "oci-19-11",
+          "number": "11",
+          "title": "OCI Database Cloud Services",
+          "markdownPath": "19/19-11.md"
+        },
+        {
+          "id": "oci-19-12",
+          "number": "12",
+          "title": "OCI Identity and Access Management (IAM)",
+          "markdownPath": "19/19-12.md"
+        },
+        {
+          "id": "oci-19-13",
+          "number": "13",
+          "title": "OCI Vault & Key Management",
+          "markdownPath": "19/19-13.md"
+        },
+        {
+          "id": "oci-19-14",
+          "number": "14",
+          "title": "OCI Monitoring & Logging",
+          "markdownPath": "19/19-14.md"
+        },
+        {
+          "id": "oci-19-15",
+          "number": "15",
+          "title": "OCI Notifications",
+          "markdownPath": "19/19-15.md"
+        },
+        {
+          "id": "oci-19-16",
+          "number": "16",
+          "title": "OCI DNS",
+          "markdownPath": "19/19-16.md"
+        },
+        {
+          "id": "oci-19-17",
+          "number": "17",
+          "title": "OCI Bastion",
+          "markdownPath": "19/19-17.md"
+        },
+        {
+          "id": "oci-19-18",
+          "number": "18",
+          "title": "OCI Resource Manager",
+          "markdownPath": "19/19-18.md"
+        },
+        {
+          "id": "oci-19-19",
+          "number": "19",
+          "title": "OCI CLI",
+          "markdownPath": "19/19-19.md"
+        },
+        {
+          "id": "oci-19-20",
+          "number": "20",
+          "title": "Terraform for OCI",
+          "markdownPath": "19/19-20.md"
+        },
+        {
+          "id": "oci-19-21",
+          "number": "21",
+          "title": "Oracle Cloud Shell",
+          "markdownPath": "19/19-21.md"
+        },
+        {
+          "id": "oci-19-22",
+          "number": "22",
+          "title": "OCI Console",
+          "markdownPath": "19/19-22.md"
+        },
+        {
+          "id": "oci-19-23",
+          "number": "23",
+          "title": "Linux Administration",
+          "markdownPath": "19/19-23.md"
+        },
+        {
+          "id": "oci-19-24",
+          "number": "24",
+          "title": "Git & GitHub",
+          "markdownPath": "19/19-24.md"
+        },
+        {
+          "id": "oci-19-25",
+          "number": "25",
+          "title": "Docker",
+          "markdownPath": "19/19-25.md"
+        },
+        {
+          "id": "oci-19-26",
+          "number": "26",
+          "title": "Kubernetes / OKE",
+          "markdownPath": "19/19-26.md"
+        },
+        {
+          "id": "oci-19-27",
+          "number": "27",
+          "title": "CI/CD and DevOps fundamentals",
+          "markdownPath": "19/19-27.md"
+        }
+      ]
+    }
+  ]
+}
