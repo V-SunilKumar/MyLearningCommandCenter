@@ -1,0 +1,65 @@
+/* Azure Learning Workspace — visual system aligned with Oracle workspace */
+.azure-fresh{--az-ink:#182b3f;--az-muted:#697b8d;--az-line:#dce5ed;--az-blue:#0078d4;--az-blue-dark:#06345b;--az-pale:#eaf4fc;width:100%;min-height:calc(100vh - 120px);background:#fbfdff;color:var(--az-ink);border:1px solid #dce5ed;border-radius:5px;overflow:hidden;font:14px "Segoe UI",Arial,sans-serif}
+.azure-fresh *{box-sizing:border-box}
+.az-header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:19px 24px;background:#092b4c;color:#f8fbff;border-bottom:1px solid #155b91}
+.az-brand{display:flex;align-items:center;gap:14px;min-width:0}
+.az-mark{width:36px;height:36px;display:grid;place-items:center;flex:none;color:#fff;font:800 22px/1 "Segoe UI",Arial;border:2px solid #49a5e8;transform:rotate(45deg);border-radius:8px}
+.az-mark::first-letter{transform:rotate(-45deg)}
+.az-eyebrow{font-size:9px;letter-spacing:1.7px;color:#8fc9f2;font-weight:800;margin-bottom:3px}
+.az-brand h1{font:normal 21px/1.25 Georgia,"Times New Roman",serif;color:#fff;margin:0}
+.az-brand p{font-size:10px;color:#c5d8e8;margin:4px 0 0}
+.az-actions{display:flex;gap:8px;flex-wrap:wrap}
+.az-action{display:inline-flex;align-items:center;justify-content:center;padding:8px 11px;border:1px solid #46769e;border-radius:4px;background:#123d62;color:#f8fbff;text-decoration:none;font:600 10px "Segoe UI",Arial,sans-serif;cursor:pointer}
+.az-resource{border-color:#3b91d0;background:#075b98}.az-action:hover{background:#1b527e}
+.az-path-banner{padding:17px 25px;background:#e8f3fb;color:#17466d;font:14px/1.55 Georgia,"Times New Roman",serif;border-bottom:5px solid #1685cf}
+.az-main{display:grid;grid-template-columns:310px minmax(0,1fr);min-height:calc(100vh - 255px);background:#fff}
+.az-sidebar{min-width:0;padding:18px 14px;background:#fff;border-right:1px solid var(--az-line);display:flex;flex-direction:column}
+.az-sidebar-title{font-size:10px;letter-spacing:1.35px;font-weight:850;color:#23445e;margin:0 0 5px}.az-sidebar-title span{float:right;color:#0078d4}
+.az-sidebar-hint{font-size:10px;color:#8495a4;margin:0 0 10px}
+.az-progress{padding:9px 0 12px;font-size:9px;color:#62798d}.az-progress-track{height:5px;background:#e8eff5;border-radius:6px;margin-top:6px;overflow:hidden}.az-progress-track i{display:block;width:0;height:100%;background:#0785d1;transition:width .2s}
+.az-tree{height:calc(100vh - 360px);min-height:420px;overflow:auto;padding:1px 7px 12px 0;scrollbar-width:thin;scrollbar-color:#9bb7cd #eff4f8}
+.az-track-group{margin:0 0 4px}
+.az-track-button{display:grid;grid-template-columns:25px minmax(0,1fr) 22px 12px;gap:5px;align-items:center;width:100%;text-align:left;padding:8px;border:1px solid transparent;border-radius:5px;background:transparent;color:#30485d;cursor:pointer}
+.az-track-button:hover,.az-track-group.is-open>.az-track-button{background:#eaf4fc;border-color:#c8dfef;color:#163d5c}
+.az-track-number{font-size:10px;font-weight:850;color:#0078d4}.az-track-name{font-size:10.5px;line-height:1.35;font-weight:700}.az-track-count{font-size:9px;color:#1685cf;text-align:right}.az-chevron{font-size:14px;color:#8296a7;transition:transform .15s}.az-track-group.is-open>.az-track-button .az-chevron{transform:rotate(90deg)}
+.az-track-children{display:none;margin:3px 0 7px 31px;padding:2px 0 2px 9px;border-left:1px solid #c9ddeb}.az-track-group.is-open>.az-track-children{display:block}
+.az-objective-button{display:grid;grid-template-columns:8px minmax(0,1fr) 12px;gap:6px;align-items:start;width:100%;text-align:left;border:0;border-radius:4px;background:transparent;color:#536a7e;padding:6px 7px;font:10px/1.4 "Segoe UI",Arial,sans-serif;cursor:pointer}
+.az-objective-button:hover,.az-objective-button.is-active{background:#edf6fc;color:#075b98}.az-objective-button.is-active{border-left:2px solid #0785d1;font-weight:700}.az-objective-dot{width:5px;height:5px;margin-top:4px;border-radius:50%;background:#8bb9d9}.az-done{font-weight:900;color:#16834a}
+.az-panel{min-width:0;padding:23px 28px 30px;background:#fff;display:flex;flex-direction:column}
+.az-topic-meta{font-size:9px;letter-spacing:1.5px;color:#0877bd;font-weight:850;margin:1px 0 8px}.az-topic-title{font:normal 25px/1.3 Georgia,"Times New Roman",serif;color:#172e43;margin:0 0 8px}.az-topic-description{font-size:11px;color:#82909d;margin:0 0 16px}
+.az-objectives{background:#eef6fc;border:1px solid #d6e8f5;border-left:3px solid #0785d1;border-radius:5px;padding:14px 17px;margin:0 0 15px}.az-objectives-title{font-size:10px;letter-spacing:1.15px;color:#12699e;font-weight:850;margin:0 0 10px}.az-objectives ul{padding-left:18px;margin:0}.az-objectives li{font-size:11.5px;line-height:1.5;color:#3d566b}
+.az-status-row{display:flex;align-items:center;gap:10px;margin:0 0 10px;color:#526a7d;font-size:11px}.az-status-row select{padding:6px 9px;border:1px solid #cbdbe8;border-radius:4px;color:#23445e;background:#fff;font:11px "Segoe UI",Arial}
+.az-divider{border:0;border-top:1px solid #dfe7ee;margin:5px 0 0;width:100%}
+.az-writing{flex:1;min-height:calc(100vh - 450px);padding:10px 2px 28px;outline:0;white-space:pre-wrap;overflow-wrap:anywhere;color:#2c3f50;font:13px/1.75 "Segoe UI",Arial,sans-serif;caret-color:#0785d1}
+.az-writing:empty:before{content:attr(data-placeholder);color:#a3b0bb;pointer-events:none}.az-edit-row{margin:8px 0 0;font-size:10px}.az-edit-row a{color:#0877bd;text-decoration:none}.az-error{margin:20px;padding:20px;border:1px solid #f0c6c6;background:#fff7f7;color:#6d2929;border-radius:5px}
+@media(max-width:850px){.az-main{grid-template-columns:275px minmax(0,1fr)}.az-header{align-items:flex-start;flex-direction:column}.az-actions{gap:7px}}
+@media(max-width:680px){.az-main{grid-template-columns:1fr;grid-template-rows:minmax(190px,38vh) minmax(0,1fr);overflow:auto}.az-sidebar{height:auto;max-height:38vh}.az-tree{height:auto;max-height:30vh;min-height:0}.az-panel{min-height:50vh;padding:18px}.az-header{padding:15px}.az-brand h1{font-size:18px}}
+
+
+/* Azure fullscreen mode — mirrors the Oracle workspace shell behavior */
+body.azure-learning-active .app-shell{height:100vh!important;min-height:100vh!important;max-height:100vh!important;display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important;overflow:hidden!important}
+body.azure-learning-active .sidebar,
+body.azure-learning-active .footer{display:none!important}
+body.azure-learning-active .main-area{grid-column:1/-1!important;grid-row:1/-1!important;min-width:0!important;min-height:0!important;height:100vh!important;max-height:100vh!important;overflow:hidden!important}
+body.azure-learning-active .topbar{display:none!important}
+body.azure-learning-active .content-view,
+body.azure-learning-active #contentView{grid-column:1/-1!important;grid-row:1/-1!important;width:100%!important;height:100vh!important;min-height:0!important;max-height:100vh!important;margin:0!important;padding:0!important;overflow:hidden!important;border:0!important;border-radius:0!important}
+body.azure-learning-active #contentView.hidden{display:block!important}
+body.azure-learning-active .azure-fresh{width:100%!important;height:100vh!important;min-height:0!important;max-height:100vh!important;border:0!important;border-radius:0!important;display:flex!important;flex-direction:column!important;overflow:hidden!important}
+body.azure-learning-active .az-header,
+body.azure-learning-active .az-path-banner{flex:0 0 auto!important}
+body.azure-learning-active .az-main{flex:1 1 auto!important;min-height:0!important;height:auto!important;overflow:hidden!important}
+body.azure-learning-active .az-sidebar,
+body.azure-learning-active .az-panel{min-height:0!important;overflow:hidden!important}
+body.azure-learning-active .az-tree{height:auto!important;min-height:0!important;flex:1 1 auto!important;overflow:auto!important}
+body.azure-learning-active .az-panel{overflow:auto!important}
+body.azure-learning-active .az-writing{min-height:180px!important;flex:1 0 auto!important}
+body.azure-learning-active .az-edit-row{flex:0 0 auto!important;padding:12px 0 4px!important;border-top:1px solid #e1e8ef!important}
+body.azure-learning-active .az-edit-row a{font-weight:700!important;text-decoration:none!important}
+body.azure-learning-active .az-edit-row a:hover{text-decoration:underline!important}
+@media(max-width:680px){
+ body.azure-learning-active .az-main{grid-template-columns:1fr!important;grid-template-rows:minmax(180px,36vh) minmax(0,1fr)!important}
+ body.azure-learning-active .az-sidebar{max-height:36vh!important}
+ body.azure-learning-active .az-tree{max-height:none!important}
+ body.azure-learning-active .az-panel{min-height:0!important}
+}

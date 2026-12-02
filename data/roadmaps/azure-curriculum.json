@@ -1,0 +1,1125 @@
+{
+  "technologyId": "azure",
+  "technologyName": "Microsoft Azure",
+  "title": "Microsoft Azure Cloud Solutions Curriculum",
+  "source": "Azure_Training_Curicullam_AZ103_AZ300_Ver.3.0 (1).docx",
+  "certificationCoverage": [
+    "AZ-900",
+    "AZ-104",
+    "AZ-305",
+    "AZ-400"
+  ],
+  "duration": "60 Hours (2 Months)",
+  "modules": [
+    {
+      "number": "01",
+      "id": "module-01",
+      "title": "Introduction to Azure",
+      "topics": [
+        "Cloud technology overview",
+        "Overview of Azure",
+        "Managing Azure with the Azure portal",
+        "Managing Azure with Windows PowerShell",
+        "Overview of Azure Resource Manager",
+        "Azure management services"
+      ],
+      "objectives": [
+        {
+          "id": "az-01-01-cloud-technology-overview",
+          "title": "Cloud technology overview",
+          "markdownPath": "01/01-01.md"
+        },
+        {
+          "id": "az-01-02-overview-of-azure",
+          "title": "Overview of Azure",
+          "markdownPath": "01/01-02.md"
+        },
+        {
+          "id": "az-01-03-managing-azure-with-the-azure-portal",
+          "title": "Managing Azure with the Azure portal",
+          "markdownPath": "01/01-03.md"
+        },
+        {
+          "id": "az-01-04-managing-azure-with-windows-powershell",
+          "title": "Managing Azure with Windows PowerShell",
+          "markdownPath": "01/01-04.md"
+        },
+        {
+          "id": "az-01-05-overview-of-azure-resource-manager",
+          "title": "Overview of Azure Resource Manager",
+          "markdownPath": "01/01-05.md"
+        },
+        {
+          "id": "az-01-06-azure-management-services",
+          "title": "Azure management services",
+          "markdownPath": "01/01-06.md"
+        }
+      ]
+    },
+    {
+      "number": "02",
+      "id": "module-02",
+      "title": "Implementing and managing Azure networking",
+      "topics": [
+        "Overview of Azure networking",
+        "Implementing and managing Azure virtual networks",
+        "Configuring Azure virtual networks",
+        "Configuring Azure virtual network connectivity",
+        "Configuring the Public & Private Subnets",
+        "Configuring Hub & Spoke Architecture",
+        "Configuring Virtual Network Region Peering",
+        "Understanding Azure to On-Prem Connectivity",
+        "Deploying Azure Virtual Network Gateway",
+        "Understanding User Defined Routes(UDR)",
+        "Configuring Azure Virtual Network Gateway with AWS over IPSec VPN",
+        "Implementing Azure Service End Points"
+      ],
+      "objectives": [
+        {
+          "id": "az-02-01-overview-of-azure-networking",
+          "title": "Overview of Azure networking",
+          "markdownPath": "02/02-01.md"
+        },
+        {
+          "id": "az-02-02-implementing-and-managing-azure-virtual-networks",
+          "title": "Implementing and managing Azure virtual networks",
+          "markdownPath": "02/02-02.md"
+        },
+        {
+          "id": "az-02-03-configuring-azure-virtual-networks",
+          "title": "Configuring Azure virtual networks",
+          "markdownPath": "02/02-03.md"
+        },
+        {
+          "id": "az-02-04-configuring-azure-virtual-network-connectivity",
+          "title": "Configuring Azure virtual network connectivity",
+          "markdownPath": "02/02-04.md"
+        },
+        {
+          "id": "az-02-05-configuring-the-public-private-subnets",
+          "title": "Configuring the Public & Private Subnets",
+          "markdownPath": "02/02-05.md"
+        },
+        {
+          "id": "az-02-06-configuring-hub-spoke-architecture",
+          "title": "Configuring Hub & Spoke Architecture",
+          "markdownPath": "02/02-06.md"
+        },
+        {
+          "id": "az-02-07-configuring-virtual-network-region-peering",
+          "title": "Configuring Virtual Network Region Peering",
+          "markdownPath": "02/02-07.md"
+        },
+        {
+          "id": "az-02-08-understanding-azure-to-on-prem-connectivity",
+          "title": "Understanding Azure to On-Prem Connectivity",
+          "markdownPath": "02/02-08.md"
+        },
+        {
+          "id": "az-02-09-deploying-azure-virtual-network-gateway",
+          "title": "Deploying Azure Virtual Network Gateway",
+          "markdownPath": "02/02-09.md"
+        },
+        {
+          "id": "az-02-10-understanding-user-defined-routes-udr",
+          "title": "Understanding User Defined Routes(UDR)",
+          "markdownPath": "02/02-10.md"
+        },
+        {
+          "id": "az-02-11-configuring-azure-virtual-network-gateway-with-a",
+          "title": "Configuring Azure Virtual Network Gateway with AWS over IPSec VPN",
+          "markdownPath": "02/02-11.md"
+        },
+        {
+          "id": "az-02-12-implementing-azure-service-end-points",
+          "title": "Implementing Azure Service End Points",
+          "markdownPath": "02/02-12.md"
+        }
+      ]
+    },
+    {
+      "number": "03",
+      "id": "module-03",
+      "title": "Understanding and Configuring  Network Security Groups(NSG) - Azure Security",
+      "topics": [
+        "Understanding Azure Network Security Groups(NSG)",
+        "Creating and Updating Inbound & Outbound Security Rules",
+        "Understanding NSG Rule Hierarchy",
+        "Testing Network Security Groups and learning rule priority",
+        "Creating NSG Rules with Service tags",
+        "Understanding Application Security Groups (ASG)",
+        "Creating NSG with Application Security Groups"
+      ],
+      "objectives": [
+        {
+          "id": "az-03-01-understanding-azure-network-security-groups-nsg",
+          "title": "Understanding Azure Network Security Groups(NSG)",
+          "markdownPath": "03/03-01.md"
+        },
+        {
+          "id": "az-03-02-creating-and-updating-inbound-outbound-security-",
+          "title": "Creating and Updating Inbound & Outbound Security Rules",
+          "markdownPath": "03/03-02.md"
+        },
+        {
+          "id": "az-03-03-understanding-nsg-rule-hierarchy",
+          "title": "Understanding NSG Rule Hierarchy",
+          "markdownPath": "03/03-03.md"
+        },
+        {
+          "id": "az-03-04-testing-network-security-groups-and-learning-rul",
+          "title": "Testing Network Security Groups and learning rule priority",
+          "markdownPath": "03/03-04.md"
+        },
+        {
+          "id": "az-03-05-creating-nsg-rules-with-service-tags",
+          "title": "Creating NSG Rules with Service tags",
+          "markdownPath": "03/03-05.md"
+        },
+        {
+          "id": "az-03-06-understanding-application-security-groups-asg",
+          "title": "Understanding Application Security Groups (ASG)",
+          "markdownPath": "03/03-06.md"
+        },
+        {
+          "id": "az-03-07-creating-nsg-with-application-security-groups",
+          "title": "Creating NSG with Application Security Groups",
+          "markdownPath": "03/03-07.md"
+        }
+      ]
+    },
+    {
+      "number": "04",
+      "id": "module-04",
+      "title": "Understanding and Configuring  Azure Firewall - Azure Security",
+      "topics": [
+        "Overview of Azure Firewall as a Service",
+        "Creating UDR and AzureFirewallSubnet",
+        "Deploy Azure Firewall",
+        "Configure routing on UDR and assigning to subnets",
+        "Create Network Rule Collection and check the traffic",
+        "Create Application Rule Collection and block traffic to websites",
+        "Understand SNAT and DNAT in Azure Firewall",
+        "Creating DNAT for Azure machine using Azure Firewall"
+      ],
+      "objectives": [
+        {
+          "id": "az-04-01-overview-of-azure-firewall-as-a-service",
+          "title": "Overview of Azure Firewall as a Service",
+          "markdownPath": "04/04-01.md"
+        },
+        {
+          "id": "az-04-02-creating-udr-and-azurefirewallsubnet",
+          "title": "Creating UDR and AzureFirewallSubnet",
+          "markdownPath": "04/04-02.md"
+        },
+        {
+          "id": "az-04-03-deploy-azure-firewall",
+          "title": "Deploy Azure Firewall",
+          "markdownPath": "04/04-03.md"
+        },
+        {
+          "id": "az-04-04-configure-routing-on-udr-and-assigning-to-subnet",
+          "title": "Configure routing on UDR and assigning to subnets",
+          "markdownPath": "04/04-04.md"
+        },
+        {
+          "id": "az-04-05-create-network-rule-collection-and-check-the-tra",
+          "title": "Create Network Rule Collection and check the traffic",
+          "markdownPath": "04/04-05.md"
+        },
+        {
+          "id": "az-04-06-create-application-rule-collection-and-block-tra",
+          "title": "Create Application Rule Collection and block traffic to websites",
+          "markdownPath": "04/04-06.md"
+        },
+        {
+          "id": "az-04-07-understand-snat-and-dnat-in-azure-firewall",
+          "title": "Understand SNAT and DNAT in Azure Firewall",
+          "markdownPath": "04/04-07.md"
+        },
+        {
+          "id": "az-04-08-creating-dnat-for-azure-machine-using-azure-fire",
+          "title": "Creating DNAT for Azure machine using Azure Firewall",
+          "markdownPath": "04/04-08.md"
+        }
+      ]
+    },
+    {
+      "number": "05",
+      "id": "module-05",
+      "title": "Implementing & Configuring Azure Virtual  Machines",
+      "topics": [
+        "Overview Azure virtual machines",
+        "Deploy virtual machines in Azure portal",
+        "Deploy virtual machines using Azure CLI",
+        "Managing Azure Virtual machine storage",
+        "Understanding Availability sets, Fault Domain & Update Domain",
+        "Creating & placing virtual machines in Availability Sets"
+      ],
+      "objectives": [
+        {
+          "id": "az-05-01-overview-azure-virtual-machines",
+          "title": "Overview Azure virtual machines",
+          "markdownPath": "05/05-01.md"
+        },
+        {
+          "id": "az-05-02-deploy-virtual-machines-in-azure-portal",
+          "title": "Deploy virtual machines in Azure portal",
+          "markdownPath": "05/05-02.md"
+        },
+        {
+          "id": "az-05-03-deploy-virtual-machines-using-azure-cli",
+          "title": "Deploy virtual machines using Azure CLI",
+          "markdownPath": "05/05-03.md"
+        },
+        {
+          "id": "az-05-04-managing-azure-virtual-machine-storage",
+          "title": "Managing Azure Virtual machine storage",
+          "markdownPath": "05/05-04.md"
+        },
+        {
+          "id": "az-05-05-understanding-availability-sets-fault-domain-upd",
+          "title": "Understanding Availability sets, Fault Domain & Update Domain",
+          "markdownPath": "05/05-05.md"
+        },
+        {
+          "id": "az-05-06-creating-placing-virtual-machines-in-availabilit",
+          "title": "Creating & placing virtual machines in Availability Sets",
+          "markdownPath": "05/05-06.md"
+        }
+      ]
+    },
+    {
+      "number": "06",
+      "id": "module-06",
+      "title": "Designing & Implementing  Azure Load Balancing",
+      "topics": [
+        "Overview on Load Balancing",
+        "Type of Load Balancers in Azure",
+        "Basic Vs Standard Load Balancer",
+        "Deploying Basic Load Balancer with Availability Sets",
+        "Creating Backend Pools, Health probes and Load Balance rules",
+        "Checking the Load Balancing scenarios",
+        "Configuring NAT using Basic Load Balancer"
+      ],
+      "objectives": [
+        {
+          "id": "az-06-01-overview-on-load-balancing",
+          "title": "Overview on Load Balancing",
+          "markdownPath": "06/06-01.md"
+        },
+        {
+          "id": "az-06-02-type-of-load-balancers-in-azure",
+          "title": "Type of Load Balancers in Azure",
+          "markdownPath": "06/06-02.md"
+        },
+        {
+          "id": "az-06-03-basic-vs-standard-load-balancer",
+          "title": "Basic Vs Standard Load Balancer",
+          "markdownPath": "06/06-03.md"
+        },
+        {
+          "id": "az-06-04-deploying-basic-load-balancer-with-availability-",
+          "title": "Deploying Basic Load Balancer with Availability Sets",
+          "markdownPath": "06/06-04.md"
+        },
+        {
+          "id": "az-06-05-creating-backend-pools-health-probes-and-load-ba",
+          "title": "Creating Backend Pools, Health probes and Load Balance rules",
+          "markdownPath": "06/06-05.md"
+        },
+        {
+          "id": "az-06-06-checking-the-load-balancing-scenarios",
+          "title": "Checking the Load Balancing scenarios",
+          "markdownPath": "06/06-06.md"
+        },
+        {
+          "id": "az-06-07-configuring-nat-using-basic-load-balancer",
+          "title": "Configuring NAT using Basic Load Balancer",
+          "markdownPath": "06/06-07.md"
+        }
+      ]
+    },
+    {
+      "number": "07",
+      "id": "module-07",
+      "title": "Implement and configure Azure DNS & Azure Standard Load Balancer",
+      "topics": [
+        "Understanding Azure DNS",
+        "Buying a domain name for Godaddy.com",
+        "Creating Azure DNS Zone and configuring it with Godaddy",
+        "Creating 3 Availability Sets and placing a single virtual machine in each AV-Set",
+        "Create Azure Standard Load Balancer and create a backend pool and assign all the 3 AVSets",
+        "Check the Load Balancing between the servers in different AV-Sets",
+        "Create Host Records for Server and check the name resolution",
+        "Create the CNAME record for the Load Balancer and check the website resolution"
+      ],
+      "objectives": [
+        {
+          "id": "az-07-01-understanding-azure-dns",
+          "title": "Understanding Azure DNS",
+          "markdownPath": "07/07-01.md"
+        },
+        {
+          "id": "az-07-02-buying-a-domain-name-for-godaddy-com",
+          "title": "Buying a domain name for Godaddy.com",
+          "markdownPath": "07/07-02.md"
+        },
+        {
+          "id": "az-07-03-creating-azure-dns-zone-and-configuring-it-with-",
+          "title": "Creating Azure DNS Zone and configuring it with Godaddy",
+          "markdownPath": "07/07-03.md"
+        },
+        {
+          "id": "az-07-04-creating-3-availability-sets-and-placing-a-singl",
+          "title": "Creating 3 Availability Sets and placing a single virtual machine in each AV-Set",
+          "markdownPath": "07/07-04.md"
+        },
+        {
+          "id": "az-07-05-create-azure-standard-load-balancer-and-create-a",
+          "title": "Create Azure Standard Load Balancer and create a backend pool and assign all the 3 AVSets",
+          "markdownPath": "07/07-05.md"
+        },
+        {
+          "id": "az-07-06-check-the-load-balancing-between-the-servers-in-",
+          "title": "Check the Load Balancing between the servers in different AV-Sets",
+          "markdownPath": "07/07-06.md"
+        },
+        {
+          "id": "az-07-07-create-host-records-for-server-and-check-the-nam",
+          "title": "Create Host Records for Server and check the name resolution",
+          "markdownPath": "07/07-07.md"
+        },
+        {
+          "id": "az-07-08-create-the-cname-record-for-the-load-balancer-an",
+          "title": "Create the CNAME record for the Load Balancer and check the website resolution",
+          "markdownPath": "07/07-08.md"
+        }
+      ]
+    },
+    {
+      "number": "08",
+      "id": "module-08",
+      "title": "Configuring Azure Application gateway",
+      "topics": [
+        "Understanding Azure Application Gateway architecture",
+        "Understanding Path Based Routing in AGW",
+        "Creating multiple VMs and configuring application gateway",
+        "Configuring the SSL Off-loading on Application gateway",
+        "Check pathing based routing using AGW",
+        "Configuring Web Application Firewall(WAF) for Application Gateway"
+      ],
+      "objectives": [
+        {
+          "id": "az-08-01-understanding-azure-application-gateway-architec",
+          "title": "Understanding Azure Application Gateway architecture",
+          "markdownPath": "08/08-01.md"
+        },
+        {
+          "id": "az-08-02-understanding-path-based-routing-in-agw",
+          "title": "Understanding Path Based Routing in AGW",
+          "markdownPath": "08/08-02.md"
+        },
+        {
+          "id": "az-08-03-creating-multiple-vms-and-configuring-applicatio",
+          "title": "Creating multiple VMs and configuring application gateway",
+          "markdownPath": "08/08-03.md"
+        },
+        {
+          "id": "az-08-04-configuring-the-ssl-off-loading-on-application-g",
+          "title": "Configuring the SSL Off-loading on Application gateway",
+          "markdownPath": "08/08-04.md"
+        },
+        {
+          "id": "az-08-05-check-pathing-based-routing-using-agw",
+          "title": "Check pathing based routing using AGW",
+          "markdownPath": "08/08-05.md"
+        },
+        {
+          "id": "az-08-06-configuring-web-application-firewall-waf-for-app",
+          "title": "Configuring Web Application Firewall(WAF) for Application Gateway",
+          "markdownPath": "08/08-06.md"
+        }
+      ]
+    },
+    {
+      "number": "09",
+      "id": "module-09",
+      "title": "Configuring Auto Scaling with Virtual Machine Scale Sets(VMSS)",
+      "topics": [
+        "Understanding Azure VMSS",
+        "Creating a Azure VM Image for VMSS",
+        "Deploy VMSS with the custom image",
+        "Performing stress testing on the VMSS",
+        "Check AutoScaling of VMs under stress testing"
+      ],
+      "objectives": [
+        {
+          "id": "az-09-01-understanding-azure-vmss",
+          "title": "Understanding Azure VMSS",
+          "markdownPath": "09/09-01.md"
+        },
+        {
+          "id": "az-09-02-creating-a-azure-vm-image-for-vmss",
+          "title": "Creating a Azure VM Image for VMSS",
+          "markdownPath": "09/09-02.md"
+        },
+        {
+          "id": "az-09-03-deploy-vmss-with-the-custom-image",
+          "title": "Deploy VMSS with the custom image",
+          "markdownPath": "09/09-03.md"
+        },
+        {
+          "id": "az-09-04-performing-stress-testing-on-the-vmss",
+          "title": "Performing stress testing on the VMSS",
+          "markdownPath": "09/09-04.md"
+        },
+        {
+          "id": "az-09-05-check-autoscaling-of-vms-under-stress-testing",
+          "title": "Check AutoScaling of VMs under stress testing",
+          "markdownPath": "09/09-05.md"
+        }
+      ]
+    },
+    {
+      "number": "10",
+      "id": "module-10",
+      "title": "Planning and implementing Azure Storage",
+      "topics": [
+        "Azure Storage account overview",
+        "Understand Blob Storage",
+        "Understand File Shares",
+        "Configuring Azure FileSync",
+        "Data migration using Azure storage explorer",
+        "Manage Azure Storage permissions",
+        "Azure Static Website deployment",
+        "Custom domains"
+      ],
+      "objectives": [
+        {
+          "id": "az-10-01-azure-storage-account-overview",
+          "title": "Azure Storage account overview",
+          "markdownPath": "10/10-01.md"
+        },
+        {
+          "id": "az-10-02-understand-blob-storage",
+          "title": "Understand Blob Storage",
+          "markdownPath": "10/10-02.md"
+        },
+        {
+          "id": "az-10-03-understand-file-shares",
+          "title": "Understand File Shares",
+          "markdownPath": "10/10-03.md"
+        },
+        {
+          "id": "az-10-04-configuring-azure-filesync",
+          "title": "Configuring Azure FileSync",
+          "markdownPath": "10/10-04.md"
+        },
+        {
+          "id": "az-10-05-data-migration-using-azure-storage-explorer",
+          "title": "Data migration using Azure storage explorer",
+          "markdownPath": "10/10-05.md"
+        },
+        {
+          "id": "az-10-06-manage-azure-storage-permissions",
+          "title": "Manage Azure Storage permissions",
+          "markdownPath": "10/10-06.md"
+        },
+        {
+          "id": "az-10-07-azure-static-website-deployment",
+          "title": "Azure Static Website deployment",
+          "markdownPath": "10/10-07.md"
+        },
+        {
+          "id": "az-10-08-custom-domains",
+          "title": "Custom domains",
+          "markdownPath": "10/10-08.md"
+        }
+      ]
+    },
+    {
+      "number": "11",
+      "id": "module-11",
+      "title": "Configure and Manage Azure Backup and Disaster Recovery Services",
+      "topics": [
+        "Backup and disaster recovery overview",
+        "Backup VMware Servers to Azure",
+        "Backup Azure VM & Azure SQL instances",
+        "Azure replication and failover groups",
+        "How to implement full BCDR strategy"
+      ],
+      "objectives": [
+        {
+          "id": "az-11-01-backup-and-disaster-recovery-overview",
+          "title": "Backup and disaster recovery overview",
+          "markdownPath": "11/11-01.md"
+        },
+        {
+          "id": "az-11-02-backup-vmware-servers-to-azure",
+          "title": "Backup VMware Servers to Azure",
+          "markdownPath": "11/11-02.md"
+        },
+        {
+          "id": "az-11-03-backup-azure-vm-azure-sql-instances",
+          "title": "Backup Azure VM & Azure SQL instances",
+          "markdownPath": "11/11-03.md"
+        },
+        {
+          "id": "az-11-04-azure-replication-and-failover-groups",
+          "title": "Azure replication and failover groups",
+          "markdownPath": "11/11-04.md"
+        },
+        {
+          "id": "az-11-05-how-to-implement-full-bcdr-strategy",
+          "title": "How to implement full BCDR strategy",
+          "markdownPath": "11/11-05.md"
+        }
+      ]
+    },
+    {
+      "number": "12",
+      "id": "module-12",
+      "title": "Planning and implementing Azure SQL Database",
+      "topics": [
+        "Azure SQL database(PaaS) vs SQL database (IaaS)",
+        "Structured vs Unstructured data",
+        "DTUs -  Azure SQL",
+        "RUs – Azure Cosmos DB",
+        "Azure SQL Global Replication and Failover Groups"
+      ],
+      "objectives": [
+        {
+          "id": "az-12-01-azure-sql-database-paas-vs-sql-database-iaas",
+          "title": "Azure SQL database(PaaS) vs SQL database (IaaS)",
+          "markdownPath": "12/12-01.md"
+        },
+        {
+          "id": "az-12-02-structured-vs-unstructured-data",
+          "title": "Structured vs Unstructured data",
+          "markdownPath": "12/12-02.md"
+        },
+        {
+          "id": "az-12-03-dtus-azure-sql",
+          "title": "DTUs -  Azure SQL",
+          "markdownPath": "12/12-03.md"
+        },
+        {
+          "id": "az-12-04-rus-azure-cosmos-db",
+          "title": "RUs – Azure Cosmos DB",
+          "markdownPath": "12/12-04.md"
+        },
+        {
+          "id": "az-12-05-azure-sql-global-replication-and-failover-groups",
+          "title": "Azure SQL Global Replication and Failover Groups",
+          "markdownPath": "12/12-05.md"
+        }
+      ]
+    },
+    {
+      "number": "13",
+      "id": "module-13",
+      "title": "Implementing Azure App services",
+      "topics": [
+        "Azure Web Apps overview ( PaaS)",
+        "Deploying and Managing Web Apps",
+        "Azure App Service plan",
+        "Azure Deployment slots",
+        "App Service Security",
+        "Serverless computing concepts",
+        "Azure Web Apps for scale and resilience"
+      ],
+      "objectives": [
+        {
+          "id": "az-13-01-azure-web-apps-overview-paas",
+          "title": "Azure Web Apps overview ( PaaS)",
+          "markdownPath": "13/13-01.md"
+        },
+        {
+          "id": "az-13-02-deploying-and-managing-web-apps",
+          "title": "Deploying and Managing Web Apps",
+          "markdownPath": "13/13-02.md"
+        },
+        {
+          "id": "az-13-03-azure-app-service-plan",
+          "title": "Azure App Service plan",
+          "markdownPath": "13/13-03.md"
+        },
+        {
+          "id": "az-13-04-azure-deployment-slots",
+          "title": "Azure Deployment slots",
+          "markdownPath": "13/13-04.md"
+        },
+        {
+          "id": "az-13-05-app-service-security",
+          "title": "App Service Security",
+          "markdownPath": "13/13-05.md"
+        },
+        {
+          "id": "az-13-06-serverless-computing-concepts",
+          "title": "Serverless computing concepts",
+          "markdownPath": "13/13-06.md"
+        },
+        {
+          "id": "az-13-07-azure-web-apps-for-scale-and-resilience",
+          "title": "Azure Web Apps for scale and resilience",
+          "markdownPath": "13/13-07.md"
+        }
+      ]
+    },
+    {
+      "number": "14",
+      "id": "module-14",
+      "title": "Implementing Azure Active Directory - Azure Security",
+      "topics": [
+        "Azure Domain services",
+        "Azure Active Directory overview",
+        "Deploy and configure Active directory",
+        "Create and manage users and groups",
+        "Extending On-premise Active directory to Azure",
+        "Configure Azure AD connect",
+        "Role based access control (RBAC) overview",
+        "Configure domain users and groups to access Azure portal"
+      ],
+      "objectives": [
+        {
+          "id": "az-14-01-azure-domain-services",
+          "title": "Azure Domain services",
+          "markdownPath": "14/14-01.md"
+        },
+        {
+          "id": "az-14-02-azure-active-directory-overview",
+          "title": "Azure Active Directory overview",
+          "markdownPath": "14/14-02.md"
+        },
+        {
+          "id": "az-14-03-deploy-and-configure-active-directory",
+          "title": "Deploy and configure Active directory",
+          "markdownPath": "14/14-03.md"
+        },
+        {
+          "id": "az-14-04-create-and-manage-users-and-groups",
+          "title": "Create and manage users and groups",
+          "markdownPath": "14/14-04.md"
+        },
+        {
+          "id": "az-14-05-extending-on-premise-active-directory-to-azure",
+          "title": "Extending On-premise Active directory to Azure",
+          "markdownPath": "14/14-05.md"
+        },
+        {
+          "id": "az-14-06-configure-azure-ad-connect",
+          "title": "Configure Azure AD connect",
+          "markdownPath": "14/14-06.md"
+        },
+        {
+          "id": "az-14-07-role-based-access-control-rbac-overview",
+          "title": "Role based access control (RBAC) overview",
+          "markdownPath": "14/14-07.md"
+        },
+        {
+          "id": "az-14-08-configure-domain-users-and-groups-to-access-azur",
+          "title": "Configure domain users and groups to access Azure portal",
+          "markdownPath": "14/14-08.md"
+        }
+      ]
+    },
+    {
+      "number": "15",
+      "id": "module-15",
+      "title": "Implementing Azure Key Vault - Azure Security",
+      "topics": [
+        "Implementing Azure keyvault for SSL/TLS and Secrets",
+        "Understanding RBAC and Access Policy permissions",
+        "Disable Public Access and Configure Private Endpoints",
+        "Access Azure Key Vault with Managed Identities"
+      ],
+      "objectives": [
+        {
+          "id": "az-15-01-implementing-azure-keyvault-for-ssl-tls-and-secr",
+          "title": "Implementing Azure keyvault for SSL/TLS and Secrets",
+          "markdownPath": "15/15-01.md"
+        },
+        {
+          "id": "az-15-02-understanding-rbac-and-access-policy-permissions",
+          "title": "Understanding RBAC and Access Policy permissions",
+          "markdownPath": "15/15-02.md"
+        },
+        {
+          "id": "az-15-03-disable-public-access-and-configure-private-endp",
+          "title": "Disable Public Access and Configure Private Endpoints",
+          "markdownPath": "15/15-03.md"
+        },
+        {
+          "id": "az-15-04-access-azure-key-vault-with-managed-identities",
+          "title": "Access Azure Key Vault with Managed Identities",
+          "markdownPath": "15/15-04.md"
+        }
+      ]
+    },
+    {
+      "number": "16",
+      "id": "module-16",
+      "title": "Implementing Azure-based management and automation",
+      "topics": [
+        "Implementing Azure Automation",
+        "Implementing Automation runbooks",
+        "Managing Azure Automation",
+        "Creating and Managing Azure DSC"
+      ],
+      "objectives": [
+        {
+          "id": "az-16-01-implementing-azure-automation",
+          "title": "Implementing Azure Automation",
+          "markdownPath": "16/16-01.md"
+        },
+        {
+          "id": "az-16-02-implementing-automation-runbooks",
+          "title": "Implementing Automation runbooks",
+          "markdownPath": "16/16-02.md"
+        },
+        {
+          "id": "az-16-03-managing-azure-automation",
+          "title": "Managing Azure Automation",
+          "markdownPath": "16/16-03.md"
+        },
+        {
+          "id": "az-16-04-creating-and-managing-azure-dsc",
+          "title": "Creating and Managing Azure DSC",
+          "markdownPath": "16/16-04.md"
+        }
+      ]
+    },
+    {
+      "number": "17",
+      "id": "module-17",
+      "title": "Designing and developing apps for Containers",
+      "topics": [
+        "Virtual Machine vs Containers",
+        "Install and configure Docker Engine",
+        "Deploy and manage Containers",
+        "Deploying container images using Azure Container Instances(ACI)",
+        "Introduction to Azure Kubernetes Services(AKS)",
+        "Creating Azure AKS Cluster",
+        "Deploying application on AKS"
+      ],
+      "objectives": [
+        {
+          "id": "az-17-01-virtual-machine-vs-containers",
+          "title": "Virtual Machine vs Containers",
+          "markdownPath": "17/17-01.md"
+        },
+        {
+          "id": "az-17-02-install-and-configure-docker-engine",
+          "title": "Install and configure Docker Engine",
+          "markdownPath": "17/17-02.md"
+        },
+        {
+          "id": "az-17-03-deploy-and-manage-containers",
+          "title": "Deploy and manage Containers",
+          "markdownPath": "17/17-03.md"
+        },
+        {
+          "id": "az-17-04-deploying-container-images-using-azure-container",
+          "title": "Deploying container images using Azure Container Instances(ACI)",
+          "markdownPath": "17/17-04.md"
+        },
+        {
+          "id": "az-17-05-introduction-to-azure-kubernetes-services-aks",
+          "title": "Introduction to Azure Kubernetes Services(AKS)",
+          "markdownPath": "17/17-05.md"
+        },
+        {
+          "id": "az-17-06-creating-azure-aks-cluster",
+          "title": "Creating Azure AKS Cluster",
+          "markdownPath": "17/17-06.md"
+        },
+        {
+          "id": "az-17-07-deploying-application-on-aks",
+          "title": "Deploying application on AKS",
+          "markdownPath": "17/17-07.md"
+        }
+      ]
+    },
+    {
+      "number": "18",
+      "id": "module-18",
+      "title": "Configure Diagnostics, Monitoring, and Analytics",
+      "topics": [
+        "Azure Monitoring and alerts configuration",
+        "Log analytics",
+        "Insights  virtual machines and network",
+        "Insights applications and containers"
+      ],
+      "objectives": [
+        {
+          "id": "az-18-01-azure-monitoring-and-alerts-configuration",
+          "title": "Azure Monitoring and alerts configuration",
+          "markdownPath": "18/18-01.md"
+        },
+        {
+          "id": "az-18-02-log-analytics",
+          "title": "Log analytics",
+          "markdownPath": "18/18-02.md"
+        },
+        {
+          "id": "az-18-03-insights-virtual-machines-and-network",
+          "title": "Insights  virtual machines and network",
+          "markdownPath": "18/18-03.md"
+        },
+        {
+          "id": "az-18-04-insights-applications-and-containers",
+          "title": "Insights applications and containers",
+          "markdownPath": "18/18-04.md"
+        }
+      ]
+    },
+    {
+      "number": "19",
+      "id": "module-19",
+      "title": "Azure Global Load Balancers",
+      "topics": [
+        "Deploy TAzure Traffic Manager",
+        "Working with Traffic Manager Routing Methods",
+        "Deploying Azure Frontdoor",
+        "Configuring Path Based and SSL Termination for Frontdoor"
+      ],
+      "objectives": [
+        {
+          "id": "az-19-01-deploy-tazure-traffic-manager",
+          "title": "Deploy TAzure Traffic Manager",
+          "markdownPath": "19/19-01.md"
+        },
+        {
+          "id": "az-19-02-working-with-traffic-manager-routing-methods",
+          "title": "Working with Traffic Manager Routing Methods",
+          "markdownPath": "19/19-02.md"
+        },
+        {
+          "id": "az-19-03-deploying-azure-frontdoor",
+          "title": "Deploying Azure Frontdoor",
+          "markdownPath": "19/19-03.md"
+        },
+        {
+          "id": "az-19-04-configuring-path-based-and-ssl-termination-for-f",
+          "title": "Configuring Path Based and SSL Termination for Frontdoor",
+          "markdownPath": "19/19-04.md"
+        }
+      ]
+    },
+    {
+      "number": "20",
+      "id": "module-20",
+      "title": "Terraform With Azure & GitHub Actions",
+      "topics": [
+        "Understanding How Terraform works",
+        "Declaring Variables & Terraform Variables",
+        "Working with Terraform Functions",
+        "Terraform Modules with Terraform Workspaces",
+        "Understanding GitHub actions",
+        "Creating GitHub Actions Pipeline with Terraform Integration",
+        "Integrating GitHub Actions with OIDC and Azure Service Principal"
+      ],
+      "objectives": [
+        {
+          "id": "az-20-01-understanding-how-terraform-works",
+          "title": "Understanding How Terraform works",
+          "markdownPath": "20/20-01.md"
+        },
+        {
+          "id": "az-20-02-declaring-variables-terraform-variables",
+          "title": "Declaring Variables & Terraform Variables",
+          "markdownPath": "20/20-02.md"
+        },
+        {
+          "id": "az-20-03-working-with-terraform-functions",
+          "title": "Working with Terraform Functions",
+          "markdownPath": "20/20-03.md"
+        },
+        {
+          "id": "az-20-04-terraform-modules-with-terraform-workspaces",
+          "title": "Terraform Modules with Terraform Workspaces",
+          "markdownPath": "20/20-04.md"
+        },
+        {
+          "id": "az-20-05-understanding-github-actions",
+          "title": "Understanding GitHub actions",
+          "markdownPath": "20/20-05.md"
+        },
+        {
+          "id": "az-20-06-creating-github-actions-pipeline-with-terraform-",
+          "title": "Creating GitHub Actions Pipeline with Terraform Integration",
+          "markdownPath": "20/20-06.md"
+        },
+        {
+          "id": "az-20-07-integrating-github-actions-with-oidc-and-azure-s",
+          "title": "Integrating GitHub Actions with OIDC and Azure Service Principal",
+          "markdownPath": "20/20-07.md"
+        }
+      ]
+    },
+    {
+      "number": "21",
+      "id": "module-21",
+      "title": "Understanding Azure DevOps",
+      "topics": [
+        "Learning Azure DevOps application/tool",
+        "Creating KANBAN boards",
+        "Creating Repos and branches",
+        "Installing 3rd Party Plugins",
+        "Building software packers with Azure DevOps Build Pipelines",
+        "Deploying infrastructure using Release Pipelines",
+        "Azure integration with Service Pipelines",
+        "Integrating with 3rd Party Clouds and Applications using Plugins",
+        "Developing YAML Pipelines with Stages",
+        "Working with Secrets & Securefiles",
+        "Complete CI/CD Pipeline with Azure DevOps"
+      ],
+      "objectives": [
+        {
+          "id": "az-21-01-learning-azure-devops-application-tool",
+          "title": "Learning Azure DevOps application/tool",
+          "markdownPath": "21/21-01.md"
+        },
+        {
+          "id": "az-21-02-creating-kanban-boards",
+          "title": "Creating KANBAN boards",
+          "markdownPath": "21/21-02.md"
+        },
+        {
+          "id": "az-21-03-creating-repos-and-branches",
+          "title": "Creating Repos and branches",
+          "markdownPath": "21/21-03.md"
+        },
+        {
+          "id": "az-21-04-installing-3rd-party-plugins",
+          "title": "Installing 3rd Party Plugins",
+          "markdownPath": "21/21-04.md"
+        },
+        {
+          "id": "az-21-05-building-software-packers-with-azure-devops-buil",
+          "title": "Building software packers with Azure DevOps Build Pipelines",
+          "markdownPath": "21/21-05.md"
+        },
+        {
+          "id": "az-21-06-deploying-infrastructure-using-release-pipelines",
+          "title": "Deploying infrastructure using Release Pipelines",
+          "markdownPath": "21/21-06.md"
+        },
+        {
+          "id": "az-21-07-azure-integration-with-service-pipelines",
+          "title": "Azure integration with Service Pipelines",
+          "markdownPath": "21/21-07.md"
+        },
+        {
+          "id": "az-21-08-integrating-with-3rd-party-clouds-and-applicatio",
+          "title": "Integrating with 3rd Party Clouds and Applications using Plugins",
+          "markdownPath": "21/21-08.md"
+        },
+        {
+          "id": "az-21-09-developing-yaml-pipelines-with-stages",
+          "title": "Developing YAML Pipelines with Stages",
+          "markdownPath": "21/21-09.md"
+        },
+        {
+          "id": "az-21-10-working-with-secrets-securefiles",
+          "title": "Working with Secrets & Securefiles",
+          "markdownPath": "21/21-10.md"
+        },
+        {
+          "id": "az-21-11-complete-ci-cd-pipeline-with-azure-devops",
+          "title": "Complete CI/CD Pipeline with Azure DevOps",
+          "markdownPath": "21/21-11.md"
+        }
+      ]
+    },
+    {
+      "number": "22",
+      "id": "module-22",
+      "title": "Azure Functions & Logic Apps",
+      "topics": [
+        "Understanding Azure functions",
+        "Creating and executing Azure Functions",
+        "Creating Logic Apps and executing",
+        "Introduction to Azure API Management"
+      ],
+      "objectives": [
+        {
+          "id": "az-22-01-understanding-azure-functions",
+          "title": "Understanding Azure functions",
+          "markdownPath": "22/22-01.md"
+        },
+        {
+          "id": "az-22-02-creating-and-executing-azure-functions",
+          "title": "Creating and executing Azure Functions",
+          "markdownPath": "22/22-02.md"
+        },
+        {
+          "id": "az-22-03-creating-logic-apps-and-executing",
+          "title": "Creating Logic Apps and executing",
+          "markdownPath": "22/22-03.md"
+        },
+        {
+          "id": "az-22-04-introduction-to-azure-api-management",
+          "title": "Introduction to Azure API Management",
+          "markdownPath": "22/22-04.md"
+        }
+      ]
+    },
+    {
+      "number": "23",
+      "id": "module-23",
+      "title": "Azure Management & Governance - Azure Security",
+      "topics": [
+        "Understanding Azure Policies for Compliance & Governance",
+        "Understanding Azure Management Groups",
+        "Azure Landing Zone & Cloud Adoption Framework",
+        "Extending Azure Governance using Azure Arc"
+      ],
+      "objectives": [
+        {
+          "id": "az-23-01-understanding-azure-policies-for-compliance-gove",
+          "title": "Understanding Azure Policies for Compliance & Governance",
+          "markdownPath": "23/23-01.md"
+        },
+        {
+          "id": "az-23-02-understanding-azure-management-groups",
+          "title": "Understanding Azure Management Groups",
+          "markdownPath": "23/23-02.md"
+        },
+        {
+          "id": "az-23-03-azure-landing-zone-cloud-adoption-framework",
+          "title": "Azure Landing Zone & Cloud Adoption Framework",
+          "markdownPath": "23/23-03.md"
+        },
+        {
+          "id": "az-23-04-extending-azure-governance-using-azure-arc",
+          "title": "Extending Azure Governance using Azure Arc",
+          "markdownPath": "23/23-04.md"
+        }
+      ]
+    },
+    {
+      "number": "24",
+      "id": "module-24",
+      "title": "Azure Threat Detection & Response - Azure Security",
+      "topics": [
+        "Microsoft Defender for Cloud",
+        "SIEM with Microsoft Sentinel"
+      ],
+      "objectives": [
+        {
+          "id": "az-24-01-microsoft-defender-for-cloud",
+          "title": "Microsoft Defender for Cloud",
+          "markdownPath": "24/24-01.md"
+        },
+        {
+          "id": "az-24-02-siem-with-microsoft-sentinel",
+          "title": "SIEM with Microsoft Sentinel",
+          "markdownPath": "24/24-02.md"
+        }
+      ]
+    }
+  ]
+}
