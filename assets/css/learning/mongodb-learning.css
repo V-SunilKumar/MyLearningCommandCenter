@@ -116,3 +116,44 @@ body.mongodb-learning-active #contentView .mg-footer a:hover{
   body.mongodb-learning-active #contentView .mg-tree{height:300px!important;max-height:300px!important}
   body.mongodb-learning-active #contentView .mg-writing{min-height:260px!important}
 }
+
+/* v1.2: true full-viewport MongoDB workspace; no global command-center chrome */
+html:has(body.mongodb-learning-active),
+body.mongodb-learning-active {
+  width:100%!important;height:100%!important;min-height:100%!important;
+  margin:0!important;overflow:hidden!important;
+}
+body.mongodb-learning-active #contentView {
+  position:fixed!important;inset:0!important;z-index:2147483000!important;
+  display:block!important;width:100vw!important;max-width:none!important;
+  height:100vh!important;height:100dvh!important;min-height:0!important;
+  margin:0!important;padding:0!important;border:0!important;overflow:hidden!important;
+  background:#f4f1ec!important;
+}
+body.mongodb-learning-active #contentView.hidden {display:block!important;}
+body.mongodb-learning-active #contentView .mongodb-fresh {
+  display:flex!important;flex-direction:column!important;width:100%!important;
+  max-width:none!important;height:100%!important;min-height:0!important;
+  margin:0!important;border:0!important;border-radius:0!important;overflow:hidden!important;
+}
+body.mongodb-learning-active #contentView .mg-header {flex:0 0 auto!important;min-height:84px!important;}
+body.mongodb-learning-active #contentView .mg-main {
+  flex:1 1 auto!important;display:grid!important;
+  grid-template-columns:310px minmax(0,1fr)!important;width:100%!important;
+  height:auto!important;min-height:0!important;overflow:hidden!important;
+}
+body.mongodb-learning-active #contentView .mg-sidebar,
+body.mongodb-learning-active #contentView .mg-notes {
+  min-width:0!important;min-height:0!important;height:100%!important;overflow:auto!important;
+}
+body.mongodb-learning-active #contentView .mg-tree {
+  height:auto!important;max-height:none!important;min-height:0!important;overflow:auto!important;
+}
+body.mongodb-learning-active #contentView .mg-notes {display:flex!important;flex-direction:column!important;}
+body.mongodb-learning-active #contentView .mg-writing {flex:1 1 auto!important;min-height:120px!important;resize:none!important;}
+@media(max-width:680px) {
+  body.mongodb-learning-active #contentView .mg-main {grid-template-columns:1fr!important;overflow:auto!important;}
+  body.mongodb-learning-active #contentView .mg-sidebar {height:auto!important;max-height:42vh!important;}
+  body.mongodb-learning-active #contentView .mg-tree {max-height:32vh!important;overflow:auto!important;}
+  body.mongodb-learning-active #contentView .mg-notes {min-height:50vh!important;}
+}
