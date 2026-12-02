@@ -1,0 +1,773 @@
+{
+  "technology": "Kubernetes",
+  "title": "Kubernetes Certified Administrator",
+  "subtitle": "CKA · CKAD · DevOps Phase 2",
+  "source": "DevOps-Phase-2_Kubernetes-_-Python_Ver_3.0",
+  "modules": [
+    {
+      "number": "01",
+      "title": "Introduction to Docker & Kubernetes",
+      "description": "Introduction to Docker & Kubernetes",
+      "objectives": [
+        {
+          "id": "k8s-01-01",
+          "title": "Understanding Container Runtime Environments.",
+          "markdownPath": "01/01-01.md"
+        },
+        {
+          "id": "k8s-01-02",
+          "title": "Working with YAML files for creating manifests.",
+          "markdownPath": "01/01-02.md"
+        },
+        {
+          "id": "k8s-01-03",
+          "title": "Deploying Docker and understanding Docker components like Engine, Networks, Images & Registries.",
+          "markdownPath": "01/01-03.md"
+        },
+        {
+          "id": "k8s-01-04",
+          "title": "Creating custom container images with Dockerfile",
+          "markdownPath": "01/01-04.md"
+        },
+        {
+          "id": "k8s-01-05",
+          "title": "Why Kubernetes & Understanding Kubernetes architecture and Components.",
+          "markdownPath": "01/01-05.md"
+        },
+        {
+          "id": "k8s-01-06",
+          "title": "Understanding the Kubernetes Component Connectivity.",
+          "markdownPath": "01/01-06.md"
+        },
+        {
+          "id": "k8s-01-07",
+          "title": "Studying significance of API-Server, ETCD, Kube-Scheduler, Controllers, Kubelet & Kube-Proxy.",
+          "markdownPath": "01/01-07.md"
+        },
+        {
+          "id": "k8s-01-08",
+          "title": "Understanding Kubernetes High Availability.",
+          "markdownPath": "01/01-08.md"
+        }
+      ]
+    },
+    {
+      "number": "02",
+      "title": "Deploying & Managing Kubernetes using KOPS",
+      "description": "Deploying & Managing Kubernetes using KOPS",
+      "objectives": [
+        {
+          "id": "k8s-02-01",
+          "title": "What is Kubernetes Operations (KOPS)?",
+          "markdownPath": "02/02-01.md"
+        },
+        {
+          "id": "k8s-02-02",
+          "title": "Deploying Kubernetes Production Grade Kubernetes Cluster with on AWS with KOPS.",
+          "markdownPath": "02/02-02.md"
+        },
+        {
+          "id": "k8s-02-03",
+          "title": "Understanding components of KOPS.",
+          "markdownPath": "02/02-03.md"
+        },
+        {
+          "id": "k8s-02-04",
+          "title": "Scaling the Kubernetes Cluster using KOPS.",
+          "markdownPath": "02/02-04.md"
+        },
+        {
+          "id": "k8s-02-05",
+          "title": "Manipulating KOPS configuration for reducing the bill.",
+          "markdownPath": "02/02-05.md"
+        },
+        {
+          "id": "k8s-02-06",
+          "title": "Accessing Kubernetes cluster with Kubeconfig",
+          "markdownPath": "02/02-06.md"
+        },
+        {
+          "id": "k8s-02-07",
+          "title": "Running Kubernetes basic cluster commands.",
+          "markdownPath": "02/02-07.md"
+        }
+      ]
+    },
+    {
+      "number": "03",
+      "title": "Working with Kubernetes POD’s & Deployments",
+      "description": "Working with Kubernetes POD’s & Deployments",
+      "objectives": [
+        {
+          "id": "k8s-03-01",
+          "title": "Running Kubectl Commands vs. Deploying Manifests",
+          "markdownPath": "03/03-01.md"
+        },
+        {
+          "id": "k8s-03-02",
+          "title": "Overview about POD, Deployment, ReplicaSet, Service & Namespaces.",
+          "markdownPath": "03/03-02.md"
+        },
+        {
+          "id": "k8s-03-03",
+          "title": "Deploying, Managing & Troubleshooting PODs.",
+          "markdownPath": "03/03-03.md"
+        },
+        {
+          "id": "k8s-03-04",
+          "title": "Deep dive through POD, POD Components, POD-Sidecar, kube-scheduler life cycle.",
+          "markdownPath": "03/03-04.md"
+        },
+        {
+          "id": "k8s-03-05",
+          "title": "Managing PODs with EXEC, port-forwarding, POD Metadata & POD Environment variables.",
+          "markdownPath": "03/03-05.md"
+        },
+        {
+          "id": "k8s-03-06",
+          "title": "Disadvantages of running PODS and Intro to Deployments.",
+          "markdownPath": "03/03-06.md"
+        },
+        {
+          "id": "k8s-03-07",
+          "title": "Deep dive with Deployments, Replica Set & Replication Controller.",
+          "markdownPath": "03/03-07.md"
+        },
+        {
+          "id": "k8s-03-08",
+          "title": "Differences and use cases of Replica Set & Daemonset.",
+          "markdownPath": "03/03-08.md"
+        }
+      ]
+    },
+    {
+      "number": "04",
+      "title": "Creating and Integrating Kubernetes Services",
+      "description": "Creating and Integrating Kubernetes Services",
+      "objectives": [
+        {
+          "id": "k8s-04-01",
+          "title": "Understating Kubernetes Service and its importance.",
+          "markdownPath": "04/04-01.md"
+        },
+        {
+          "id": "k8s-04-02",
+          "title": "Deep dive on Kubernetes Services and understanding Traffic Flow.",
+          "markdownPath": "04/04-02.md"
+        },
+        {
+          "id": "k8s-04-03",
+          "title": "Creating ClusterIP, NodePort, LoadBalancer & Headless Service.",
+          "markdownPath": "04/04-03.md"
+        },
+        {
+          "id": "k8s-04-04",
+          "title": "Understanding & Creating Liveness & Readiness Probes.",
+          "markdownPath": "04/04-04.md"
+        },
+        {
+          "id": "k8s-04-05",
+          "title": "Understanding and Creating Ingress Controllers and Ingress Services.",
+          "markdownPath": "04/04-05.md"
+        },
+        {
+          "id": "k8s-04-06",
+          "title": "Configure AWS LoadBalancer with Ingress controllers.",
+          "markdownPath": "04/04-06.md"
+        }
+      ]
+    },
+    {
+      "number": "05",
+      "title": "Kubernetes Advance Scheduling",
+      "description": "Kubernetes Advance Scheduling",
+      "objectives": [
+        {
+          "id": "k8s-05-01",
+          "title": "Understanding Labels & Annotations",
+          "markdownPath": "05/05-01.md"
+        },
+        {
+          "id": "k8s-05-02",
+          "title": "Configuring Labels & Annotations at Node & PODs.",
+          "markdownPath": "05/05-02.md"
+        },
+        {
+          "id": "k8s-05-03",
+          "title": "Understanding how Taints and Tolerations work.",
+          "markdownPath": "05/05-03.md"
+        },
+        {
+          "id": "k8s-05-04",
+          "title": "Configuring Node Taints and POD Tolerations.",
+          "markdownPath": "05/05-04.md"
+        },
+        {
+          "id": "k8s-05-05",
+          "title": "Understanding and Configuring Node Affinity.",
+          "markdownPath": "05/05-05.md"
+        },
+        {
+          "id": "k8s-05-06",
+          "title": "Understanding and Configuring POD Affinity.",
+          "markdownPath": "05/05-06.md"
+        }
+      ]
+    },
+    {
+      "number": "06",
+      "title": "Storage with Kubernetes",
+      "description": "Storage with Kubernetes",
+      "objectives": [
+        {
+          "id": "k8s-06-01",
+          "title": "Understanding Kubernetes Persistence and Non-Persistent Storage.",
+          "markdownPath": "06/06-01.md"
+        },
+        {
+          "id": "k8s-06-02",
+          "title": "Creating non-persistent volumes - emptydir, gitrepo & host-path.",
+          "markdownPath": "06/06-02.md"
+        },
+        {
+          "id": "k8s-06-03",
+          "title": "Deep dive in to Kubernetes Persistence Volumes (PV).",
+          "markdownPath": "06/06-03.md"
+        },
+        {
+          "id": "k8s-06-04",
+          "title": "Creating Persistent Volume Claims (PVC) with Persistence Volumes.",
+          "markdownPath": "06/06-04.md"
+        },
+        {
+          "id": "k8s-06-05",
+          "title": "Understanding Kubernetes Storage Classes and Dynamic Volume Provisioning.",
+          "markdownPath": "06/06-05.md"
+        }
+      ]
+    },
+    {
+      "number": "07",
+      "title": "Kubernetes ConfigMaps & Secrets",
+      "description": "Kubernetes ConfigMaps & Secrets",
+      "objectives": [
+        {
+          "id": "k8s-07-01",
+          "title": "Passing command-line variables containers.",
+          "markdownPath": "07/07-01.md"
+        },
+        {
+          "id": "k8s-07-02",
+          "title": "Setting environment variables for containers.",
+          "markdownPath": "07/07-02.md"
+        },
+        {
+          "id": "k8s-07-03",
+          "title": "Intro to ConfigMaps.",
+          "markdownPath": "07/07-03.md"
+        },
+        {
+          "id": "k8s-07-04",
+          "title": "Decoupling configuration with ConfigMap",
+          "markdownPath": "07/07-04.md"
+        },
+        {
+          "id": "k8s-07-05",
+          "title": "Working with sensitive data in Kubernetes.",
+          "markdownPath": "07/07-05.md"
+        },
+        {
+          "id": "k8s-07-06",
+          "title": "Creating and using Secrets in Kubernetes.",
+          "markdownPath": "07/07-06.md"
+        },
+        {
+          "id": "k8s-07-07",
+          "title": "Access Secrets Using External Secret Operator(ESO)",
+          "markdownPath": "07/07-07.md"
+        },
+        {
+          "id": "k8s-07-08",
+          "title": "Immutable Secrets",
+          "markdownPath": "07/07-08.md"
+        }
+      ]
+    },
+    {
+      "number": "08",
+      "title": "Securing Kubernetes Cluster",
+      "description": "Securing Kubernetes Cluster",
+      "objectives": [
+        {
+          "id": "k8s-08-01",
+          "title": "How authentication works in Kubernetes.",
+          "markdownPath": "08/08-01.md"
+        },
+        {
+          "id": "k8s-08-02",
+          "title": "Deepdive into Kubernetes Namespaces.",
+          "markdownPath": "08/08-02.md"
+        },
+        {
+          "id": "k8s-08-03",
+          "title": "Configuring user access to the cluster.",
+          "markdownPath": "08/08-03.md"
+        },
+        {
+          "id": "k8s-08-04",
+          "title": "Creating and working with service accounts.",
+          "markdownPath": "08/08-04.md"
+        },
+        {
+          "id": "k8s-08-05",
+          "title": "Understanding RBAC in Kubernetes.",
+          "markdownPath": "08/08-05.md"
+        },
+        {
+          "id": "k8s-08-06",
+          "title": "Creating Role and Role Bindings.",
+          "markdownPath": "08/08-06.md"
+        },
+        {
+          "id": "k8s-08-07",
+          "title": "Creating ClusterRoles and ClusterRoleBindings.",
+          "markdownPath": "08/08-07.md"
+        },
+        {
+          "id": "k8s-08-08",
+          "title": "Understanding Blue-Green Deployments & Rolling Updates.",
+          "markdownPath": "08/08-08.md"
+        }
+      ]
+    },
+    {
+      "number": "09",
+      "title": "Kubernetes Security",
+      "description": "Kubernetes Security",
+      "objectives": [
+        {
+          "id": "k8s-09-01",
+          "title": "Container Runtime Security with Faclo.",
+          "markdownPath": "09/09-01.md"
+        },
+        {
+          "id": "k8s-09-02",
+          "title": "Governance with Kyverno Policy Engine.",
+          "markdownPath": "09/09-02.md"
+        },
+        {
+          "id": "k8s-09-03",
+          "title": "Cluster Security with Kube-Bench.",
+          "markdownPath": "09/09-03.md"
+        },
+        {
+          "id": "k8s-09-04",
+          "title": "Image Scanning with Trivy.",
+          "markdownPath": "09/09-04.md"
+        }
+      ]
+    },
+    {
+      "number": "10",
+      "title": "Troubleshooting & Updating Kubernetes Cluster",
+      "description": "Troubleshooting & Updating Kubernetes Cluster",
+      "objectives": [
+        {
+          "id": "k8s-10-01",
+          "title": "Working with logs in Kubernetes.",
+          "markdownPath": "10/10-01.md"
+        },
+        {
+          "id": "k8s-10-02",
+          "title": "Working with Master and Worker Node Failure.",
+          "markdownPath": "10/10-02.md"
+        },
+        {
+          "id": "k8s-10-03",
+          "title": "Find and retrieve information about the cluster components.",
+          "markdownPath": "10/10-03.md"
+        },
+        {
+          "id": "k8s-10-04",
+          "title": "Performing Rolling Update with KUBECTL with no downtime & challenges with KUBECTL rolling updates.",
+          "markdownPath": "10/10-04.md"
+        },
+        {
+          "id": "k8s-10-05",
+          "title": "Running KUBECTL cheat sheet commands.",
+          "markdownPath": "10/10-05.md"
+        }
+      ]
+    },
+    {
+      "number": "11",
+      "title": "Kubernetes Jobs & Cronjobs",
+      "description": "Kubernetes Jobs & Cronjobs",
+      "objectives": [
+        {
+          "id": "k8s-11-01",
+          "title": "Understanding differences between Job & Cronjobs",
+          "markdownPath": "11/11-01.md"
+        },
+        {
+          "id": "k8s-11-02",
+          "title": "Creating a Job and understanding the attributes.",
+          "markdownPath": "11/11-02.md"
+        },
+        {
+          "id": "k8s-11-03",
+          "title": "Use cases for Jobs.",
+          "markdownPath": "11/11-03.md"
+        },
+        {
+          "id": "k8s-11-04",
+          "title": "Scheduling with Cron Jobs.",
+          "markdownPath": "11/11-04.md"
+        },
+        {
+          "id": "k8s-11-05",
+          "title": "Use cases for Cron Jobs.",
+          "markdownPath": "11/11-05.md"
+        }
+      ]
+    },
+    {
+      "number": "12",
+      "title": "Kubernetes with Rancher & K3S",
+      "description": "Kubernetes with Rancher & K3S",
+      "objectives": [
+        {
+          "id": "k8s-12-01",
+          "title": "Understanding Rancher & Components",
+          "markdownPath": "12/12-01.md"
+        },
+        {
+          "id": "k8s-12-02",
+          "title": "Deploying Racher and access dashboards.",
+          "markdownPath": "12/12-02.md"
+        },
+        {
+          "id": "k8s-12-03",
+          "title": "Deploy On-Prem Kubernetes Cluster with Rancher",
+          "markdownPath": "12/12-03.md"
+        },
+        {
+          "id": "k8s-12-04",
+          "title": "What is K3S?",
+          "markdownPath": "12/12-04.md"
+        },
+        {
+          "id": "k8s-12-05",
+          "title": "Deploying Kubernetes Cluster with  K3S application.",
+          "markdownPath": "12/12-05.md"
+        },
+        {
+          "id": "k8s-12-06",
+          "title": "Advantages of K3S.",
+          "markdownPath": "12/12-06.md"
+        }
+      ]
+    },
+    {
+      "number": "13",
+      "title": "POD Level Security with Network Policies",
+      "description": "POD Level Security with Network Policies",
+      "objectives": [
+        {
+          "id": "k8s-13-01",
+          "title": "Understanding Kubernetes Network Policies.",
+          "markdownPath": "13/13-01.md"
+        },
+        {
+          "id": "k8s-13-02",
+          "title": "Restricting and Allow Traffic between Pods.",
+          "markdownPath": "13/13-02.md"
+        },
+        {
+          "id": "k8s-13-03",
+          "title": "Allow & Restrict traffic between Namespaces.",
+          "markdownPath": "13/13-03.md"
+        },
+        {
+          "id": "k8s-13-04",
+          "title": "Restricting & Allow traffic based on Application Ports.",
+          "markdownPath": "13/13-04.md"
+        }
+      ]
+    },
+    {
+      "number": "14",
+      "title": "Service Mesh with Istio",
+      "description": "Service Mesh with Istio",
+      "objectives": [
+        {
+          "id": "k8s-14-01",
+          "title": "What is Istio & What is the purpose?",
+          "markdownPath": "14/14-01.md"
+        },
+        {
+          "id": "k8s-14-02",
+          "title": "Understanding Istio Architecture.",
+          "markdownPath": "14/14-02.md"
+        },
+        {
+          "id": "k8s-14-03",
+          "title": "Deploy Istio on Kubernetes Cluster.",
+          "markdownPath": "14/14-03.md"
+        },
+        {
+          "id": "k8s-14-04",
+          "title": "Enable Istio on namespace and deploy application",
+          "markdownPath": "14/14-04.md"
+        },
+        {
+          "id": "k8s-14-05",
+          "title": "Checking Sidecars, Kiali, Jaeger",
+          "markdownPath": "14/14-05.md"
+        },
+        {
+          "id": "k8s-14-06",
+          "title": "Deploying VirtualService & Gateways",
+          "markdownPath": "14/14-06.md"
+        }
+      ]
+    },
+    {
+      "number": "15",
+      "title": "Monitoring & Logging & Cluster Maintenance",
+      "description": "Monitoring & Logging & Cluster Maintenance",
+      "objectives": [
+        {
+          "id": "k8s-15-01",
+          "title": "Monitoring Cluster Components.",
+          "markdownPath": "15/15-01.md"
+        },
+        {
+          "id": "k8s-15-02",
+          "title": "Working with Logs and application logs.",
+          "markdownPath": "15/15-02.md"
+        },
+        {
+          "id": "k8s-15-03",
+          "title": "Performing cluster upgrade.",
+          "markdownPath": "15/15-03.md"
+        },
+        {
+          "id": "k8s-15-04",
+          "title": "Backup and Restore of Cluster.",
+          "markdownPath": "15/15-04.md"
+        },
+        {
+          "id": "k8s-15-05",
+          "title": "Overview about Prometheus monitoring.",
+          "markdownPath": "15/15-05.md"
+        },
+        {
+          "id": "k8s-15-06",
+          "title": "Deploying Prometheus and Grafana on Kubernetes.",
+          "markdownPath": "15/15-06.md"
+        },
+        {
+          "id": "k8s-15-07",
+          "title": "Creating dashboards for monitoring.",
+          "markdownPath": "15/15-07.md"
+        },
+        {
+          "id": "k8s-15-08",
+          "title": "Understanding Alert Manager.",
+          "markdownPath": "15/15-08.md"
+        }
+      ]
+    },
+    {
+      "number": "16",
+      "title": "Working with Azure Kubernetes Services(AKS)",
+      "description": "Working with Azure Kubernetes Services(AKS)",
+      "objectives": [
+        {
+          "id": "k8s-16-01",
+          "title": "Understanding Azure AKS Architecture",
+          "markdownPath": "16/16-01.md"
+        },
+        {
+          "id": "k8s-16-02",
+          "title": "Deploying Azure AKS Cluster",
+          "markdownPath": "16/16-02.md"
+        },
+        {
+          "id": "k8s-16-03",
+          "title": "Understanding Node Pools, Scaling and Upgrading.",
+          "markdownPath": "16/16-03.md"
+        },
+        {
+          "id": "k8s-16-04",
+          "title": "AKS Cluster Access and Azure RBAC",
+          "markdownPath": "16/16-04.md"
+        },
+        {
+          "id": "k8s-16-05",
+          "title": "CI & CD Deployment with Azure DevOps.",
+          "markdownPath": "16/16-05.md"
+        },
+        {
+          "id": "k8s-16-06",
+          "title": "Kubenet vs Azure CNI",
+          "markdownPath": "16/16-06.md"
+        },
+        {
+          "id": "k8s-16-07",
+          "title": "Integrating with Application Gateway & Azure Firewall",
+          "markdownPath": "16/16-07.md"
+        }
+      ]
+    },
+    {
+      "number": "17",
+      "title": "Working with AWS Elastic Kubernetes Services(EKS)",
+      "description": "Working with AWS Elastic Kubernetes Services(EKS)",
+      "objectives": [
+        {
+          "id": "k8s-17-01",
+          "title": "Understanding AWS EKS Architecture",
+          "markdownPath": "17/17-01.md"
+        },
+        {
+          "id": "k8s-17-02",
+          "title": "Deploying workloads on EKS Cluster.",
+          "markdownPath": "17/17-02.md"
+        },
+        {
+          "id": "k8s-17-03",
+          "title": "Adding & Removing resources to the cluster.",
+          "markdownPath": "17/17-03.md"
+        },
+        {
+          "id": "k8s-17-04",
+          "title": "RBAC on AWS EKS.",
+          "markdownPath": "17/17-04.md"
+        }
+      ]
+    },
+    {
+      "number": "18",
+      "title": "Helm Package Manager",
+      "description": "Helm Package Manager",
+      "objectives": [
+        {
+          "id": "k8s-18-01",
+          "title": "Understanding & Installing Helm 3",
+          "markdownPath": "18/18-01.md"
+        },
+        {
+          "id": "k8s-18-02",
+          "title": "Creating Helm Chart and understanding folder structure.",
+          "markdownPath": "18/18-02.md"
+        },
+        {
+          "id": "k8s-18-03",
+          "title": "Working with Values.yaml file.",
+          "markdownPath": "18/18-03.md"
+        },
+        {
+          "id": "k8s-18-04",
+          "title": "Creating custom charts for Nginx & EFS Provisioner.",
+          "markdownPath": "18/18-04.md"
+        },
+        {
+          "id": "k8s-18-05",
+          "title": "Creating & linting Helm Packages.",
+          "markdownPath": "18/18-05.md"
+        },
+        {
+          "id": "k8s-18-06",
+          "title": "Understanding Helm Chart Repositories.",
+          "markdownPath": "18/18-06.md"
+        },
+        {
+          "id": "k8s-18-07",
+          "title": "Downloading & Installing applications for Helm Repositories.",
+          "markdownPath": "18/18-07.md"
+        }
+      ]
+    },
+    {
+      "number": "19",
+      "title": "CI/CD Tools & GitOps Kubernetes Applications",
+      "description": "CI/CD Tools & GitOps Kubernetes Applications",
+      "objectives": [
+        {
+          "id": "k8s-19-01",
+          "title": "Jenkins & Azure DevOps Overview",
+          "markdownPath": "19/19-01.md"
+        },
+        {
+          "id": "k8s-19-02",
+          "title": "Installing Jenkins and installing necessary plugins.",
+          "markdownPath": "19/19-02.md"
+        },
+        {
+          "id": "k8s-19-03",
+          "title": "Integrating Jenkins with Kubernetes Cluster.",
+          "markdownPath": "19/19-03.md"
+        },
+        {
+          "id": "k8s-19-04",
+          "title": "CI/CD with Jenkins Pipelines.",
+          "markdownPath": "19/19-04.md"
+        },
+        {
+          "id": "k8s-19-05",
+          "title": "Overview on GitOps.",
+          "markdownPath": "19/19-05.md"
+        },
+        {
+          "id": "k8s-19-06",
+          "title": "Understanding and Deploying ArgoCD application.",
+          "markdownPath": "19/19-06.md"
+        },
+        {
+          "id": "k8s-19-07",
+          "title": "Deploying & Updating application using ArgoCD GitOps way.",
+          "markdownPath": "19/19-07.md"
+        }
+      ]
+    },
+    {
+      "number": "20",
+      "title": "Kubernetes Certifications & Interviews",
+      "description": "Kubernetes Certifications & Interviews",
+      "objectives": [
+        {
+          "id": "k8s-20-01",
+          "title": "Understanding CKA vs CKAD vs CKS.",
+          "markdownPath": "20/20-01.md"
+        },
+        {
+          "id": "k8s-20-02",
+          "title": "CKA/CKAD Exam overview and registration.",
+          "markdownPath": "20/20-02.md"
+        },
+        {
+          "id": "k8s-20-03",
+          "title": "Understanding the exam lab environment.",
+          "markdownPath": "20/20-03.md"
+        },
+        {
+          "id": "k8s-20-04",
+          "title": "CKA/CKAD sample example questions.",
+          "markdownPath": "20/20-04.md"
+        },
+        {
+          "id": "k8s-20-05",
+          "title": "Resume & Profile Creation.",
+          "markdownPath": "20/20-05.md"
+        },
+        {
+          "id": "k8s-20-06",
+          "title": "Attending interviews tips & tricks.",
+          "markdownPath": "20/20-06.md"
+        }
+      ]
+    }
+  ]
+}
