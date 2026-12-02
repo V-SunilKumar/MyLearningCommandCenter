@@ -168,3 +168,114 @@ body.oracle-learning-active .of-edit-row{
   body.oracle-learning-active .of-tree{height:auto;min-height:0;max-height:34vh}
   body.oracle-learning-active .of-notes-panel{padding:16px 17px 0}
 }
+
+/* ============================================================
+   Oracle — MongoDB-style full viewport workspace (v1.1)
+   Layout-only parity patch. Preserves Oracle theme and behavior.
+   ============================================================ */
+html:has(body.oracle-learning-active),
+body.oracle-learning-active {
+  width:100%!important;
+  height:100%!important;
+  min-height:100%!important;
+  margin:0!important;
+  overflow:hidden!important;
+}
+body.oracle-learning-active #contentView {
+  position:fixed!important;
+  inset:0!important;
+  z-index:2147483000!important;
+  display:block!important;
+  width:100vw!important;
+  max-width:none!important;
+  height:100vh!important;
+  height:100dvh!important;
+  min-height:0!important;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  overflow:hidden!important;
+}
+body.oracle-learning-active #contentView.hidden {display:block!important;}
+body.oracle-learning-active #contentView .oracle-fresh {
+  display:flex!important;
+  flex-direction:column!important;
+  width:100%!important;
+  max-width:none!important;
+  height:100%!important;
+  min-height:0!important;
+  max-height:none!important;
+  margin:0!important;
+  border:0!important;
+  border-radius:0!important;
+  overflow:hidden!important;
+}
+body.oracle-learning-active #contentView .of-header {
+  flex:0 0 auto!important;
+  min-height:92px!important;
+}
+body.oracle-learning-active #contentView .of-path-banner {
+  display:none!important;
+}
+body.oracle-learning-active #contentView .of-main {
+  flex:1 1 auto!important;
+  display:grid!important;
+  grid-template-columns:290px minmax(0,1fr)!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  overflow:hidden!important;
+}
+body.oracle-learning-active #contentView .of-sidebar,
+body.oracle-learning-active #contentView .of-notes-panel {
+  min-width:0!important;
+  min-height:0!important;
+  height:100%!important;
+  overflow:auto!important;
+}
+body.oracle-learning-active #contentView .of-sidebar {
+  display:flex!important;
+  flex-direction:column!important;
+}
+body.oracle-learning-active #contentView .of-tree {
+  flex:1 1 auto!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  overflow:auto!important;
+}
+body.oracle-learning-active #contentView .of-notes-panel {
+  display:flex!important;
+  flex-direction:column!important;
+}
+body.oracle-learning-active #contentView .of-writing {
+  flex:1 1 auto!important;
+  height:auto!important;
+  min-height:120px!important;
+  overflow:auto!important;
+}
+body.oracle-learning-active #contentView .of-edit-row {
+  flex:0 0 auto!important;
+}
+@media(max-width:680px) {
+  body.oracle-learning-active #contentView .of-header {
+    min-height:80px!important;
+  }
+  body.oracle-learning-active #contentView .of-main {
+    grid-template-columns:1fr!important;
+    grid-template-rows:minmax(190px,38vh) minmax(0,1fr)!important;
+    overflow:auto!important;
+  }
+  body.oracle-learning-active #contentView .of-sidebar {
+    height:auto!important;
+    max-height:38vh!important;
+  }
+  body.oracle-learning-active #contentView .of-tree {
+    max-height:30vh!important;
+    overflow:auto!important;
+  }
+  body.oracle-learning-active #contentView .of-notes-panel {
+    min-height:50vh!important;
+  }
+}
+
