@@ -1,0 +1,1930 @@
+{
+  "technology": "Google Cloud Platform",
+  "title": "Google Cloud Platform",
+  "subtitle": "Cloud Administration · Solutions Architecture",
+  "source": "GOOGLE CLOUD PLATFORM.docx",
+  "durationHours": 60,
+  "modules": [
+    {
+      "number": "01",
+      "title": "Introduction to Google Cloud Platform",
+      "description": "Introduction to Google Cloud Platform",
+      "objectives": [
+        {
+          "id": "gcp-01-01",
+          "title": "Introduction to cloud computing.",
+          "markdownPath": "01/01-01.md"
+        },
+        {
+          "id": "gcp-01-02",
+          "title": "Overview of Google Cloud Platform.",
+          "markdownPath": "01/01-02.md"
+        },
+        {
+          "id": "gcp-01-03",
+          "title": "Understanding IaaS, PaaS and SaaS.",
+          "markdownPath": "01/01-03.md"
+        },
+        {
+          "id": "gcp-01-04",
+          "title": "On-premises infrastructure versus cloud infrastructure.",
+          "markdownPath": "01/01-04.md"
+        },
+        {
+          "id": "gcp-01-05",
+          "title": "AWS vs Azure vs Google Cloud – architecture and service comparison.",
+          "markdownPath": "01/01-05.md"
+        },
+        {
+          "id": "gcp-01-06",
+          "title": "Understanding Google Cloud global infrastructure.",
+          "markdownPath": "01/01-06.md"
+        },
+        {
+          "id": "gcp-01-07",
+          "title": "Understanding Regions, Zones and multi-region resources.",
+          "markdownPath": "01/01-07.md"
+        },
+        {
+          "id": "gcp-01-08",
+          "title": "Introduction to Google Cloud Console.",
+          "markdownPath": "01/01-08.md"
+        },
+        {
+          "id": "gcp-01-09",
+          "title": "Introduction to Google Cloud CLI (gcloud).",
+          "markdownPath": "01/01-09.md"
+        },
+        {
+          "id": "gcp-01-10",
+          "title": "Understanding Google Cloud Resource Manager.",
+          "markdownPath": "01/01-10.md"
+        },
+        {
+          "id": "gcp-01-11",
+          "title": "Understanding Organizations, Folders and Projects.",
+          "markdownPath": "01/01-11.md"
+        },
+        {
+          "id": "gcp-01-12",
+          "title": "Introduction to Google Cloud APIs and service enablement.",
+          "markdownPath": "01/01-12.md"
+        }
+      ]
+    },
+    {
+      "number": "02",
+      "title": "GCP Networking – Virtual Private Cloud (VPC)",
+      "description": "GCP Networking – Virtual Private Cloud (VPC)",
+      "objectives": [
+        {
+          "id": "gcp-02-01",
+          "title": "Introduction to Google Cloud VPC.",
+          "markdownPath": "02/02-01.md"
+        },
+        {
+          "id": "gcp-02-02",
+          "title": "Understanding global VPC architecture.",
+          "markdownPath": "02/02-02.md"
+        },
+        {
+          "id": "gcp-02-03",
+          "title": "Understanding custom-mode and auto-mode VPC networks.",
+          "markdownPath": "02/02-03.md"
+        },
+        {
+          "id": "gcp-02-04",
+          "title": "Creating and configuring VPC networks.",
+          "markdownPath": "02/02-04.md"
+        },
+        {
+          "id": "gcp-02-05",
+          "title": "Creating regional subnets.",
+          "markdownPath": "02/02-05.md"
+        },
+        {
+          "id": "gcp-02-06",
+          "title": "Understanding IP addressing and CIDR ranges.",
+          "markdownPath": "02/02-06.md"
+        },
+        {
+          "id": "gcp-02-07",
+          "title": "Configuring static and dynamic routes.",
+          "markdownPath": "02/02-07.md"
+        },
+        {
+          "id": "gcp-02-08",
+          "title": "Understanding default routes and custom routes.",
+          "markdownPath": "02/02-08.md"
+        },
+        {
+          "id": "gcp-02-09",
+          "title": "Configuring firewall rules.",
+          "markdownPath": "02/02-09.md"
+        },
+        {
+          "id": "gcp-02-10",
+          "title": "Understanding ingress and egress traffic.",
+          "markdownPath": "02/02-10.md"
+        },
+        {
+          "id": "gcp-02-11",
+          "title": "Configuring internal and external IP addresses.",
+          "markdownPath": "02/02-11.md"
+        },
+        {
+          "id": "gcp-02-12",
+          "title": "Understanding Shared VPC architecture.",
+          "markdownPath": "02/02-12.md"
+        },
+        {
+          "id": "gcp-02-13",
+          "title": "Deploying Compute Engine instances inside custom VPC networks.",
+          "markdownPath": "02/02-13.md"
+        }
+      ]
+    },
+    {
+      "number": "03",
+      "title": "GCP Network Connectivity and Hybrid Networking",
+      "description": "GCP Network Connectivity and Hybrid Networking",
+      "objectives": [
+        {
+          "id": "gcp-03-01",
+          "title": "Introduction to VPC Network Peering.",
+          "markdownPath": "03/03-01.md"
+        },
+        {
+          "id": "gcp-03-02",
+          "title": "Configuring VPC Network Peering.",
+          "markdownPath": "03/03-02.md"
+        },
+        {
+          "id": "gcp-03-03",
+          "title": "Understanding peering limitations and routing considerations.",
+          "markdownPath": "03/03-03.md"
+        },
+        {
+          "id": "gcp-03-04",
+          "title": "Connecting multiple VPC networks.",
+          "markdownPath": "03/03-04.md"
+        },
+        {
+          "id": "gcp-03-05",
+          "title": "Introduction to Cloud VPN.",
+          "markdownPath": "03/03-05.md"
+        },
+        {
+          "id": "gcp-03-06",
+          "title": "Configuring HA VPN.",
+          "markdownPath": "03/03-06.md"
+        },
+        {
+          "id": "gcp-03-07",
+          "title": "Configuring site-to-site VPN connectivity.",
+          "markdownPath": "03/03-07.md"
+        },
+        {
+          "id": "gcp-03-08",
+          "title": "Introduction to Cloud Router and BGP.",
+          "markdownPath": "03/03-08.md"
+        },
+        {
+          "id": "gcp-03-09",
+          "title": "Configuring Cloud Interconnect.",
+          "markdownPath": "03/03-09.md"
+        },
+        {
+          "id": "gcp-03-10",
+          "title": "Understanding Dedicated Interconnect and Partner Interconnect.",
+          "markdownPath": "03/03-10.md"
+        },
+        {
+          "id": "gcp-03-11",
+          "title": "Introduction to Network Connectivity Center.",
+          "markdownPath": "03/03-11.md"
+        },
+        {
+          "id": "gcp-03-12",
+          "title": "Connecting on-premises infrastructure with Google Cloud.",
+          "markdownPath": "03/03-12.md"
+        },
+        {
+          "id": "gcp-03-13",
+          "title": "AWS-to-GCP and Azure-to-GCP network connectivity scenarios.",
+          "markdownPath": "03/03-13.md"
+        }
+      ]
+    },
+    {
+      "number": "04",
+      "title": "GCP Network Security and Traffic Management",
+      "description": "GCP Network Security and Traffic Management",
+      "objectives": [
+        {
+          "id": "gcp-04-01",
+          "title": "Understanding VPC firewall rules.",
+          "markdownPath": "04/04-01.md"
+        },
+        {
+          "id": "gcp-04-02",
+          "title": "Firewall rule priorities and evaluation.",
+          "markdownPath": "04/04-02.md"
+        },
+        {
+          "id": "gcp-04-03",
+          "title": "Configuring firewall policies.",
+          "markdownPath": "04/04-03.md"
+        },
+        {
+          "id": "gcp-04-04",
+          "title": "Understanding hierarchical firewall policies.",
+          "markdownPath": "04/04-04.md"
+        },
+        {
+          "id": "gcp-04-05",
+          "title": "Introduction to Cloud NAT.",
+          "markdownPath": "04/04-05.md"
+        },
+        {
+          "id": "gcp-04-06",
+          "title": "Configuring Cloud NAT for private instances.",
+          "markdownPath": "04/04-06.md"
+        },
+        {
+          "id": "gcp-04-07",
+          "title": "Understanding Private Google Access.",
+          "markdownPath": "04/04-07.md"
+        },
+        {
+          "id": "gcp-04-08",
+          "title": "Configuring Private Service Connect.",
+          "markdownPath": "04/04-08.md"
+        },
+        {
+          "id": "gcp-04-09",
+          "title": "Introduction to VPC Service Controls.",
+          "markdownPath": "04/04-09.md"
+        },
+        {
+          "id": "gcp-04-10",
+          "title": "Understanding network segmentation.",
+          "markdownPath": "04/04-10.md"
+        },
+        {
+          "id": "gcp-04-11",
+          "title": "Introduction to Cloud IDS.",
+          "markdownPath": "04/04-11.md"
+        },
+        {
+          "id": "gcp-04-12",
+          "title": "Network traffic monitoring and troubleshooting.",
+          "markdownPath": "04/04-12.md"
+        }
+      ]
+    },
+    {
+      "number": "05",
+      "title": "Compute Engine – Virtual Machines",
+      "description": "Compute Engine – Virtual Machines",
+      "objectives": [
+        {
+          "id": "gcp-05-01",
+          "title": "Introduction to Google Compute Engine.",
+          "markdownPath": "05/05-01.md"
+        },
+        {
+          "id": "gcp-05-02",
+          "title": "Understanding VM machine families and machine types.",
+          "markdownPath": "05/05-02.md"
+        },
+        {
+          "id": "gcp-05-03",
+          "title": "Creating and configuring Compute Engine instances.",
+          "markdownPath": "05/05-03.md"
+        },
+        {
+          "id": "gcp-05-04",
+          "title": "Deploying VMs using Google Cloud Console and CLI.",
+          "markdownPath": "05/05-04.md"
+        },
+        {
+          "id": "gcp-05-05",
+          "title": "Understanding VM metadata and startup scripts.",
+          "markdownPath": "05/05-05.md"
+        },
+        {
+          "id": "gcp-05-06",
+          "title": "Configuring custom machine images.",
+          "markdownPath": "05/05-06.md"
+        },
+        {
+          "id": "gcp-05-07",
+          "title": "Understanding instance templates.",
+          "markdownPath": "05/05-07.md"
+        },
+        {
+          "id": "gcp-05-08",
+          "title": "Introduction to Spot VMs.",
+          "markdownPath": "05/05-08.md"
+        },
+        {
+          "id": "gcp-05-09",
+          "title": "Understanding sole-tenant nodes.",
+          "markdownPath": "05/05-09.md"
+        },
+        {
+          "id": "gcp-05-10",
+          "title": "Managing VM lifecycle operations.",
+          "markdownPath": "05/05-10.md"
+        },
+        {
+          "id": "gcp-05-11",
+          "title": "Configuring OS Login and SSH access.",
+          "markdownPath": "05/05-11.md"
+        },
+        {
+          "id": "gcp-05-12",
+          "title": "Understanding Shielded VMs and Confidential VMs.",
+          "markdownPath": "05/05-12.md"
+        },
+        {
+          "id": "gcp-05-13",
+          "title": "Configuring VM service accounts.",
+          "markdownPath": "05/05-13.md"
+        },
+        {
+          "id": "gcp-05-14",
+          "title": "Managing VM disks and attached storage.",
+          "markdownPath": "05/05-14.md"
+        }
+      ]
+    },
+    {
+      "number": "06",
+      "title": "GCP Load Balancing and High Availability",
+      "description": "GCP Load Balancing and High Availability",
+      "objectives": [
+        {
+          "id": "gcp-06-01",
+          "title": "Introduction to Google Cloud Load Balancing.",
+          "markdownPath": "06/06-01.md"
+        },
+        {
+          "id": "gcp-06-02",
+          "title": "Understanding global and regional load balancing.",
+          "markdownPath": "06/06-02.md"
+        },
+        {
+          "id": "gcp-06-03",
+          "title": "Understanding external and internal load balancers.",
+          "markdownPath": "06/06-03.md"
+        },
+        {
+          "id": "gcp-06-04",
+          "title": "Configuring Application Load Balancers.",
+          "markdownPath": "06/06-04.md"
+        },
+        {
+          "id": "gcp-06-05",
+          "title": "Configuring Network Load Balancers.",
+          "markdownPath": "06/06-05.md"
+        },
+        {
+          "id": "gcp-06-06",
+          "title": "Understanding backend services and backend groups.",
+          "markdownPath": "06/06-06.md"
+        },
+        {
+          "id": "gcp-06-07",
+          "title": "Configuring health checks.",
+          "markdownPath": "06/06-07.md"
+        },
+        {
+          "id": "gcp-06-08",
+          "title": "Understanding URL maps and host-based routing.",
+          "markdownPath": "06/06-08.md"
+        },
+        {
+          "id": "gcp-06-09",
+          "title": "Implementing path-based routing.",
+          "markdownPath": "06/06-09.md"
+        },
+        {
+          "id": "gcp-06-10",
+          "title": "Configuring SSL/TLS certificates.",
+          "markdownPath": "06/06-10.md"
+        },
+        {
+          "id": "gcp-06-11",
+          "title": "Understanding SSL termination.",
+          "markdownPath": "06/06-11.md"
+        },
+        {
+          "id": "gcp-06-12",
+          "title": "Introduction to Cloud Armor.",
+          "markdownPath": "06/06-12.md"
+        },
+        {
+          "id": "gcp-06-13",
+          "title": "Implementing security policies and traffic filtering.",
+          "markdownPath": "06/06-13.md"
+        },
+        {
+          "id": "gcp-06-14",
+          "title": "Testing high availability and load distribution.",
+          "markdownPath": "06/06-14.md"
+        }
+      ]
+    },
+    {
+      "number": "07",
+      "title": "GCP Autoscaling and Managed Instance Groups",
+      "description": "GCP Autoscaling and Managed Instance Groups",
+      "objectives": [
+        {
+          "id": "gcp-07-01",
+          "title": "Introduction to Managed Instance Groups (MIGs).",
+          "markdownPath": "07/07-01.md"
+        },
+        {
+          "id": "gcp-07-02",
+          "title": "Understanding regional and zonal MIGs.",
+          "markdownPath": "07/07-02.md"
+        },
+        {
+          "id": "gcp-07-03",
+          "title": "Creating instance templates for MIGs.",
+          "markdownPath": "07/07-03.md"
+        },
+        {
+          "id": "gcp-07-04",
+          "title": "Deploying Managed Instance Groups.",
+          "markdownPath": "07/07-04.md"
+        },
+        {
+          "id": "gcp-07-05",
+          "title": "Configuring autoscaling policies.",
+          "markdownPath": "07/07-05.md"
+        },
+        {
+          "id": "gcp-07-06",
+          "title": "Understanding CPU-based and load-balancing-based autoscaling.",
+          "markdownPath": "07/07-06.md"
+        },
+        {
+          "id": "gcp-07-07",
+          "title": "Configuring autohealing.",
+          "markdownPath": "07/07-07.md"
+        },
+        {
+          "id": "gcp-07-08",
+          "title": "Implementing rolling updates.",
+          "markdownPath": "07/07-08.md"
+        },
+        {
+          "id": "gcp-07-09",
+          "title": "Performing controlled instance replacements.",
+          "markdownPath": "07/07-09.md"
+        },
+        {
+          "id": "gcp-07-10",
+          "title": "Integrating MIGs with Cloud Load Balancing.",
+          "markdownPath": "07/07-10.md"
+        },
+        {
+          "id": "gcp-07-11",
+          "title": "Performing stress testing and validating autoscaling.",
+          "markdownPath": "07/07-11.md"
+        }
+      ]
+    },
+    {
+      "number": "08",
+      "title": "GCP Block, File and Object Storage",
+      "description": "GCP Block, File and Object Storage",
+      "objectives": [
+        {
+          "id": "gcp-08-01",
+          "title": "Introduction to Google Cloud Storage.",
+          "markdownPath": "08/08-01.md"
+        },
+        {
+          "id": "gcp-08-02",
+          "title": "Understanding storage classes.",
+          "markdownPath": "08/08-02.md"
+        },
+        {
+          "id": "gcp-08-03",
+          "title": "Creating and managing Cloud Storage buckets.",
+          "markdownPath": "08/08-03.md"
+        },
+        {
+          "id": "gcp-08-04",
+          "title": "Understanding object versioning.",
+          "markdownPath": "08/08-04.md"
+        },
+        {
+          "id": "gcp-08-05",
+          "title": "Configuring lifecycle management.",
+          "markdownPath": "08/08-05.md"
+        },
+        {
+          "id": "gcp-08-06",
+          "title": "Implementing bucket retention policies.",
+          "markdownPath": "08/08-06.md"
+        },
+        {
+          "id": "gcp-08-07",
+          "title": "Configuring IAM and bucket-level permissions.",
+          "markdownPath": "08/08-07.md"
+        },
+        {
+          "id": "gcp-08-08",
+          "title": "Understanding uniform bucket-level access.",
+          "markdownPath": "08/08-08.md"
+        },
+        {
+          "id": "gcp-08-09",
+          "title": "Introduction to Persistent Disk.",
+          "markdownPath": "08/08-09.md"
+        },
+        {
+          "id": "gcp-08-10",
+          "title": "Understanding Hyperdisk and disk types.",
+          "markdownPath": "08/08-10.md"
+        },
+        {
+          "id": "gcp-08-11",
+          "title": "Creating and attaching persistent disks.",
+          "markdownPath": "08/08-11.md"
+        },
+        {
+          "id": "gcp-08-12",
+          "title": "Understanding snapshots and disk images.",
+          "markdownPath": "08/08-12.md"
+        },
+        {
+          "id": "gcp-08-13",
+          "title": "Introduction to Filestore.",
+          "markdownPath": "08/08-13.md"
+        },
+        {
+          "id": "gcp-08-14",
+          "title": "Configuring managed file storage.",
+          "markdownPath": "08/08-14.md"
+        },
+        {
+          "id": "gcp-08-15",
+          "title": "Introduction to Backup and DR Service.",
+          "markdownPath": "08/08-15.md"
+        },
+        {
+          "id": "gcp-08-16",
+          "title": "Understanding Storage Transfer Service.",
+          "markdownPath": "08/08-16.md"
+        }
+      ]
+    },
+    {
+      "number": "09",
+      "title": "GCP Storage Security and Data Protection",
+      "description": "GCP Storage Security and Data Protection",
+      "objectives": [
+        {
+          "id": "gcp-09-01",
+          "title": "Understanding Cloud Storage encryption.",
+          "markdownPath": "09/09-01.md"
+        },
+        {
+          "id": "gcp-09-02",
+          "title": "Google-managed encryption keys.",
+          "markdownPath": "09/09-02.md"
+        },
+        {
+          "id": "gcp-09-03",
+          "title": "Customer-managed encryption keys (CMEK).",
+          "markdownPath": "09/09-03.md"
+        },
+        {
+          "id": "gcp-09-04",
+          "title": "Customer-supplied encryption keys (CSEK).",
+          "markdownPath": "09/09-04.md"
+        },
+        {
+          "id": "gcp-09-05",
+          "title": "Introduction to Cloud KMS.",
+          "markdownPath": "09/09-05.md"
+        },
+        {
+          "id": "gcp-09-06",
+          "title": "Managing encryption keys and key rotation.",
+          "markdownPath": "09/09-06.md"
+        },
+        {
+          "id": "gcp-09-07",
+          "title": "Configuring bucket access controls.",
+          "markdownPath": "09/09-07.md"
+        },
+        {
+          "id": "gcp-09-08",
+          "title": "Implementing signed URLs.",
+          "markdownPath": "09/09-08.md"
+        },
+        {
+          "id": "gcp-09-09",
+          "title": "Configuring retention and object lifecycle policies.",
+          "markdownPath": "09/09-09.md"
+        },
+        {
+          "id": "gcp-09-10",
+          "title": "Understanding cross-region storage and replication strategies.",
+          "markdownPath": "09/09-10.md"
+        },
+        {
+          "id": "gcp-09-11",
+          "title": "Implementing storage backup and recovery scenarios.",
+          "markdownPath": "09/09-11.md"
+        }
+      ]
+    },
+    {
+      "number": "10",
+      "title": "GCP Database Services",
+      "description": "GCP Database Services",
+      "objectives": [
+        {
+          "id": "gcp-10-01",
+          "title": "Introduction to relational and NoSQL databases.",
+          "markdownPath": "10/10-01.md"
+        },
+        {
+          "id": "gcp-10-02",
+          "title": "Understanding Cloud SQL architecture.",
+          "markdownPath": "10/10-02.md"
+        },
+        {
+          "id": "gcp-10-03",
+          "title": "Deploying Cloud SQL for MySQL and PostgreSQL.",
+          "markdownPath": "10/10-03.md"
+        },
+        {
+          "id": "gcp-10-04",
+          "title": "Configuring database connectivity and private IP.",
+          "markdownPath": "10/10-04.md"
+        },
+        {
+          "id": "gcp-10-05",
+          "title": "Understanding automated backups and point-in-time recovery.",
+          "markdownPath": "10/10-05.md"
+        },
+        {
+          "id": "gcp-10-06",
+          "title": "Configuring high availability and read replicas.",
+          "markdownPath": "10/10-06.md"
+        },
+        {
+          "id": "gcp-10-07",
+          "title": "Understanding Cloud SQL replication and failover.",
+          "markdownPath": "10/10-07.md"
+        },
+        {
+          "id": "gcp-10-08",
+          "title": "Introduction to AlloyDB for PostgreSQL.",
+          "markdownPath": "10/10-08.md"
+        },
+        {
+          "id": "gcp-10-09",
+          "title": "Introduction to Cloud Spanner.",
+          "markdownPath": "10/10-09.md"
+        },
+        {
+          "id": "gcp-10-10",
+          "title": "Understanding global distributed database architecture.",
+          "markdownPath": "10/10-10.md"
+        },
+        {
+          "id": "gcp-10-11",
+          "title": "Introduction to Firestore.",
+          "markdownPath": "10/10-11.md"
+        },
+        {
+          "id": "gcp-10-12",
+          "title": "Introduction to Bigtable.",
+          "markdownPath": "10/10-12.md"
+        },
+        {
+          "id": "gcp-10-13",
+          "title": "Introduction to Memorystore.",
+          "markdownPath": "10/10-13.md"
+        },
+        {
+          "id": "gcp-10-14",
+          "title": "Database service selection and architecture scenarios.",
+          "markdownPath": "10/10-14.md"
+        }
+      ]
+    },
+    {
+      "number": "11",
+      "title": "GCP Analytics and Data Warehousing",
+      "description": "GCP Analytics and Data Warehousing",
+      "objectives": [
+        {
+          "id": "gcp-11-01",
+          "title": "Introduction to Google Cloud analytics services.",
+          "markdownPath": "11/11-01.md"
+        },
+        {
+          "id": "gcp-11-02",
+          "title": "Understanding BigQuery architecture.",
+          "markdownPath": "11/11-02.md"
+        },
+        {
+          "id": "gcp-11-03",
+          "title": "Creating BigQuery datasets and tables.",
+          "markdownPath": "11/11-03.md"
+        },
+        {
+          "id": "gcp-11-04",
+          "title": "Loading data into BigQuery.",
+          "markdownPath": "11/11-04.md"
+        },
+        {
+          "id": "gcp-11-05",
+          "title": "Running SQL queries and analyzing datasets.",
+          "markdownPath": "11/11-05.md"
+        },
+        {
+          "id": "gcp-11-06",
+          "title": "Understanding partitioned and clustered tables.",
+          "markdownPath": "11/11-06.md"
+        },
+        {
+          "id": "gcp-11-07",
+          "title": "Configuring BigQuery access controls.",
+          "markdownPath": "11/11-07.md"
+        },
+        {
+          "id": "gcp-11-08",
+          "title": "Understanding BigQuery pricing and cost optimization.",
+          "markdownPath": "11/11-08.md"
+        },
+        {
+          "id": "gcp-11-09",
+          "title": "Introduction to Pub/Sub.",
+          "markdownPath": "11/11-09.md"
+        },
+        {
+          "id": "gcp-11-10",
+          "title": "Introduction to Dataflow.",
+          "markdownPath": "11/11-10.md"
+        },
+        {
+          "id": "gcp-11-11",
+          "title": "Understanding data ingestion and processing pipelines.",
+          "markdownPath": "11/11-11.md"
+        },
+        {
+          "id": "gcp-11-12",
+          "title": "Introduction to Dataproc.",
+          "markdownPath": "11/11-12.md"
+        },
+        {
+          "id": "gcp-11-13",
+          "title": "Understanding real-time and batch data processing.",
+          "markdownPath": "11/11-13.md"
+        }
+      ]
+    },
+    {
+      "number": "12",
+      "title": "GCP Identity and Access Management",
+      "description": "GCP Identity and Access Management",
+      "objectives": [
+        {
+          "id": "gcp-12-01",
+          "title": "Introduction to Cloud IAM.",
+          "markdownPath": "12/12-01.md"
+        },
+        {
+          "id": "gcp-12-02",
+          "title": "Understanding principals, roles and permissions.",
+          "markdownPath": "12/12-02.md"
+        },
+        {
+          "id": "gcp-12-03",
+          "title": "Creating and managing users and groups.",
+          "markdownPath": "12/12-03.md"
+        },
+        {
+          "id": "gcp-12-04",
+          "title": "Understanding basic, predefined and custom roles.",
+          "markdownPath": "12/12-04.md"
+        },
+        {
+          "id": "gcp-12-05",
+          "title": "Configuring IAM policies.",
+          "markdownPath": "12/12-05.md"
+        },
+        {
+          "id": "gcp-12-06",
+          "title": "Understanding resource-level access inheritance.",
+          "markdownPath": "12/12-06.md"
+        },
+        {
+          "id": "gcp-12-07",
+          "title": "Configuring service accounts.",
+          "markdownPath": "12/12-07.md"
+        },
+        {
+          "id": "gcp-12-08",
+          "title": "Understanding service account keys and key management.",
+          "markdownPath": "12/12-08.md"
+        },
+        {
+          "id": "gcp-12-09",
+          "title": "Implementing least-privilege access.",
+          "markdownPath": "12/12-09.md"
+        },
+        {
+          "id": "gcp-12-10",
+          "title": "Understanding service account impersonation.",
+          "markdownPath": "12/12-10.md"
+        },
+        {
+          "id": "gcp-12-11",
+          "title": "Introduction to Workforce Identity Federation.",
+          "markdownPath": "12/12-11.md"
+        },
+        {
+          "id": "gcp-12-12",
+          "title": "Introduction to Workload Identity Federation.",
+          "markdownPath": "12/12-12.md"
+        },
+        {
+          "id": "gcp-12-13",
+          "title": "Understanding Cloud Identity.",
+          "markdownPath": "12/12-13.md"
+        },
+        {
+          "id": "gcp-12-14",
+          "title": "Configuring organization-level access policies.",
+          "markdownPath": "12/12-14.md"
+        },
+        {
+          "id": "gcp-12-15",
+          "title": "Auditing IAM permissions.",
+          "markdownPath": "12/12-15.md"
+        }
+      ]
+    },
+    {
+      "number": "13",
+      "title": "GCP Security and Threat Protection",
+      "description": "GCP Security and Threat Protection",
+      "objectives": [
+        {
+          "id": "gcp-13-01",
+          "title": "Introduction to Google Cloud security architecture.",
+          "markdownPath": "13/13-01.md"
+        },
+        {
+          "id": "gcp-13-02",
+          "title": "Understanding shared responsibility in cloud security.",
+          "markdownPath": "13/13-02.md"
+        },
+        {
+          "id": "gcp-13-03",
+          "title": "Introduction to Security Command Center.",
+          "markdownPath": "13/13-03.md"
+        },
+        {
+          "id": "gcp-13-04",
+          "title": "Understanding security findings and risk assessment.",
+          "markdownPath": "13/13-04.md"
+        },
+        {
+          "id": "gcp-13-05",
+          "title": "Introduction to Cloud Armor and DDoS protection.",
+          "markdownPath": "13/13-05.md"
+        },
+        {
+          "id": "gcp-13-06",
+          "title": "Introduction to Web Application Firewall concepts.",
+          "markdownPath": "13/13-06.md"
+        },
+        {
+          "id": "gcp-13-07",
+          "title": "Understanding VPC Service Controls.",
+          "markdownPath": "13/13-07.md"
+        },
+        {
+          "id": "gcp-13-08",
+          "title": "Implementing service perimeter protection.",
+          "markdownPath": "13/13-08.md"
+        },
+        {
+          "id": "gcp-13-09",
+          "title": "Introduction to Secret Manager.",
+          "markdownPath": "13/13-09.md"
+        },
+        {
+          "id": "gcp-13-10",
+          "title": "Managing passwords, API keys and application secrets.",
+          "markdownPath": "13/13-10.md"
+        },
+        {
+          "id": "gcp-13-11",
+          "title": "Introduction to Cloud KMS and HSM.",
+          "markdownPath": "13/13-11.md"
+        },
+        {
+          "id": "gcp-13-12",
+          "title": "Implementing encryption at rest and in transit.",
+          "markdownPath": "13/13-12.md"
+        },
+        {
+          "id": "gcp-13-13",
+          "title": "Introduction to Sensitive Data Protection.",
+          "markdownPath": "13/13-13.md"
+        },
+        {
+          "id": "gcp-13-14",
+          "title": "Understanding Cloud Audit Logs.",
+          "markdownPath": "13/13-14.md"
+        },
+        {
+          "id": "gcp-13-15",
+          "title": "Security monitoring and incident response fundamentals.",
+          "markdownPath": "13/13-15.md"
+        }
+      ]
+    },
+    {
+      "number": "14",
+      "title": "GCP DNS, CDN and Global Traffic Management",
+      "description": "GCP DNS, CDN and Global Traffic Management",
+      "objectives": [
+        {
+          "id": "gcp-14-01",
+          "title": "Introduction to Cloud DNS.",
+          "markdownPath": "14/14-01.md"
+        },
+        {
+          "id": "gcp-14-02",
+          "title": "Creating and managing DNS zones.",
+          "markdownPath": "14/14-02.md"
+        },
+        {
+          "id": "gcp-14-03",
+          "title": "Configuring public and private DNS zones.",
+          "markdownPath": "14/14-03.md"
+        },
+        {
+          "id": "gcp-14-04",
+          "title": "Creating A, AAAA, CNAME and other DNS records.",
+          "markdownPath": "14/14-04.md"
+        },
+        {
+          "id": "gcp-14-05",
+          "title": "Configuring DNS forwarding and peering.",
+          "markdownPath": "14/14-05.md"
+        },
+        {
+          "id": "gcp-14-06",
+          "title": "Understanding Google Cloud Load Balancer integration.",
+          "markdownPath": "14/14-06.md"
+        },
+        {
+          "id": "gcp-14-07",
+          "title": "Introduction to Cloud CDN.",
+          "markdownPath": "14/14-07.md"
+        },
+        {
+          "id": "gcp-14-08",
+          "title": "Configuring Cloud CDN with backend services.",
+          "markdownPath": "14/14-08.md"
+        },
+        {
+          "id": "gcp-14-09",
+          "title": "Understanding cache modes and cache invalidation.",
+          "markdownPath": "14/14-09.md"
+        },
+        {
+          "id": "gcp-14-10",
+          "title": "Configuring SSL certificates.",
+          "markdownPath": "14/14-10.md"
+        },
+        {
+          "id": "gcp-14-11",
+          "title": "Introduction to Certificate Manager.",
+          "markdownPath": "14/14-11.md"
+        },
+        {
+          "id": "gcp-14-12",
+          "title": "Implementing global application delivery.",
+          "markdownPath": "14/14-12.md"
+        },
+        {
+          "id": "gcp-14-13",
+          "title": "Understanding global traffic distribution and failover.",
+          "markdownPath": "14/14-13.md"
+        }
+      ]
+    },
+    {
+      "number": "15",
+      "title": "GCP Serverless and Application Services",
+      "description": "GCP Serverless and Application Services",
+      "objectives": [
+        {
+          "id": "gcp-15-01",
+          "title": "Introduction to serverless computing.",
+          "markdownPath": "15/15-01.md"
+        },
+        {
+          "id": "gcp-15-02",
+          "title": "Understanding Cloud Run.",
+          "markdownPath": "15/15-02.md"
+        },
+        {
+          "id": "gcp-15-03",
+          "title": "Deploying containerized applications using Cloud Run.",
+          "markdownPath": "15/15-03.md"
+        },
+        {
+          "id": "gcp-15-04",
+          "title": "Configuring Cloud Run revisions and traffic splitting.",
+          "markdownPath": "15/15-04.md"
+        },
+        {
+          "id": "gcp-15-05",
+          "title": "Understanding Cloud Run autoscaling.",
+          "markdownPath": "15/15-05.md"
+        },
+        {
+          "id": "gcp-15-06",
+          "title": "Introduction to Cloud Run functions.",
+          "markdownPath": "15/15-06.md"
+        },
+        {
+          "id": "gcp-15-07",
+          "title": "Creating and deploying event-driven functions.",
+          "markdownPath": "15/15-07.md"
+        },
+        {
+          "id": "gcp-15-08",
+          "title": "Understanding event triggers.",
+          "markdownPath": "15/15-08.md"
+        },
+        {
+          "id": "gcp-15-09",
+          "title": "Introduction to App Engine.",
+          "markdownPath": "15/15-09.md"
+        },
+        {
+          "id": "gcp-15-10",
+          "title": "Deploying applications using App Engine.",
+          "markdownPath": "15/15-10.md"
+        },
+        {
+          "id": "gcp-15-11",
+          "title": "Understanding application scaling and versions.",
+          "markdownPath": "15/15-11.md"
+        },
+        {
+          "id": "gcp-15-12",
+          "title": "Introduction to API Gateway.",
+          "markdownPath": "15/15-12.md"
+        },
+        {
+          "id": "gcp-15-13",
+          "title": "Introduction to Apigee API Management.",
+          "markdownPath": "15/15-13.md"
+        },
+        {
+          "id": "gcp-15-14",
+          "title": "Understanding application integration with Pub/Sub and Workflows.",
+          "markdownPath": "15/15-14.md"
+        }
+      ]
+    },
+    {
+      "number": "16",
+      "title": "GCP Containers and Docker",
+      "description": "GCP Containers and Docker",
+      "objectives": [
+        {
+          "id": "gcp-16-01",
+          "title": "Introduction to container technology.",
+          "markdownPath": "16/16-01.md"
+        },
+        {
+          "id": "gcp-16-02",
+          "title": "Understanding virtual machines versus containers.",
+          "markdownPath": "16/16-02.md"
+        },
+        {
+          "id": "gcp-16-03",
+          "title": "Installing and configuring Docker.",
+          "markdownPath": "16/16-03.md"
+        },
+        {
+          "id": "gcp-16-04",
+          "title": "Understanding Docker images and containers.",
+          "markdownPath": "16/16-04.md"
+        },
+        {
+          "id": "gcp-16-05",
+          "title": "Working with Dockerfiles.",
+          "markdownPath": "16/16-05.md"
+        },
+        {
+          "id": "gcp-16-06",
+          "title": "Creating and managing container images.",
+          "markdownPath": "16/16-06.md"
+        },
+        {
+          "id": "gcp-16-07",
+          "title": "Configuring Docker networking and volumes.",
+          "markdownPath": "16/16-07.md"
+        },
+        {
+          "id": "gcp-16-08",
+          "title": "Introduction to Artifact Registry.",
+          "markdownPath": "16/16-08.md"
+        },
+        {
+          "id": "gcp-16-09",
+          "title": "Creating Docker repositories in Artifact Registry.",
+          "markdownPath": "16/16-09.md"
+        },
+        {
+          "id": "gcp-16-10",
+          "title": "Pushing and pulling container images.",
+          "markdownPath": "16/16-10.md"
+        },
+        {
+          "id": "gcp-16-11",
+          "title": "Managing image versions and access permissions.",
+          "markdownPath": "16/16-11.md"
+        },
+        {
+          "id": "gcp-16-12",
+          "title": "Understanding container security fundamentals.",
+          "markdownPath": "16/16-12.md"
+        }
+      ]
+    },
+    {
+      "number": "17",
+      "title": "Google Kubernetes Engine (GKE)",
+      "description": "Google Kubernetes Engine (GKE)",
+      "objectives": [
+        {
+          "id": "gcp-17-01",
+          "title": "Introduction to Kubernetes architecture.",
+          "markdownPath": "17/17-01.md"
+        },
+        {
+          "id": "gcp-17-02",
+          "title": "Introduction to Google Kubernetes Engine.",
+          "markdownPath": "17/17-02.md"
+        },
+        {
+          "id": "gcp-17-03",
+          "title": "Understanding GKE Standard and Autopilot.",
+          "markdownPath": "17/17-03.md"
+        },
+        {
+          "id": "gcp-17-04",
+          "title": "Understanding control plane and worker nodes.",
+          "markdownPath": "17/17-04.md"
+        },
+        {
+          "id": "gcp-17-05",
+          "title": "Creating GKE clusters.",
+          "markdownPath": "17/17-05.md"
+        },
+        {
+          "id": "gcp-17-06",
+          "title": "Configuring node pools.",
+          "markdownPath": "17/17-06.md"
+        },
+        {
+          "id": "gcp-17-07",
+          "title": "Understanding cluster networking.",
+          "markdownPath": "17/17-07.md"
+        },
+        {
+          "id": "gcp-17-08",
+          "title": "Deploying Pods and Deployments.",
+          "markdownPath": "17/17-08.md"
+        },
+        {
+          "id": "gcp-17-09",
+          "title": "Configuring Kubernetes Services.",
+          "markdownPath": "17/17-09.md"
+        },
+        {
+          "id": "gcp-17-10",
+          "title": "Understanding Ingress and Gateway resources.",
+          "markdownPath": "17/17-10.md"
+        },
+        {
+          "id": "gcp-17-11",
+          "title": "Configuring ConfigMaps and Secrets.",
+          "markdownPath": "17/17-11.md"
+        },
+        {
+          "id": "gcp-17-12",
+          "title": "Implementing persistent volumes and storage classes.",
+          "markdownPath": "17/17-12.md"
+        },
+        {
+          "id": "gcp-17-13",
+          "title": "Configuring horizontal pod autoscaling.",
+          "markdownPath": "17/17-13.md"
+        },
+        {
+          "id": "gcp-17-14",
+          "title": "Understanding cluster autoscaling.",
+          "markdownPath": "17/17-14.md"
+        },
+        {
+          "id": "gcp-17-15",
+          "title": "Implementing GKE security and Workload Identity.",
+          "markdownPath": "17/17-15.md"
+        },
+        {
+          "id": "gcp-17-16",
+          "title": "Monitoring and troubleshooting GKE clusters.",
+          "markdownPath": "17/17-16.md"
+        },
+        {
+          "id": "gcp-17-17",
+          "title": "Deploying production applications on GKE.",
+          "markdownPath": "17/17-17.md"
+        }
+      ]
+    },
+    {
+      "number": "18",
+      "title": "GCP Monitoring, Logging and Observability",
+      "description": "GCP Monitoring, Logging and Observability",
+      "objectives": [
+        {
+          "id": "gcp-18-01",
+          "title": "Introduction to Google Cloud Observability.",
+          "markdownPath": "18/18-01.md"
+        },
+        {
+          "id": "gcp-18-02",
+          "title": "Understanding Cloud Monitoring.",
+          "markdownPath": "18/18-02.md"
+        },
+        {
+          "id": "gcp-18-03",
+          "title": "Configuring dashboards.",
+          "markdownPath": "18/18-03.md"
+        },
+        {
+          "id": "gcp-18-04",
+          "title": "Creating metrics and alerting policies.",
+          "markdownPath": "18/18-04.md"
+        },
+        {
+          "id": "gcp-18-05",
+          "title": "Understanding uptime checks.",
+          "markdownPath": "18/18-05.md"
+        },
+        {
+          "id": "gcp-18-06",
+          "title": "Introduction to Cloud Logging.",
+          "markdownPath": "18/18-06.md"
+        },
+        {
+          "id": "gcp-18-07",
+          "title": "Creating and analyzing log queries.",
+          "markdownPath": "18/18-07.md"
+        },
+        {
+          "id": "gcp-18-08",
+          "title": "Understanding log-based metrics.",
+          "markdownPath": "18/18-08.md"
+        },
+        {
+          "id": "gcp-18-09",
+          "title": "Configuring log sinks and log routing.",
+          "markdownPath": "18/18-09.md"
+        },
+        {
+          "id": "gcp-18-10",
+          "title": "Understanding Cloud Audit Logs.",
+          "markdownPath": "18/18-10.md"
+        },
+        {
+          "id": "gcp-18-11",
+          "title": "Introduction to Cloud Trace.",
+          "markdownPath": "18/18-11.md"
+        },
+        {
+          "id": "gcp-18-12",
+          "title": "Introduction to Cloud Profiler.",
+          "markdownPath": "18/18-12.md"
+        },
+        {
+          "id": "gcp-18-13",
+          "title": "Introduction to Error Reporting.",
+          "markdownPath": "18/18-13.md"
+        },
+        {
+          "id": "gcp-18-14",
+          "title": "Monitoring Compute Engine and GKE.",
+          "markdownPath": "18/18-14.md"
+        },
+        {
+          "id": "gcp-18-15",
+          "title": "Monitoring database and network resources.",
+          "markdownPath": "18/18-15.md"
+        },
+        {
+          "id": "gcp-18-16",
+          "title": "Troubleshooting performance and availability issues.",
+          "markdownPath": "18/18-16.md"
+        }
+      ]
+    },
+    {
+      "number": "19",
+      "title": "GCP Backup, Disaster Recovery and Business Continuity",
+      "description": "GCP Backup, Disaster Recovery and Business Continuity",
+      "objectives": [
+        {
+          "id": "gcp-19-01",
+          "title": "Introduction to backup and disaster recovery.",
+          "markdownPath": "19/19-01.md"
+        },
+        {
+          "id": "gcp-19-02",
+          "title": "Understanding RPO and RTO.",
+          "markdownPath": "19/19-02.md"
+        },
+        {
+          "id": "gcp-19-03",
+          "title": "Backup strategies for Compute Engine.",
+          "markdownPath": "19/19-03.md"
+        },
+        {
+          "id": "gcp-19-04",
+          "title": "Configuring disk snapshots.",
+          "markdownPath": "19/19-04.md"
+        },
+        {
+          "id": "gcp-19-05",
+          "title": "Backup strategies for Cloud SQL.",
+          "markdownPath": "19/19-05.md"
+        },
+        {
+          "id": "gcp-19-06",
+          "title": "Understanding database point-in-time recovery.",
+          "markdownPath": "19/19-06.md"
+        },
+        {
+          "id": "gcp-19-07",
+          "title": "Implementing cross-region recovery strategies.",
+          "markdownPath": "19/19-07.md"
+        },
+        {
+          "id": "gcp-19-08",
+          "title": "Introduction to Backup and DR Service.",
+          "markdownPath": "19/19-08.md"
+        },
+        {
+          "id": "gcp-19-09",
+          "title": "Understanding backup vaults and backup plans.",
+          "markdownPath": "19/19-09.md"
+        },
+        {
+          "id": "gcp-19-10",
+          "title": "Implementing application recovery procedures.",
+          "markdownPath": "19/19-10.md"
+        },
+        {
+          "id": "gcp-19-11",
+          "title": "Understanding high availability versus disaster recovery.",
+          "markdownPath": "19/19-11.md"
+        },
+        {
+          "id": "gcp-19-12",
+          "title": "Testing failover and recovery scenarios.",
+          "markdownPath": "19/19-12.md"
+        },
+        {
+          "id": "gcp-19-13",
+          "title": "Designing a GCP business continuity strategy.",
+          "markdownPath": "19/19-13.md"
+        }
+      ]
+    },
+    {
+      "number": "20",
+      "title": "GCP Migration and Hybrid Cloud",
+      "description": "GCP Migration and Hybrid Cloud",
+      "objectives": [
+        {
+          "id": "gcp-20-01",
+          "title": "Introduction to cloud migration strategies.",
+          "markdownPath": "20/20-01.md"
+        },
+        {
+          "id": "gcp-20-02",
+          "title": "Understanding the 6 Rs of cloud migration.",
+          "markdownPath": "20/20-02.md"
+        },
+        {
+          "id": "gcp-20-03",
+          "title": "Introduction to Google Cloud Migration Center.",
+          "markdownPath": "20/20-03.md"
+        },
+        {
+          "id": "gcp-20-04",
+          "title": "Introduction to Migrate to Virtual Machines.",
+          "markdownPath": "20/20-04.md"
+        },
+        {
+          "id": "gcp-20-05",
+          "title": "Migrating on-premises virtual machines to GCP.",
+          "markdownPath": "20/20-05.md"
+        },
+        {
+          "id": "gcp-20-06",
+          "title": "Understanding migration from VMware environments.",
+          "markdownPath": "20/20-06.md"
+        },
+        {
+          "id": "gcp-20-07",
+          "title": "Introduction to Database Migration Service.",
+          "markdownPath": "20/20-07.md"
+        },
+        {
+          "id": "gcp-20-08",
+          "title": "Migrating MySQL and PostgreSQL databases.",
+          "markdownPath": "20/20-08.md"
+        },
+        {
+          "id": "gcp-20-09",
+          "title": "Introduction to Storage Transfer Service.",
+          "markdownPath": "20/20-09.md"
+        },
+        {
+          "id": "gcp-20-10",
+          "title": "Migrating data from on-premises storage.",
+          "markdownPath": "20/20-10.md"
+        },
+        {
+          "id": "gcp-20-11",
+          "title": "Understanding large-scale data migration.",
+          "markdownPath": "20/20-11.md"
+        },
+        {
+          "id": "gcp-20-12",
+          "title": "Hybrid cloud architecture and connectivity.",
+          "markdownPath": "20/20-12.md"
+        },
+        {
+          "id": "gcp-20-13",
+          "title": "AWS-to-GCP migration scenarios.",
+          "markdownPath": "20/20-13.md"
+        },
+        {
+          "id": "gcp-20-14",
+          "title": "Azure-to-GCP migration scenarios.",
+          "markdownPath": "20/20-14.md"
+        },
+        {
+          "id": "gcp-20-15",
+          "title": "Migration validation and cutover planning.",
+          "markdownPath": "20/20-15.md"
+        }
+      ]
+    },
+    {
+      "number": "21",
+      "title": "GCP Infrastructure as Code and Automation",
+      "description": "GCP Infrastructure as Code and Automation",
+      "objectives": [
+        {
+          "id": "gcp-21-01",
+          "title": "Introduction to Infrastructure as Code (IaC).",
+          "markdownPath": "21/21-01.md"
+        },
+        {
+          "id": "gcp-21-02",
+          "title": "Understanding declarative and imperative automation.",
+          "markdownPath": "21/21-02.md"
+        },
+        {
+          "id": "gcp-21-03",
+          "title": "Introduction to Terraform.",
+          "markdownPath": "21/21-03.md"
+        },
+        {
+          "id": "gcp-21-04",
+          "title": "Installing and configuring Terraform for GCP.",
+          "markdownPath": "21/21-04.md"
+        },
+        {
+          "id": "gcp-21-05",
+          "title": "Configuring Google Cloud provider.",
+          "markdownPath": "21/21-05.md"
+        },
+        {
+          "id": "gcp-21-06",
+          "title": "Understanding Terraform configuration files.",
+          "markdownPath": "21/21-06.md"
+        },
+        {
+          "id": "gcp-21-07",
+          "title": "Working with providers, resources and data sources.",
+          "markdownPath": "21/21-07.md"
+        },
+        {
+          "id": "gcp-21-08",
+          "title": "Understanding variables, outputs and locals.",
+          "markdownPath": "21/21-08.md"
+        },
+        {
+          "id": "gcp-21-09",
+          "title": "Managing Terraform state.",
+          "markdownPath": "21/21-09.md"
+        },
+        {
+          "id": "gcp-21-10",
+          "title": "Understanding Terraform modules.",
+          "markdownPath": "21/21-10.md"
+        },
+        {
+          "id": "gcp-21-11",
+          "title": "Working with Terraform workspaces.",
+          "markdownPath": "21/21-11.md"
+        },
+        {
+          "id": "gcp-21-12",
+          "title": "Deploying VPC and Compute Engine using Terraform.",
+          "markdownPath": "21/21-12.md"
+        },
+        {
+          "id": "gcp-21-13",
+          "title": "Deploying Cloud Storage and IAM using Terraform.",
+          "markdownPath": "21/21-13.md"
+        },
+        {
+          "id": "gcp-21-14",
+          "title": "Understanding Terraform import and state management.",
+          "markdownPath": "21/21-14.md"
+        },
+        {
+          "id": "gcp-21-15",
+          "title": "Understanding Terraform versus native GCP automation.",
+          "markdownPath": "21/21-15.md"
+        },
+        {
+          "id": "gcp-21-16",
+          "title": "Version-controlling infrastructure using GitHub.",
+          "markdownPath": "21/21-16.md"
+        }
+      ]
+    },
+    {
+      "number": "22",
+      "title": "GCP DevOps and CI/CD",
+      "description": "GCP DevOps and CI/CD",
+      "objectives": [
+        {
+          "id": "gcp-22-01",
+          "title": "Introduction to DevOps on Google Cloud.",
+          "markdownPath": "22/22-01.md"
+        },
+        {
+          "id": "gcp-22-02",
+          "title": "Understanding software delivery lifecycle.",
+          "markdownPath": "22/22-02.md"
+        },
+        {
+          "id": "gcp-22-03",
+          "title": "Introduction to Cloud Build.",
+          "markdownPath": "22/22-03.md"
+        },
+        {
+          "id": "gcp-22-04",
+          "title": "Creating build triggers.",
+          "markdownPath": "22/22-04.md"
+        },
+        {
+          "id": "gcp-22-05",
+          "title": "Building container images using Cloud Build.",
+          "markdownPath": "22/22-05.md"
+        },
+        {
+          "id": "gcp-22-06",
+          "title": "Integrating Cloud Build with GitHub.",
+          "markdownPath": "22/22-06.md"
+        },
+        {
+          "id": "gcp-22-07",
+          "title": "Introduction to Cloud Deploy.",
+          "markdownPath": "22/22-07.md"
+        },
+        {
+          "id": "gcp-22-08",
+          "title": "Implementing deployment pipelines.",
+          "markdownPath": "22/22-08.md"
+        },
+        {
+          "id": "gcp-22-09",
+          "title": "Deploying applications to GKE.",
+          "markdownPath": "22/22-09.md"
+        },
+        {
+          "id": "gcp-22-10",
+          "title": "Deploying applications to Cloud Run.",
+          "markdownPath": "22/22-10.md"
+        },
+        {
+          "id": "gcp-22-11",
+          "title": "Understanding Artifact Registry integration.",
+          "markdownPath": "22/22-11.md"
+        },
+        {
+          "id": "gcp-22-12",
+          "title": "Implementing CI/CD using GitHub Actions.",
+          "markdownPath": "22/22-12.md"
+        },
+        {
+          "id": "gcp-22-13",
+          "title": "Configuring service account authentication.",
+          "markdownPath": "22/22-13.md"
+        },
+        {
+          "id": "gcp-22-14",
+          "title": "Implementing Workload Identity Federation with GitHub Actions.",
+          "markdownPath": "22/22-14.md"
+        },
+        {
+          "id": "gcp-22-15",
+          "title": "Managing secrets in CI/CD pipelines.",
+          "markdownPath": "22/22-15.md"
+        },
+        {
+          "id": "gcp-22-16",
+          "title": "Implementing automated infrastructure deployment with Terraform.",
+          "markdownPath": "22/22-16.md"
+        }
+      ]
+    },
+    {
+      "number": "23",
+      "title": "GCP Governance, Billing and Resource Management",
+      "description": "GCP Governance, Billing and Resource Management",
+      "objectives": [
+        {
+          "id": "gcp-23-01",
+          "title": "Introduction to Google Cloud governance.",
+          "markdownPath": "23/23-01.md"
+        },
+        {
+          "id": "gcp-23-02",
+          "title": "Understanding Organization, Folder and Project hierarchy.",
+          "markdownPath": "23/23-02.md"
+        },
+        {
+          "id": "gcp-23-03",
+          "title": "Introduction to Organization Policy Service.",
+          "markdownPath": "23/23-03.md"
+        },
+        {
+          "id": "gcp-23-04",
+          "title": "Configuring organization policies and constraints.",
+          "markdownPath": "23/23-04.md"
+        },
+        {
+          "id": "gcp-23-05",
+          "title": "Understanding Resource Manager.",
+          "markdownPath": "23/23-05.md"
+        },
+        {
+          "id": "gcp-23-06",
+          "title": "Introduction to Cloud Asset Inventory.",
+          "markdownPath": "23/23-06.md"
+        },
+        {
+          "id": "gcp-23-07",
+          "title": "Managing resources through labels and tags.",
+          "markdownPath": "23/23-07.md"
+        },
+        {
+          "id": "gcp-23-08",
+          "title": "Understanding quotas and service limits.",
+          "markdownPath": "23/23-08.md"
+        },
+        {
+          "id": "gcp-23-09",
+          "title": "Introduction to Cloud Billing.",
+          "markdownPath": "23/23-09.md"
+        },
+        {
+          "id": "gcp-23-10",
+          "title": "Configuring billing accounts and projects.",
+          "markdownPath": "23/23-10.md"
+        },
+        {
+          "id": "gcp-23-11",
+          "title": "Creating budgets and budget alerts.",
+          "markdownPath": "23/23-11.md"
+        },
+        {
+          "id": "gcp-23-12",
+          "title": "Understanding cost reports and billing exports.",
+          "markdownPath": "23/23-12.md"
+        },
+        {
+          "id": "gcp-23-13",
+          "title": "Implementing cost optimization strategies.",
+          "markdownPath": "23/23-13.md"
+        },
+        {
+          "id": "gcp-23-14",
+          "title": "Introduction to Google Cloud Architecture Framework.",
+          "markdownPath": "23/23-14.md"
+        },
+        {
+          "id": "gcp-23-15",
+          "title": "Understanding Cloud Adoption Framework and landing zone concepts.",
+          "markdownPath": "23/23-15.md"
+        },
+        {
+          "id": "gcp-23-16",
+          "title": "Governance and compliance best practices.",
+          "markdownPath": "23/23-16.md"
+        }
+      ]
+    },
+    {
+      "number": "24",
+      "title": "GCP Administration, Operations and Interview Preparation",
+      "description": "GCP Administration, Operations and Interview Preparation",
+      "objectives": [
+        {
+          "id": "gcp-24-01",
+          "title": "Day-to-day activities of a GCP Cloud Administrator.",
+          "markdownPath": "24/24-01.md"
+        },
+        {
+          "id": "gcp-24-02",
+          "title": "Managing Compute Engine instances.",
+          "markdownPath": "24/24-02.md"
+        },
+        {
+          "id": "gcp-24-03",
+          "title": "Managing VPC networks and firewall rules.",
+          "markdownPath": "24/24-03.md"
+        },
+        {
+          "id": "gcp-24-04",
+          "title": "Managing Cloud Storage and database services.",
+          "markdownPath": "24/24-04.md"
+        },
+        {
+          "id": "gcp-24-05",
+          "title": "IAM administration and access reviews.",
+          "markdownPath": "24/24-05.md"
+        },
+        {
+          "id": "gcp-24-06",
+          "title": "Monitoring resource health and availability.",
+          "markdownPath": "24/24-06.md"
+        },
+        {
+          "id": "gcp-24-07",
+          "title": "Troubleshooting network connectivity.",
+          "markdownPath": "24/24-07.md"
+        },
+        {
+          "id": "gcp-24-08",
+          "title": "Troubleshooting VM and application issues.",
+          "markdownPath": "24/24-08.md"
+        },
+        {
+          "id": "gcp-24-09",
+          "title": "Troubleshooting GKE workloads.",
+          "markdownPath": "24/24-09.md"
+        },
+        {
+          "id": "gcp-24-10",
+          "title": "Managing backups and disaster recovery.",
+          "markdownPath": "24/24-10.md"
+        },
+        {
+          "id": "gcp-24-11",
+          "title": "Cloud security best practices.",
+          "markdownPath": "24/24-11.md"
+        },
+        {
+          "id": "gcp-24-12",
+          "title": "Cost monitoring and optimization.",
+          "markdownPath": "24/24-12.md"
+        },
+        {
+          "id": "gcp-24-13",
+          "title": "GCP project architecture and implementation walkthrough.",
+          "markdownPath": "24/24-13.md"
+        },
+        {
+          "id": "gcp-24-14",
+          "title": "Real-time administration scenarios.",
+          "markdownPath": "24/24-14.md"
+        },
+        {
+          "id": "gcp-24-15",
+          "title": "Job market and career opportunities.",
+          "markdownPath": "24/24-15.md"
+        },
+        {
+          "id": "gcp-24-16",
+          "title": "Interview preparation and scenario-based questions.",
+          "markdownPath": "24/24-16.md"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "number": "01",
+      "title": "Enterprise GCP Network Architecture",
+      "objectives": [
+        "Create a custom VPC.",
+        "Configure public and private subnets.",
+        "Deploy Compute Engine instances.",
+        "Configure firewall rules and Cloud NAT.",
+        "Establish connectivity between VPC networks."
+      ]
+    },
+    {
+      "number": "02",
+      "title": "Highly Available Web Application",
+      "objectives": [
+        "Deploy multiple Compute Engine instances.",
+        "Configure Managed Instance Groups.",
+        "Configure global load balancing.",
+        "Configure Cloud DNS and SSL.",
+        "Implement autoscaling and health checks."
+      ]
+    },
+    {
+      "number": "03",
+      "title": "Secure Database Infrastructure",
+      "objectives": [
+        "Deploy Cloud SQL for PostgreSQL or MySQL.",
+        "Configure private connectivity.",
+        "Implement IAM and Secret Manager.",
+        "Configure automated backup and recovery.",
+        "Test database failover capabilities."
+      ]
+    },
+    {
+      "number": "04",
+      "title": "Containerized Application on GKE",
+      "objectives": [
+        "Build Docker images.",
+        "Push images to Artifact Registry.",
+        "Deploy a GKE cluster.",
+        "Deploy application Pods and Services.",
+        "Configure autoscaling and monitoring."
+      ]
+    },
+    {
+      "number": "05",
+      "title": "Terraform and CI/CD Automation",
+      "objectives": [
+        "Create GCP infrastructure using Terraform.",
+        "Store source code in GitHub.",
+        "Configure GitHub Actions.",
+        "Authenticate using Workload Identity Federation.",
+        "Automate infrastructure deployment."
+      ]
+    },
+    {
+      "number": "06",
+      "title": "Hybrid Cloud Migration",
+      "objectives": [
+        "Design an on-premises-to-GCP network.",
+        "Configure HA VPN and Cloud Router.",
+        "Plan VM and database migration.",
+        "Implement data transfer.",
+        "Validate application connectivity and recovery."
+      ]
+    }
+  ]
+}
