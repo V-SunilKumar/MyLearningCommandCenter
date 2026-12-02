@@ -357,3 +357,71 @@ body.postgresql-learning-active .pg-edit-row{
 .postgresql-fresh .pg-edit-link:hover{
   text-decoration:underline;
 }
+
+/* ============================================================
+   PostgreSQL — MongoDB-style full viewport workspace (v1.1)
+   Layout-only patch. Existing PostgreSQL palette/content retained.
+   ============================================================ */
+html:has(body.postgresql-learning-active),
+body.postgresql-learning-active {
+  width:100%!important;height:100%!important;min-height:100%!important;
+  margin:0!important;overflow:hidden!important;
+}
+body.postgresql-learning-active .topbar {
+  display:none!important;
+}
+body.postgresql-learning-active #contentView {
+  position:fixed!important;inset:0!important;z-index:2147483000!important;
+  display:block!important;width:100vw!important;max-width:none!important;
+  height:100vh!important;height:100dvh!important;min-height:0!important;
+  margin:0!important;padding:0!important;border:0!important;overflow:hidden!important;
+}
+body.postgresql-learning-active #contentView.hidden {display:block!important;}
+body.postgresql-learning-active #contentView .postgresql-fresh {
+  display:flex!important;flex-direction:column!important;
+  width:100%!important;max-width:none!important;height:100%!important;min-height:0!important;
+  margin:0!important;border:0!important;border-radius:0!important;overflow:hidden!important;
+}
+body.postgresql-learning-active #contentView .pg-header {
+  flex:0 0 auto!important;min-height:92px!important;
+}
+body.postgresql-learning-active #contentView .pg-path-banner {
+  display:none!important;
+}
+body.postgresql-learning-active #contentView .pg-main {
+  flex:1 1 auto!important;display:grid!important;
+  grid-template-columns:272px minmax(0,1fr)!important;
+  width:100%!important;height:auto!important;min-height:0!important;overflow:hidden!important;
+}
+body.postgresql-learning-active #contentView .pg-sidebar,
+body.postgresql-learning-active #contentView .pg-notes-panel {
+  min-width:0!important;min-height:0!important;height:100%!important;overflow:auto!important;
+}
+body.postgresql-learning-active #contentView .pg-tree {
+  height:auto!important;max-height:none!important;min-height:0!important;
+  overflow:auto!important;
+}
+body.postgresql-learning-active #contentView .pg-notes-panel {
+  display:flex!important;flex-direction:column!important;
+}
+body.postgresql-learning-active #contentView .pg-editor,
+body.postgresql-learning-active #contentView textarea {
+  flex:1 1 auto!important;min-height:180px!important;resize:vertical!important;
+}
+@media(max-width:680px) {
+  body.postgresql-learning-active #contentView .pg-header {
+    min-height:80px!important;padding:14px!important;
+  }
+  body.postgresql-learning-active #contentView .pg-main {
+    grid-template-columns:1fr!important;grid-template-rows:minmax(190px,38vh) minmax(0,1fr)!important;
+    overflow:auto!important;
+  }
+  body.postgresql-learning-active #contentView .pg-sidebar {
+    height:auto!important;max-height:38vh!important;
+  }
+  body.postgresql-learning-active #contentView .pg-tree {
+    max-height:30vh!important;overflow:auto!important;
+  }
+  body.postgresql-learning-active #contentView .pg-notes-panel {min-height:50vh!important;}
+}
+
