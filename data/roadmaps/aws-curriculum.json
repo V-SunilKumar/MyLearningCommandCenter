@@ -1,0 +1,919 @@
+{
+  "title": "Amazon Web Services (AWS)",
+  "subtitle": "Cloud Computing",
+  "duration": "50 Hours · 2 Months",
+  "moduleSections": 21,
+  "sourceObjectiveCount": 144,
+  "description": "AWS Solutions Architect learning path based on the supplied AWS Solutions Architect Associate Version 4.0 curriculum.",
+  "modules": [
+    {
+      "id": "track-01",
+      "number": "01",
+      "sourceModuleNumber": "1",
+      "title": "Introduction to Cloud Computing",
+      "description": "Cloud foundations, AWS global infrastructure and shared cloud responsibility.",
+      "objectives": [
+        {
+          "id": "aws-01-01",
+          "title": "Introduction to Cloud Computing",
+          "markdownPath": "01/01-01.md"
+        },
+        {
+          "id": "aws-01-02",
+          "title": "Introduction to AWS & Azure Cloud Computing",
+          "markdownPath": "01/01-02.md"
+        },
+        {
+          "id": "aws-01-03",
+          "title": "Understanding differences between On-premises and Cloud architecture.",
+          "markdownPath": "01/01-03.md"
+        },
+        {
+          "id": "aws-01-04",
+          "title": "Understanding AWS Regions & Availability Zones.",
+          "markdownPath": "01/01-04.md"
+        },
+        {
+          "id": "aws-01-05",
+          "title": "Understanding IP Addressing & Subnetting.",
+          "markdownPath": "01/01-05.md"
+        },
+        {
+          "id": "aws-01-06",
+          "title": "Understanding Shared Infra Structure and Isolation in AWS Cloud.",
+          "markdownPath": "01/01-06.md"
+        }
+      ]
+    },
+    {
+      "id": "track-02",
+      "number": "02",
+      "sourceModuleNumber": "2",
+      "title": "Virtual Private Cloud (VPC)",
+      "description": "VPC architecture, deployment, subnets, gateways, routing and EC2 connectivity.",
+      "objectives": [
+        {
+          "id": "aws-02-01",
+          "title": "What is a VPC(Virtual Private Cloud)?",
+          "markdownPath": "02/02-01.md"
+        },
+        {
+          "id": "aws-02-02",
+          "title": "VPC Architecture and Internal working of VPC.",
+          "markdownPath": "02/02-02.md"
+        },
+        {
+          "id": "aws-02-03",
+          "title": "Design and Deploy Virtual Private Cloud.",
+          "markdownPath": "02/02-03.md"
+        },
+        {
+          "id": "aws-02-04",
+          "title": "Create Subnets, Internet gateway, Routing, Security Groups and deploy EC2 machine with Key Pair.",
+          "markdownPath": "02/02-04.md"
+        }
+      ]
+    },
+    {
+      "id": "track-03",
+      "number": "03",
+      "sourceModuleNumber": "3",
+      "title": "VPC Peering",
+      "description": "Intra-VPC, inter-VPC and multi-region peering use cases and troubleshooting.",
+      "objectives": [
+        {
+          "id": "aws-03-01",
+          "title": "What is VPC Peering?",
+          "markdownPath": "03/03-01.md"
+        },
+        {
+          "id": "aws-03-02",
+          "title": "Single & Multi-Region VPC Peering.",
+          "markdownPath": "03/03-02.md"
+        },
+        {
+          "id": "aws-03-03",
+          "title": "Configure Intra VPC and Inter-VPC Peering.",
+          "markdownPath": "03/03-03.md"
+        },
+        {
+          "id": "aws-03-04",
+          "title": "Real time use cases of AWS VPC Peering.",
+          "markdownPath": "03/03-04.md"
+        },
+        {
+          "id": "aws-03-05",
+          "title": "Problems with VPC Peering and solutions.",
+          "markdownPath": "03/03-05.md"
+        }
+      ]
+    },
+    {
+      "id": "track-04",
+      "number": "04",
+      "sourceModuleNumber": "4",
+      "title": "NAT Gateway & VPC Endpoints",
+      "description": "Network address translation, NAT Gateway and private service connectivity.",
+      "objectives": [
+        {
+          "id": "aws-04-01",
+          "title": "What is Network Address Translation?",
+          "markdownPath": "04/04-01.md"
+        },
+        {
+          "id": "aws-04-02",
+          "title": "Configuring a NAT Gateway.",
+          "markdownPath": "04/04-02.md"
+        },
+        {
+          "id": "aws-04-03",
+          "title": "Securing inbound connectivity with NAT Gateway.",
+          "markdownPath": "04/04-03.md"
+        },
+        {
+          "id": "aws-04-04",
+          "title": "Understanding VPC Endpoints.",
+          "markdownPath": "04/04-04.md"
+        },
+        {
+          "id": "aws-04-05",
+          "title": "Testing the use case with VPC End Points.",
+          "markdownPath": "04/04-05.md"
+        }
+      ]
+    },
+    {
+      "id": "track-05",
+      "number": "05",
+      "sourceModuleNumber": "5",
+      "title": "Network Security (SG, NACL, Firewall)",
+      "description": "Monitor and secure VPC traffic with security groups, network ACLs and AWS firewalls.",
+      "objectives": [
+        {
+          "id": "aws-05-01",
+          "title": "How to monitor & secure VPC traffic?",
+          "markdownPath": "05/05-01.md"
+        },
+        {
+          "id": "aws-05-02",
+          "title": "What is a Security Group(SG)?",
+          "markdownPath": "05/05-02.md"
+        },
+        {
+          "id": "aws-05-03",
+          "title": "What is Network Access Control List (NACL)?",
+          "markdownPath": "05/05-03.md"
+        },
+        {
+          "id": "aws-05-04",
+          "title": "Differentiate SG vs NACL?",
+          "markdownPath": "05/05-04.md"
+        },
+        {
+          "id": "aws-05-05",
+          "title": "Testing Security Group & NACL",
+          "markdownPath": "05/05-05.md"
+        },
+        {
+          "id": "aws-05-06",
+          "title": "Understanding AWS Network Firewall",
+          "markdownPath": "05/05-06.md"
+        },
+        {
+          "id": "aws-05-07",
+          "title": "Creating Rule Groups, Firewall Policy and Deploy Firewall.",
+          "markdownPath": "05/05-07.md"
+        },
+        {
+          "id": "aws-05-08",
+          "title": "Restricting Websites and Application traffic using AWS Network Firewall.",
+          "markdownPath": "05/05-08.md"
+        },
+        {
+          "id": "aws-05-09",
+          "title": "Working with DNS Firewall",
+          "markdownPath": "05/05-09.md"
+        }
+      ]
+    },
+    {
+      "id": "track-06",
+      "number": "06",
+      "sourceModuleNumber": "6",
+      "title": "VPN & Transit Gateway",
+      "description": "Hybrid connectivity between AWS, on-premises data centres and Azure.",
+      "objectives": [
+        {
+          "id": "aws-06-01",
+          "title": "Overview of VPN Connectivity between AWS and On-Prem DC?",
+          "markdownPath": "06/06-01.md"
+        },
+        {
+          "id": "aws-06-02",
+          "title": "What is a Virtual Private Gateway(VPG)?",
+          "markdownPath": "06/06-02.md"
+        },
+        {
+          "id": "aws-06-03",
+          "title": "Creating a Virtual Private Gateway and establish VPN Connection?",
+          "markdownPath": "06/06-03.md"
+        },
+        {
+          "id": "aws-06-04",
+          "title": "Testing the VPN Connectivity between On-Premises and AWS on private networks.",
+          "markdownPath": "06/06-04.md"
+        },
+        {
+          "id": "aws-06-05",
+          "title": "Integrating AWS VPC with Azure using Site-to-Site VPN.",
+          "markdownPath": "06/06-05.md"
+        },
+        {
+          "id": "aws-06-06",
+          "title": "Deploying Transit Gateway for VPN Connectivity.",
+          "markdownPath": "06/06-06.md"
+        },
+        {
+          "id": "aws-06-07",
+          "title": "VPC Peering Configuration & use cases.",
+          "markdownPath": "06/06-07.md"
+        }
+      ]
+    },
+    {
+      "id": "track-07",
+      "number": "07",
+      "sourceModuleNumber": "7",
+      "title": "Amazon EC2 & EBS",
+      "description": "EC2 deployment, instance options, EBS storage, snapshots and backup lifecycle.",
+      "objectives": [
+        {
+          "id": "aws-07-01",
+          "title": "Introduction to EC2 Instances and deployment options.",
+          "markdownPath": "07/07-01.md"
+        },
+        {
+          "id": "aws-07-02",
+          "title": "EC2 Metadata, Variable Creation and AMI Creation",
+          "markdownPath": "07/07-02.md"
+        },
+        {
+          "id": "aws-07-03",
+          "title": "EC2 Launch Templates, Spot Instances & Reservations.",
+          "markdownPath": "07/07-03.md"
+        },
+        {
+          "id": "aws-07-04",
+          "title": "Introduction to Elastic Block Storage(EBS) and Instance Store.",
+          "markdownPath": "07/07-04.md"
+        },
+        {
+          "id": "aws-07-05",
+          "title": "Creating and configuration EBS Storage.",
+          "markdownPath": "07/07-05.md"
+        },
+        {
+          "id": "aws-07-06",
+          "title": "Understanding AWS Snapshots.",
+          "markdownPath": "07/07-06.md"
+        },
+        {
+          "id": "aws-07-07",
+          "title": "Performing EBS backup using Snapshots and Life Cycle Manager",
+          "markdownPath": "07/07-07.md"
+        }
+      ]
+    },
+    {
+      "id": "track-08",
+      "number": "08",
+      "sourceModuleNumber": "7",
+      "title": "Application & Network Load Balancers",
+      "description": "Deploy and test network and application load balancing, target groups and TLS.",
+      "objectives": [
+        {
+          "id": "aws-08-01",
+          "title": "Introduction to Application & Network Load Balancer.",
+          "markdownPath": "08/08-01.md"
+        },
+        {
+          "id": "aws-08-02",
+          "title": "Difference between Targets Groups and Load Balancer.",
+          "markdownPath": "08/08-02.md"
+        },
+        {
+          "id": "aws-08-03",
+          "title": "Deploy and Configure Network Load Balancer and perform load balancing.",
+          "markdownPath": "08/08-03.md"
+        },
+        {
+          "id": "aws-08-04",
+          "title": "Simulate Network Load Balancing Scenarios.",
+          "markdownPath": "08/08-04.md"
+        },
+        {
+          "id": "aws-08-05",
+          "title": "Deploy and configure Application Load Balancing.",
+          "markdownPath": "08/08-05.md"
+        },
+        {
+          "id": "aws-08-06",
+          "title": "Simulate Path-Based load balancing using multi-target groups.",
+          "markdownPath": "08/08-06.md"
+        },
+        {
+          "id": "aws-08-07",
+          "title": "SSL Certificate configuration using AWS Certificate Manager and 3rd Party Certificate Authorities.",
+          "markdownPath": "08/08-07.md"
+        },
+        {
+          "id": "aws-08-08",
+          "title": "Integrating NLB and ALB with Route53 Zones.",
+          "markdownPath": "08/08-08.md"
+        }
+      ]
+    },
+    {
+      "id": "track-09",
+      "number": "09",
+      "sourceModuleNumber": "9",
+      "title": "EC2 Auto Scaling",
+      "description": "Build custom AMIs and automate scalable EC2 fleets.",
+      "objectives": [
+        {
+          "id": "aws-09-01",
+          "title": "Introduction to EC2 Auto Scaling",
+          "markdownPath": "09/09-01.md"
+        },
+        {
+          "id": "aws-09-02",
+          "title": "Creating Custom AMI for Auto Scaling.",
+          "markdownPath": "09/09-02.md"
+        },
+        {
+          "id": "aws-09-03",
+          "title": "AMI Automation with HashiCorp Packer.",
+          "markdownPath": "09/09-03.md"
+        },
+        {
+          "id": "aws-09-04",
+          "title": "Creating Launch Configuration and Auto Scaling Groups",
+          "markdownPath": "09/09-04.md"
+        },
+        {
+          "id": "aws-09-05",
+          "title": "Deploy the machines behind NLB and perform CPU stress testing",
+          "markdownPath": "09/09-05.md"
+        },
+        {
+          "id": "aws-09-06",
+          "title": "Simulate Auto Scaling Scenarios",
+          "markdownPath": "09/09-06.md"
+        }
+      ]
+    },
+    {
+      "id": "track-10",
+      "number": "10",
+      "sourceModuleNumber": "10",
+      "title": "AWS Systems Manager",
+      "description": "Manage EC2 configuration, sessions, patching, automation and parameters.",
+      "objectives": [
+        {
+          "id": "aws-10-01",
+          "title": "Introduction to AWS Systems Manager",
+          "markdownPath": "10/10-01.md"
+        },
+        {
+          "id": "aws-10-02",
+          "title": "Using SSM RUN command for EC2 configuration Management.",
+          "markdownPath": "10/10-02.md"
+        },
+        {
+          "id": "aws-10-03",
+          "title": "Using SSM session manager for EC2 console access.",
+          "markdownPath": "10/10-03.md"
+        },
+        {
+          "id": "aws-10-04",
+          "title": "Overview on SSM Patching and Automation",
+          "markdownPath": "10/10-04.md"
+        },
+        {
+          "id": "aws-10-05",
+          "title": "AWS SMS Parameter Store",
+          "markdownPath": "10/10-05.md"
+        },
+        {
+          "id": "aws-10-06",
+          "title": "Accessing Sessions Managed using VPC Endpoints.",
+          "markdownPath": "10/10-06.md"
+        }
+      ]
+    },
+    {
+      "id": "track-11",
+      "number": "11",
+      "sourceModuleNumber": "11",
+      "title": "Amazon S3 & Storage Services",
+      "description": "Object, file and hybrid storage, lifecycle, archival and backup services.",
+      "objectives": [
+        {
+          "id": "aws-11-01",
+          "title": "Introduction to AWS Simple Storage Service(S3)",
+          "markdownPath": "11/11-01.md"
+        },
+        {
+          "id": "aws-11-02",
+          "title": "Creating S3 buckets, versioning, static hosting and log configuration",
+          "markdownPath": "11/11-02.md"
+        },
+        {
+          "id": "aws-11-03",
+          "title": "Creating bucket policies for granular S3 items access",
+          "markdownPath": "11/11-03.md"
+        },
+        {
+          "id": "aws-11-04",
+          "title": "Creating Bucket wide replication and Life Cycle Policies.",
+          "markdownPath": "11/11-04.md"
+        },
+        {
+          "id": "aws-11-05",
+          "title": "Introduction to Elastic File System (EFS)",
+          "markdownPath": "11/11-05.md"
+        },
+        {
+          "id": "aws-11-06",
+          "title": "Creating EFS between AZs and testing data consistency.",
+          "markdownPath": "11/11-06.md"
+        },
+        {
+          "id": "aws-11-07",
+          "title": "Introduction to Storage Gateway and Deploying it.",
+          "markdownPath": "11/11-07.md"
+        },
+        {
+          "id": "aws-11-08",
+          "title": "Introduction to AWS Glacier and creating vaults.",
+          "markdownPath": "11/11-08.md"
+        },
+        {
+          "id": "aws-11-09",
+          "title": "Introduction to FSx and AWS Backup",
+          "markdownPath": "11/11-09.md"
+        }
+      ]
+    },
+    {
+      "id": "track-12",
+      "number": "12",
+      "sourceModuleNumber": "12",
+      "title": "AWS Databases",
+      "description": "Relational, NoSQL, data warehouse and in-memory database services.",
+      "objectives": [
+        {
+          "id": "aws-12-01",
+          "title": "Introduction Databases and SQL vs NoSQL",
+          "markdownPath": "12/12-01.md"
+        },
+        {
+          "id": "aws-12-02",
+          "title": "Deploy MySQL RDS Multi-AZ Database",
+          "markdownPath": "12/12-02.md"
+        },
+        {
+          "id": "aws-12-03",
+          "title": "Create a new DB on RDS and alter the data.",
+          "markdownPath": "12/12-03.md"
+        },
+        {
+          "id": "aws-12-04",
+          "title": "Perform Failover and Failback of RDS Database",
+          "markdownPath": "12/12-04.md"
+        },
+        {
+          "id": "aws-12-05",
+          "title": "Introduction to DynamoDB",
+          "markdownPath": "12/12-05.md"
+        },
+        {
+          "id": "aws-12-06",
+          "title": "Create a Serverless application using DynamoDB, API Gateway & AWS Lambda.",
+          "markdownPath": "12/12-06.md"
+        },
+        {
+          "id": "aws-12-07",
+          "title": "Introduction to AWS RedShift",
+          "markdownPath": "12/12-07.md"
+        },
+        {
+          "id": "aws-12-08",
+          "title": "Create RedShift Cluster and upload data , query the data.",
+          "markdownPath": "12/12-08.md"
+        },
+        {
+          "id": "aws-12-09",
+          "title": "Introduction to ElastiCache",
+          "markdownPath": "12/12-09.md"
+        }
+      ]
+    },
+    {
+      "id": "track-13",
+      "number": "13",
+      "sourceModuleNumber": "13",
+      "title": "CloudWatch & Governance",
+      "description": "Observability, infrastructure as code, audit, configuration and account advisory services.",
+      "objectives": [
+        {
+          "id": "aws-13-01",
+          "title": "Introduction Cloudwatch, Dashboards, Alarms,",
+          "markdownPath": "13/13-01.md"
+        },
+        {
+          "id": "aws-13-02",
+          "title": "Cloud Watch Logs and Schedules with Lambda",
+          "markdownPath": "13/13-02.md"
+        },
+        {
+          "id": "aws-13-03",
+          "title": "Infra as a Code(IaaC) with Cloudformation and version with GitHub",
+          "markdownPath": "13/13-03.md"
+        },
+        {
+          "id": "aws-13-04",
+          "title": "AWS AP & Resource audit with Cloud Trial & AWS Config.",
+          "markdownPath": "13/13-04.md"
+        },
+        {
+          "id": "aws-13-05",
+          "title": "Working with Trusted Advisor, Service Catalog, License Manager & Personal Health Dashboard.",
+          "markdownPath": "13/13-05.md"
+        }
+      ]
+    },
+    {
+      "id": "track-14",
+      "number": "14",
+      "sourceModuleNumber": "14",
+      "title": "IAM & AWS Security Services",
+      "description": "Identity, access policies, organizations, directory services and security controls.",
+      "objectives": [
+        {
+          "id": "aws-14-01",
+          "title": "Introduction to AWS IAM (Identity & Access Management)",
+          "markdownPath": "14/14-01.md"
+        },
+        {
+          "id": "aws-14-02",
+          "title": "Creating Users, Roles, Groups and Security Policies.",
+          "markdownPath": "14/14-02.md"
+        },
+        {
+          "id": "aws-14-03",
+          "title": "Restricting User Access and Cross Account Roles.",
+          "markdownPath": "14/14-03.md"
+        },
+        {
+          "id": "aws-14-04",
+          "title": "Deploy AWS AD Directory Service, Create AWS Organization.",
+          "markdownPath": "14/14-04.md"
+        },
+        {
+          "id": "aws-14-05",
+          "title": "Integration AWS Active Directory Service with Single Sign On.",
+          "markdownPath": "14/14-05.md"
+        },
+        {
+          "id": "aws-14-06",
+          "title": "Introduction to AWS Resource Access manager(RAM), Inspector and Guard Duty.",
+          "markdownPath": "14/14-06.md"
+        },
+        {
+          "id": "aws-14-07",
+          "title": "Understanding Cognito, KMS, Macie, CloudHSM & WAF.",
+          "markdownPath": "14/14-07.md"
+        }
+      ]
+    },
+    {
+      "id": "track-15",
+      "number": "15",
+      "sourceModuleNumber": "15",
+      "title": "ACM, Route 53 & CloudFront",
+      "description": "Certificates, HTTPS, DNS failover, content delivery and network acceleration.",
+      "objectives": [
+        {
+          "id": "aws-15-01",
+          "title": "Introduction AWS Certificate Manager",
+          "markdownPath": "15/15-01.md"
+        },
+        {
+          "id": "aws-15-02",
+          "title": "Creating SSL Certificates in ACM and Importing 3rd Party certificates with ACM.",
+          "markdownPath": "15/15-02.md"
+        },
+        {
+          "id": "aws-15-03",
+          "title": "Create Route 53 domain and Application Load Balancer.",
+          "markdownPath": "15/15-03.md"
+        },
+        {
+          "id": "aws-15-04",
+          "title": "Import SSL certificates to Load Balancer and convert HTTP to HTTPS",
+          "markdownPath": "15/15-04.md"
+        },
+        {
+          "id": "aws-15-05",
+          "title": "Configuring Route53 Failover Policies.",
+          "markdownPath": "15/15-05.md"
+        },
+        {
+          "id": "aws-15-06",
+          "title": "Introduction to CloudFront.",
+          "markdownPath": "15/15-06.md"
+        },
+        {
+          "id": "aws-15-07",
+          "title": "Configuring S3 Static Website with CloudFront.",
+          "markdownPath": "15/15-07.md"
+        },
+        {
+          "id": "aws-15-08",
+          "title": "Introduction to AWS Direct Connect and Global Accelerator.",
+          "markdownPath": "15/15-08.md"
+        }
+      ]
+    },
+    {
+      "id": "track-16",
+      "number": "16",
+      "sourceModuleNumber": "16",
+      "title": "Containers: Docker, ECS & EKS",
+      "description": "Build and deploy container workloads with ECR, ECS, Fargate and EKS.",
+      "objectives": [
+        {
+          "id": "aws-16-01",
+          "title": "Introduction to Container Services.",
+          "markdownPath": "16/16-01.md"
+        },
+        {
+          "id": "aws-16-02",
+          "title": "Installing and configuring Docker.",
+          "markdownPath": "16/16-02.md"
+        },
+        {
+          "id": "aws-16-03",
+          "title": "Understand Docker Hub and download images.",
+          "markdownPath": "16/16-03.md"
+        },
+        {
+          "id": "aws-16-04",
+          "title": "Creating containers on Docker pushing images to Docker Hub.",
+          "markdownPath": "16/16-04.md"
+        },
+        {
+          "id": "aws-16-05",
+          "title": "Introduction to ECR and ECS.",
+          "markdownPath": "16/16-05.md"
+        },
+        {
+          "id": "aws-16-06",
+          "title": "Creating a repository in ECR and uploading the images",
+          "markdownPath": "16/16-06.md"
+        },
+        {
+          "id": "aws-16-07",
+          "title": "Create ECS Cluster with EC2 Machines.",
+          "markdownPath": "16/16-07.md"
+        },
+        {
+          "id": "aws-16-08",
+          "title": "Creating Task Definitions for deploying containers.",
+          "markdownPath": "16/16-08.md"
+        },
+        {
+          "id": "aws-16-09",
+          "title": "Deploy Tasks and Services on ECS Cluster.",
+          "markdownPath": "16/16-09.md"
+        },
+        {
+          "id": "aws-16-10",
+          "title": "Deploy applications using Fargate.",
+          "markdownPath": "16/16-10.md"
+        },
+        {
+          "id": "aws-16-11",
+          "title": "Deploying AWS EKS Cluster.",
+          "markdownPath": "16/16-11.md"
+        },
+        {
+          "id": "aws-16-12",
+          "title": "Deploying PODs, Deployments & Services on EKS.",
+          "markdownPath": "16/16-12.md"
+        }
+      ]
+    },
+    {
+      "id": "track-17",
+      "number": "17",
+      "sourceModuleNumber": "17",
+      "title": "AWS Migration Services",
+      "description": "Migrate servers, databases and data from on-premises environments to AWS.",
+      "objectives": [
+        {
+          "id": "aws-17-01",
+          "title": "AWS migration overview",
+          "markdownPath": "17/17-01.md"
+        },
+        {
+          "id": "aws-17-02",
+          "title": "Deploying AWS Service Migration Service.",
+          "markdownPath": "17/17-02.md"
+        },
+        {
+          "id": "aws-17-03",
+          "title": "Integrate SMS with VMware vSphere environment.",
+          "markdownPath": "17/17-03.md"
+        },
+        {
+          "id": "aws-17-04",
+          "title": "Create replication job for copying On-prem machine to AWS.",
+          "markdownPath": "17/17-04.md"
+        },
+        {
+          "id": "aws-17-05",
+          "title": "Introduction to Database Migration Service (DMS).",
+          "markdownPath": "17/17-05.md"
+        },
+        {
+          "id": "aws-17-06",
+          "title": "Overview of migration a MySQL to RDS using DMS.",
+          "markdownPath": "17/17-06.md"
+        },
+        {
+          "id": "aws-17-07",
+          "title": "Migrate data using DataSync.",
+          "markdownPath": "17/17-07.md"
+        },
+        {
+          "id": "aws-17-08",
+          "title": "Introduction of AWS Migration Hub.",
+          "markdownPath": "17/17-08.md"
+        }
+      ]
+    },
+    {
+      "id": "track-18",
+      "number": "18",
+      "sourceModuleNumber": "18",
+      "title": "AWS Developer Tools & Messaging",
+      "description": "Source control, build, deployment pipelines and application messaging services.",
+      "objectives": [
+        {
+          "id": "aws-18-01",
+          "title": "Introduction to AWS Developer Tools.",
+          "markdownPath": "18/18-01.md"
+        },
+        {
+          "id": "aws-18-02",
+          "title": "Create code repository and version control with CodeCommit.",
+          "markdownPath": "18/18-02.md"
+        },
+        {
+          "id": "aws-18-03",
+          "title": "Understanding AWS CodeBuild.",
+          "markdownPath": "18/18-03.md"
+        },
+        {
+          "id": "aws-18-04",
+          "title": "Building the Code from CodeCommit to WAR file using Code Build.",
+          "markdownPath": "18/18-04.md"
+        },
+        {
+          "id": "aws-18-05",
+          "title": "Deploying Code with AWS Code Deploy.",
+          "markdownPath": "18/18-05.md"
+        },
+        {
+          "id": "aws-18-06",
+          "title": "Creating Code pipelines and integrating with GitHub..",
+          "markdownPath": "18/18-06.md"
+        },
+        {
+          "id": "aws-18-07",
+          "title": "Introduction to SNS/SES/SQS & Step Functions.",
+          "markdownPath": "18/18-07.md"
+        }
+      ]
+    },
+    {
+      "id": "track-19",
+      "number": "19",
+      "sourceModuleNumber": "19",
+      "title": "Infrastructure Automation & Terraform",
+      "description": "Automate AWS infrastructure using CloudFormation and Terraform.",
+      "objectives": [
+        {
+          "id": "aws-19-01",
+          "title": "Introduction to Automation & Configuration Tools.",
+          "markdownPath": "19/19-01.md"
+        },
+        {
+          "id": "aws-19-02",
+          "title": "Understanding Infra as a Code(IaaC)",
+          "markdownPath": "19/19-02.md"
+        },
+        {
+          "id": "aws-19-03",
+          "title": "Deploy infrastructure using Cloudformation, Stacksets.",
+          "markdownPath": "19/19-03.md"
+        },
+        {
+          "id": "aws-19-04",
+          "title": "Cloudformation macros and Nested stacks.",
+          "markdownPath": "19/19-04.md"
+        },
+        {
+          "id": "aws-19-05",
+          "title": "Introduction to Terraform.",
+          "markdownPath": "19/19-05.md"
+        },
+        {
+          "id": "aws-19-06",
+          "title": "Understanding Terraform Vs CloudFormation.",
+          "markdownPath": "19/19-06.md"
+        },
+        {
+          "id": "aws-19-07",
+          "title": "Deploying & Destroying AWS environment with Terraform.",
+          "markdownPath": "19/19-07.md"
+        }
+      ]
+    },
+    {
+      "id": "track-20",
+      "number": "20",
+      "sourceModuleNumber": "20",
+      "title": "AWS Lambda & Serverless",
+      "description": "Create Python-based Lambda functions and integrate AWS services.",
+      "objectives": [
+        {
+          "id": "aws-20-01",
+          "title": "Understanding AWS Lambda.",
+          "markdownPath": "20/20-01.md"
+        },
+        {
+          "id": "aws-20-02",
+          "title": "Creating functions using Python in Lambda and understanding contexts and events.",
+          "markdownPath": "20/20-02.md"
+        },
+        {
+          "id": "aws-20-03",
+          "title": "Introduction to Boto Library and integrating with Lambda.",
+          "markdownPath": "20/20-03.md"
+        },
+        {
+          "id": "aws-20-04",
+          "title": "Integrating AWS Lambda with other AWS Services.",
+          "markdownPath": "20/20-04.md"
+        }
+      ]
+    },
+    {
+      "id": "track-21",
+      "number": "21",
+      "sourceModuleNumber": "21",
+      "title": "AWS Administration & Interview Preparation",
+      "description": "Day-to-day AWS administration, security practices, project discussion and interview preparation.",
+      "objectives": [
+        {
+          "id": "aws-21-01",
+          "title": "Day-to-Day Activities of AWS Admin.",
+          "markdownPath": "21/21-01.md"
+        },
+        {
+          "id": "aws-21-02",
+          "title": "AWS Environment Security Best Practices.",
+          "markdownPath": "21/21-02.md"
+        },
+        {
+          "id": "aws-21-03",
+          "title": "AWS project explanation.",
+          "markdownPath": "21/21-03.md"
+        },
+        {
+          "id": "aws-21-04",
+          "title": "Job Market",
+          "markdownPath": "21/21-04.md"
+        },
+        {
+          "id": "aws-21-05",
+          "title": "Interview Preparation",
+          "markdownPath": "21/21-05.md"
+        }
+      ]
+    }
+  ]
+}
