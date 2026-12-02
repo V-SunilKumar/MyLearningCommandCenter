@@ -1,4 +1,4 @@
-﻿
+
 /* MySQL / MariaDB Handbook — dynamic Markdown pages, additive to MLCC */
 (() => {
   "use strict";
@@ -60,25 +60,26 @@
     const dashboard=$("#dashboardView"),hero=$("#heroBanner"),view=$("#contentView");
     dashboard?.classList.add("hidden");hero?.classList.add("hidden");view?.classList.remove("hidden");
     view.classList.add("mysql-view");
-    view.innerHTML=`<div class="mysql-handbook">
-      <aside class="mysql-sidebar">
-        <div class="mysql-side-head">
-          <div class="mysql-kicker">MySQL / MariaDB Knowledge Base</div>
-          <h2>Contents</h2>
-          <div class="mysql-side-meta" id="mysqlCount"></div>
-          <label class="mysql-nav-search"><span>⌕</span><input id="mysqlFilter" type="search" placeholder="Search topics…"></label>
-        </div>
-        <nav class="mysql-nav" id="mysqlNav" aria-label="MySQL handbook contents"></nav>
-      </aside>
-      <main class="mysql-main">
-        <div class="mysql-doc-top"><span id="mysqlBreadcrumb">MYSQL / HANDBOOK</span>
-          <div class="mysql-doc-actions">
-            <a href="https://github.com/V-SunilKumar/MyLearningCommandCenter" target="_blank" rel="noopener">GitHub source ↗</a>
-            <button type="button" id="mysqlBack">← Command Center</button>
+    view.innerHTML=`<div class="mysql-workspace">
+      <header class="mysql-workspace-header">
+        <div class="mysql-brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 14c0-4 7-7 16-7s16 3 16 7-7 7-16 7S8 18 8 14Zm0 0v20c0 4 7 7 16 7s16-3 16-7V14M8 24c0 4 7 7 16 7s16-3 16-7" fill="none" stroke="currentColor" stroke-width="2.8"/></svg><span>MySQL</span></div>
+        <div class="mysql-workspace-brand"><div class="mysql-header-kicker">MYSQL DATABASE LEARNING PATH</div><div class="mysql-workspace-title">MySQL Database Administrator</div><div class="mysql-workspace-subtitle">Administration · Architecture · Performance · Replication · Backup &amp; Recovery · High Availability</div></div>
+        <div class="mysql-header-actions"><a class="mysql-github-resource" href="https://github.com/V-SunilKumar/MyLearningCommandCenter" target="_blank" rel="noopener">GitHub Resource ↗</a><button type="button" id="mysqlBack" class="mysql-workspace-back">← Command Center</button></div>
+      </header>
+      <div class="mysql-workspace-body">
+        <aside class="mysql-sidebar">
+          <div class="mysql-side-head">
+            <div class="mysql-side-heading"><div class="mysql-kicker">LEARNING TRACKS</div><span class="mysql-track-total" id="mysqlTrackTotal">19</span></div>
+            <h2>MySQL</h2>
+            <div class="mysql-side-meta" id="mysqlCount"></div>
+            <label class="mysql-nav-search"><span>⌕</span><input id="mysqlFilter" type="search" placeholder="Search topics…"></label>
           </div>
-        </div>
-        <div class="mysql-doc-scroll" id="mysqlDocScroll"><article class="mysql-doc" id="mysqlDoc"><div class="mysql-loading">Loading MySQL handbook…</div></article></div>
-      </main>
+          <nav class="mysql-nav" id="mysqlNav" aria-label="MySQL learning tracks"></nav>
+        </aside>
+        <main class="mysql-main">
+          <div class="mysql-doc-scroll" id="mysqlDocScroll"><article class="mysql-doc" id="mysqlDoc"><div class="mysql-loading">Loading MySQL learning workspace…</div></article></div>
+        </main>
+      </div>
     </div>`;
     $("#mysqlBack").onclick=()=>{setBodyActive(false);location.hash="dashboard";if(window.navigate)window.navigate("dashboard");};
     $("#mysqlFilter").addEventListener("input",e=>{filter=e.target.value.trim().toLowerCase();renderNav();});
@@ -86,7 +87,8 @@
   function renderNav(){
     if(!nav)return;
     const topics=allTopics();
-    $("#mysqlCount").textContent=`${nav.modules.length} domains · ${topics.length} topic pages`;
+    $("#mysqlCount").textContent=`${nav.modules.length} modules · ${topics.length} topics`;
+    const total=$("#mysqlTrackTotal");if(total)total.textContent=String(nav.modules.length);
     $("#mysqlNav").innerHTML=nav.modules.map(m=>{
       const matched=m.topics.filter(t=>!filter||m.title.toLowerCase().includes(filter)||t.title.toLowerCase().includes(filter));
       if(filter&&!matched.length)return "";
@@ -98,7 +100,7 @@
         ${open?`<div class="mysql-topic-list">${matched.map(t=>`<button class="mysql-topic-link ${currentTopic===t.id?"active":""}" data-mysql-topic="${esc(t.id)}">${esc(t.title)}</button>`).join("")}</div>`:""}
       </section>`;
     }).join("");
-    document.querySelectorAll("[data-mysql-module]").forEach(b=>b.onclick=()=>{const id=b.dataset.mysqlModule;expanded.has(id)?expanded.delete(id):expanded.add(id);renderNav();});
+    document.querySelectorAll("[data-mysql-module]").forEach(b=>b.onclick=()=>{const id=b.dataset.mysqlModule;expanded.has(id)?expanded.delete(id):expanded.add(id);renderNav();const module=nav.modules.find(m=>m.id===id);if(module)openModuleOverview(module);});
     document.querySelectorAll("[data-mysql-topic]").forEach(b=>b.onclick=()=>openTopic(b.dataset.mysqlTopic));
   }
   async function loadPage(file) {
@@ -113,7 +115,7 @@
     const item=allTopics().find(t=>t.id===id);
     if(!item)return;
     currentTopic=id;renderNav();
-    $("#mysqlBreadcrumb").textContent=`MYSQL / ${item.module.title.toUpperCase()} / ${item.title.toUpperCase()}`;
+    const breadcrumb=$("#mysqlBreadcrumb");if(breadcrumb)breadcrumb.textContent=`MYSQL / ${item.module.title.toUpperCase()} / ${item.title.toUpperCase()}`;
     const doc=$("#mysqlDoc");doc.innerHTML='<div class="mysql-loading">Loading Markdown page…</div>';
     if(location.hash!==`#mysql/${id}`)history.replaceState(null,"",`#mysql/${id}`);
     try{
@@ -132,9 +134,20 @@
       $("#mysqlDocScroll").scrollTop=0;
     }catch(err){doc.innerHTML=`<div class="mysql-loading"><strong>Unable to load this topic.</strong><p>${esc(err.message)}</p></div>`;}
   }
+  function openModuleOverview(module){
+    currentTopic=null;
+    const doc=$("#mysqlDoc");
+    if(!doc||!module)return;
+    const topics=Array.isArray(module.topics)?module.topics:[];
+    const descriptions={"installation":"Learn MySQL installation, service setup, directory configuration and troubleshooting.","database-creation":"Learn the core procedures for creating and managing MySQL databases.","configuration":"Understand MySQL server configuration and parameter management.","architecture":"Explore MySQL architecture, SQL statement processing and storage engines."};
+    const intro=descriptions[module.id]||`Explore the key administration and operational areas covered by ${module.title}.`;
+    const items=topics.map(t=>`<li><span class="mysql-objective-check">✓</span><span>${esc(t.title)}</span></li>`).join("");
+    doc.innerHTML=`<div class="mysql-module-overview"><div class="mysql-overview-kicker">MYSQL DBA</div><h1>${esc(module.title)}</h1><p class="mysql-overview-intro">${esc(intro)}</p><section class="mysql-overview-card"><div class="mysql-overview-card-title"><span class="mysql-overview-icon">▤</span><h2>Module Overview</h2></div><p>This module covers ${esc(module.title.toLowerCase())}, including the following learning areas:</p><ul>${items}</ul></section></div>`;
+    $("#mysqlDocScroll").scrollTop=0;
+  }
   async function openOverview(){
     currentTopic=null;renderNav();
-    $("#mysqlBreadcrumb").textContent="MYSQL / HANDBOOK";
+    const breadcrumb=$("#mysqlBreadcrumb");if(breadcrumb)breadcrumb.textContent="MYSQL / LEARNING WORKSPACE";
     try{const md=await loadPage(nav.overview.file);$("#mysqlDoc").innerHTML=renderMarkdown(md);}
     catch(e){$("#mysqlDoc").innerHTML=`<p>${esc(e.message)}</p>`;}
     $("#mysqlDocScroll").scrollTop=0;
@@ -146,9 +159,9 @@
       expanded=new Set([nav.modules[0]?.id].filter(Boolean));
       renderNav();
       const route=location.hash.startsWith("#mysql/")?location.hash.slice(7):"";
-      if(route&&allTopics().some(t=>t.id===route))await openTopic(route);else await openOverview();
+      if(route&&allTopics().some(t=>t.id===route))await openTopic(route);else if(nav.modules[0])openModuleOverview(nav.modules[0]);else await openOverview();
       if(location.hash!=="#roadmap/mysql"&&!location.hash.startsWith("#mysql/"))history.replaceState(null,"","#roadmap/mysql");
-    }catch(e){$("#mysqlDoc").innerHTML=`<div class="mysql-loading"><strong>MySQL handbook could not be loaded.</strong><p>${esc(e.message)}</p><p>Check that content/mysql/navigation.json and the Markdown files are published.</p></div>`;}
+    }catch(e){$("#mysqlDoc").innerHTML=`<div class="mysql-loading"><strong>MySQL learning workspace could not be loaded.</strong><p>${esc(e.message)}</p><p>Check that content/mysql/navigation.json and the Markdown files are published.</p></div>`;}
   }
   const priorOpen=window.openTechnology;
   window.openTechnology=function(id){if(id==="mysql"){openMysql();return;}if(typeof priorOpen==="function")return priorOpen(id);};
