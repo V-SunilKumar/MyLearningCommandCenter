@@ -1,0 +1,43 @@
+/* Microsoft SQL Server DBA workspace: full viewport, two-panel learning layout */
+body.sqlserver-learning-active .app-shell{display:none!important}
+body.sqlserver-learning-active #sqlserver-learning-root{display:flex!important}
+#sqlserver-learning-root{position:fixed;inset:0;z-index:10000;display:none;flex-direction:column;background:#fbfaf8;color:#262421;font:14px/1.55 "Aptos","Segoe UI",Arial,sans-serif}
+#sqlserver-learning-root *{box-sizing:border-box}
+#sqlserver-learning-root .ss-head{display:flex;align-items:center;justify-content:space-between;padding:17px 24px;background:#211f1e;color:#fff;border-bottom:3px solid #c74634}
+#sqlserver-learning-root .ss-brand{font:21px Georgia,serif;color:#fff}.ss-brand b{color:#e36b61;font-weight:normal}
+#sqlserver-learning-root .ss-sub{font-size:10px;letter-spacing:1.4px;color:#c9c1bc;margin-top:3px}
+#sqlserver-learning-root .ss-back{border:1px solid #665e58;border-radius:4px;background:#302d2a;color:#fff;padding:8px 12px;cursor:pointer}
+#sqlserver-learning-root .ss-main{display:grid;grid-template-columns:320px minmax(0,1fr);flex:1;min-height:0;background:#fff}
+#sqlserver-learning-root .ss-side{overflow:auto;padding:18px 14px;background:#fff;border-right:1px solid #dfdcd7}
+#sqlserver-learning-root .ss-side-title{font-size:10px;letter-spacing:1.35px;font-weight:850;color:#4a4641;margin:0 0 5px}
+#sqlserver-learning-root .ss-side-hint{font-size:10px;color:#8b867f;margin:0 0 12px}
+#sqlserver-learning-root .ss-track{margin:0 0 5px}
+#sqlserver-learning-root .ss-track-head{display:grid;grid-template-columns:25px minmax(0,1fr) 14px;gap:7px;align-items:center;width:100%;text-align:left;padding:9px 8px;border:1px solid transparent;border-radius:5px;background:transparent;color:#3b3834;cursor:pointer}
+#sqlserver-learning-root .ss-track-head:hover,#sqlserver-learning-root .ss-track.open>.ss-track-head{background:#f7f0ef;border-color:#ead1ce}
+#sqlserver-learning-root .ss-track-no{font-size:10px;font-weight:850;color:#c74634}
+#sqlserver-learning-root .ss-track-name{font-size:11px;line-height:1.35;font-weight:700}
+#sqlserver-learning-root .ss-track-topics{display:none;padding:3px 0 8px 32px}
+#sqlserver-learning-root .ss-track.open .ss-track-topics{display:block}
+#sqlserver-learning-root .ss-topic{display:block;width:100%;text-align:left;padding:7px 9px;border:0;border-radius:4px;background:transparent;color:#514b46;font-size:11px;cursor:pointer}
+#sqlserver-learning-root .ss-topic:hover,#sqlserver-learning-root .ss-topic.active{background:#f6e9e7;color:#9e3028}
+#sqlserver-learning-root .ss-doc-area{display:flex;flex-direction:column;min-width:0;min-height:0;padding:22px 28px;background:#fbfaf8}
+#sqlserver-learning-root .ss-doc{flex:1;min-height:0;overflow:auto;padding:28px 34px;background:#fff;border:1px solid #e4e0da;border-radius:5px;color:#262421;line-height:1.7}
+#sqlserver-learning-root .ss-doc h1{font:normal 25px Georgia,serif;color:#8f302a;border-bottom:1px solid #dfdcd7;padding-bottom:12px}
+#sqlserver-learning-root .ss-doc h2{font-size:17px;color:#8f302a;margin-top:25px}
+#sqlserver-learning-root .ss-doc pre{background:#242321;color:#f8f7f5;border-radius:5px;padding:16px;overflow:auto}
+#sqlserver-learning-root .ss-doc code{font-family:Consolas,monospace}
+#sqlserver-learning-root .ss-edit{padding-top:12px;text-align:right}
+#sqlserver-learning-root .ss-edit a{display:inline-block;border-top:1px solid #dfdcd7;padding-top:8px;color:#77736d;font-size:11px;text-decoration:none}
+#sqlserver-learning-root .ss-welcome{max-width:620px;margin:12vh auto;text-align:center;color:#77736d}
+#sqlserver-learning-root .ss-welcome h1{border:0;color:#8f302a}
+@media(max-width:760px){#sqlserver-learning-root .ss-main{grid-template-columns:1fr;grid-template-rows:42% 58%}#sqlserver-learning-root .ss-side{border-right:0;border-bottom:1px solid #dfdcd7}#sqlserver-learning-root .ss-doc-area{padding:10px}#sqlserver-learning-root .ss-doc{padding:17px}}
+
+#sqlserver-learning-root .ss-note-divider{border:0;border-top:1px solid #f0eeeb;margin:25px 0 0}
+#sqlserver-learning-root .ss-personal-notes{flex:1;min-height:390px;width:100%;outline:none;white-space:pre-wrap;padding:18px 0 24px;color:#262421;font-size:14px;line-height:1.7}
+#sqlserver-learning-root .ss-personal-notes:empty:before{content:"";display:block}
+
+/* Compact, consistent syllabus list spacing */
+#sqlserver-learning-root .ss-doc ul{margin:8px 0 14px;padding-left:24px}
+#sqlserver-learning-root .ss-doc li{margin:0 0 5px;padding:0;line-height:1.45}
+#sqlserver-learning-root .ss-doc p{margin:0 0 9px}
+#sqlserver-learning-root .ss-doc h2{margin:0 0 10px}

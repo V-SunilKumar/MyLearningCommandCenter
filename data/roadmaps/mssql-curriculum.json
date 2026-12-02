@@ -1,0 +1,505 @@
+{
+  "title": "Microsoft SQL Server DBA Learning Tracks",
+  "subtitle": "Source syllabus: ms-sql-server-dba.pdf",
+  "source": "User-provided 8-page syllabus",
+  "technologyId": "sqlserver",
+  "modules": [
+    {
+      "id": "module-01",
+      "number": 1,
+      "title": "Starting with SQL Server",
+      "topics": [
+        {
+          "id": "sqlserver-topic-01",
+          "number": 1,
+          "title": "Overview of SQL Server & DBA Roles",
+          "file": "content/mssql/01-overview-of-sql-server-dba-roles.md",
+          "subtopics": [
+            "Responsibilities of a Database Administrator",
+            "Types of DBAs",
+            "SQL Server Version History",
+            "What's New in SQL Server 2022 for DBAs"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-02",
+          "number": 2,
+          "title": "SQL Server Editions and Requirements",
+          "file": "content/mssql/01-sql-server-editions-and-requirements.md",
+          "subtopics": [
+            "Editions of SQL Server",
+            "Enterprise vs. Standard Editions",
+            "Hardware and Software Requirements"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-03",
+          "number": 3,
+          "title": "Understanding Instances",
+          "file": "content/mssql/01-understanding-instances.md",
+          "subtopics": [
+            "Advantages of Instances",
+            "Types of Instances",
+            "Default Instance & Named Instances"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-02",
+      "number": 2,
+      "title": "Installing and Configuring",
+      "topics": [
+        {
+          "id": "sqlserver-topic-04",
+          "number": 4,
+          "title": "Installing SQL Server 2022",
+          "file": "content/mssql/02-installing-sql-server-2022.md",
+          "subtopics": [
+            "Pre-Installation Steps",
+            "Installation Process",
+            "Viewing Installation Log Files",
+            "Common Installation Issues",
+            "Adding or Removing Components",
+            "Installing Service Packs"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-05",
+          "number": 5,
+          "title": "Post-Installation Configuration",
+          "file": "content/mssql/02-post-installation-configuration.md",
+          "subtopics": [
+            "Configuring Services and Startup Parameters",
+            "Setting Data and Log File Paths",
+            "Memory Configuration",
+            "Enabling Remote Connections",
+            "Configuring Network Protocols and Ports",
+            "Setting Default Backup Folder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-03",
+      "number": 3,
+      "title": "Working with Databases",
+      "topics": [
+        {
+          "id": "sqlserver-topic-06",
+          "number": 6,
+          "title": "Understanding Database Types",
+          "file": "content/mssql/03-understanding-database-types.md",
+          "subtopics": [
+            "System Defined Databases",
+            "Moving System Databases",
+            "Managing TempDB"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-07",
+          "number": 7,
+          "title": "SQL Server Database Architecture",
+          "file": "content/mssql/03-sql-server-database-architecture.md",
+          "subtopics": [
+            "Data Files, Log Files, Filegroups",
+            "Extents and Page Architecture",
+            "Tracking Free Space",
+            "Troubleshooting Log File Full Issues"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-08",
+          "number": 8,
+          "title": "Creating and Managing Databases",
+          "file": "content/mssql/03-creating-and-managing-databases.md",
+          "subtopics": [
+            "Creating Databases",
+            "Adding Files and Filegroups"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-04",
+      "number": 4,
+      "title": "Security in SQL Server",
+      "topics": [
+        {
+          "id": "sqlserver-topic-09",
+          "number": 9,
+          "title": "Authentication and Logins",
+          "file": "content/mssql/04-authentication-and-logins.md",
+          "subtopics": [
+            "Security Enhancements",
+            "Windows Authentication",
+            "Creating Logins from Windows Users and Groups",
+            "Orphan Logins",
+            "SQL Server Authentication",
+            "Creating and Testing SQL Logins",
+            "Setting Authentication Mode"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-10",
+          "number": 10,
+          "title": "User and Role Management",
+          "file": "content/mssql/04-user-and-role-management.md",
+          "subtopics": [
+            "Understanding Server Roles",
+            "Working with Users",
+            "Resolving Orphan Users",
+            "Understanding Database Roles",
+            "Understanding Permissions"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-11",
+          "number": 11,
+          "title": "Auditing and Troubleshooting",
+          "file": "content/mssql/04-auditing-and-troubleshooting.md",
+          "subtopics": [
+            "Security Auditing",
+            "Common Security Issues"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-05",
+      "number": 5,
+      "title": "Backup and Restoration",
+      "topics": [
+        {
+          "id": "sqlserver-topic-12",
+          "number": 12,
+          "title": "Recovery Models",
+          "file": "content/mssql/05-recovery-models.md",
+          "subtopics": [
+            "Full",
+            "Bulk Logged",
+            "Simple"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-13",
+          "number": 13,
+          "title": "Backup Types and Strategies",
+          "file": "content/mssql/05-backup-types-and-strategies.md",
+          "subtopics": [
+            "Why We Need Backups",
+            "Backup Types",
+            "Full",
+            "Differential",
+            "Transaction Log",
+            "File or Filegroup",
+            "Copy-Only, Mirrored, and Tail Log Backups",
+            "Backup Devices",
+            "Backup of System Databases"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-14",
+          "number": 14,
+          "title": "Restoration Techniques",
+          "file": "content/mssql/05-restoration-techniques.md",
+          "subtopics": [
+            "Performing Restorations",
+            "Point-in-Time Recovery",
+            "Viewing Backup Details",
+            "Troubleshooting Backup Issues"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-15",
+          "number": 15,
+          "title": "High Availability Overview",
+          "file": "content/mssql/05-high-availability-overview.md",
+          "subtopics": [
+            "Introduction to High Availability"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-06",
+      "number": 6,
+      "title": "Working with Log Shipping",
+      "topics": [
+        {
+          "id": "sqlserver-topic-16",
+          "number": 16,
+          "title": "Log Shipping Essentials",
+          "file": "content/mssql/06-log-shipping-essentials.md",
+          "subtopics": [
+            "Features and Jobs",
+            "Requirements for Implementation"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-17",
+          "number": 17,
+          "title": "Configuring and Monitoring",
+          "file": "content/mssql/06-configuring-and-monitoring.md",
+          "subtopics": [
+            "Configuring Log Shipping",
+            "Monitoring and Manual Failover",
+            "Transferring Logins"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-18",
+          "number": 18,
+          "title": "Internals and Troubleshooting",
+          "file": "content/mssql/06-internals-and-troubleshooting.md",
+          "subtopics": [
+            "Log Shipping Tables and Stored Procedures",
+            "Handling Issues"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-07",
+      "number": 7,
+      "title": "Always ON",
+      "topics": [
+        {
+          "id": "sqlserver-topic-19",
+          "number": 19,
+          "title": "HADR Configuration",
+          "file": "content/mssql/07-hadr-configuration.md",
+          "subtopics": [
+            "Internals and Advantages",
+            "Setting up HADR and Adding DB to AG"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-20",
+          "number": 20,
+          "title": "AG Management",
+          "file": "content/mssql/07-ag-management.md",
+          "subtopics": [
+            "Adding Replica in AG",
+            "Setting up Listener and Read-Only Replicas"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-21",
+          "number": 21,
+          "title": "Maintenance and Troubleshooting",
+          "file": "content/mssql/07-maintenance-and-troubleshooting.md",
+          "subtopics": [
+            "Patching in Always On",
+            "Troubleshooting and Maintenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-08",
+      "number": 8,
+      "title": "Replication",
+      "topics": [
+        {
+          "id": "sqlserver-topic-22",
+          "number": 22,
+          "title": "Replication Basics",
+          "file": "content/mssql/08-replication-basics.md",
+          "subtopics": [
+            "Introduction and Advantages",
+            "Replication Entities and Architecture",
+            "Replication Agents"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-23",
+          "number": 23,
+          "title": "Types and Configuration",
+          "file": "content/mssql/08-types-and-configuration.md",
+          "subtopics": [
+            "Snapshot, Transactional, Merge, Peer-to-Peer Replication",
+            "Configuring and Managing Replication"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-24",
+          "number": 24,
+          "title": "Monitoring and Tuning",
+          "file": "content/mssql/08-monitoring-and-tuning.md",
+          "subtopics": [
+            "Monitoring and Tuning Replication Performance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-09",
+      "number": 9,
+      "title": "Failover Clustering Instances",
+      "topics": [
+        {
+          "id": "sqlserver-topic-25",
+          "number": 25,
+          "title": "Clustering Concepts",
+          "file": "content/mssql/09-clustering-concepts.md",
+          "subtopics": [
+            "Failover Clustering Overview",
+            "Windows Clustering Overview",
+            "Requirements"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-26",
+          "number": 26,
+          "title": "Cluster Setup and Management",
+          "file": "content/mssql/09-cluster-setup-and-management.md",
+          "subtopics": [
+            "Installation and Configuration",
+            "Applying Service Packs and Fixes",
+            "Moving Groups",
+            "Adding Nodes",
+            "Troubleshooting Cluster Issues"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-10",
+      "number": 10,
+      "title": "Automating Administrative Tasks",
+      "topics": [
+        {
+          "id": "sqlserver-topic-27",
+          "number": 27,
+          "title": "Maintenance Plans and Database Mail",
+          "file": "content/mssql/10-maintenance-plans-and-database-mail.md",
+          "subtopics": [
+            "Maintenance Plans",
+            "Configuring Database Mail",
+            "Architecture",
+            "Profiles and Accounts",
+            "Sending Mails"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-28",
+          "number": 28,
+          "title": "Automation and Job Management",
+          "file": "content/mssql/10-automation-and-job-management.md",
+          "subtopics": [
+            "Configuring SQL Server Agent",
+            "Creating Operators, Alerts, and Jobs",
+            "Managing and Monitoring Jobs",
+            "Auto Alerts for Job Status"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-11",
+      "number": 11,
+      "title": "Advanced Administration Concepts",
+      "topics": [
+        {
+          "id": "sqlserver-topic-29",
+          "number": 29,
+          "title": "Performance and Index Management",
+          "file": "content/mssql/11-performance-and-index-management.md",
+          "subtopics": [
+            "Database Indexes and Defragmentation",
+            "Health Checks"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-30",
+          "number": 30,
+          "title": "Monitoring and Troubleshooting Tools",
+          "file": "content/mssql/11-monitoring-and-troubleshooting-tools.md",
+          "subtopics": [
+            "SQL Server Profiler and Extended Events",
+            "Traces and Configurations",
+            "Monitoring Tools",
+            "System Monitor",
+            "Database Engine Tuning Advisor",
+            "Dynamic Management Views (DMVs)",
+            "SQL Server and Windows Error Logs"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-31",
+          "number": 31,
+          "title": "Performance Tuning",
+          "file": "content/mssql/11-performance-tuning.md",
+          "subtopics": [
+            "Troubleshooting Locks and Deadlocks",
+            "Transaction Isolation Levels",
+            "Blocking and Terminating Processes",
+            "Using DAC",
+            "Managing Databases"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-12",
+      "number": 12,
+      "title": "Microsoft Azure SQL Database",
+      "topics": [
+        {
+          "id": "sqlserver-topic-32",
+          "number": 32,
+          "title": "Provisioning and Pricing",
+          "file": "content/mssql/12-provisioning-and-pricing.md",
+          "subtopics": [
+            "Creating Azure SQL DB",
+            "DTU vs. vCore Models"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-33",
+          "number": 33,
+          "title": "Migration and Backup",
+          "file": "content/mssql/12-migration-and-backup.md",
+          "subtopics": [
+            "Migrating SQL DB to Azure using DMA & DMS",
+            "Automatic and Manual Backups"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-34",
+          "number": 34,
+          "title": "Restoration Methods",
+          "file": "content/mssql/12-restoration-methods.md",
+          "subtopics": [
+            "Point-in-Time, Long-Term, Deleted DB Restore",
+            "Geo-Restore and Importing Databases"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-35",
+          "number": 35,
+          "title": "Scaling and High Availability",
+          "file": "content/mssql/12-scaling-and-high-availability.md",
+          "subtopics": [
+            "Vertical and Horizontal Scaling",
+            "Zone Redundancy and DR Options",
+            "Geo-Replication and Auto-Failover"
+          ]
+        },
+        {
+          "id": "sqlserver-topic-36",
+          "number": 36,
+          "title": "Monitoring and Tuning",
+          "file": "content/mssql/12-monitoring-and-tuning.md",
+          "subtopics": [
+            "Azure Portal Monitoring",
+            "Query Performance Insight",
+            "Monitoring with DMVs",
+            "Tuning Azure SQL Database"
+          ]
+        }
+      ]
+    }
+  ]
+}
