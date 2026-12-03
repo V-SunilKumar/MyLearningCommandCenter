@@ -5,8 +5,6 @@
 By the end of this topic, you should be able to:
 - Explain and apply **Git for Windows and Git Bash** in a controlled repository.
 - Explain and apply **Linux package managers** in a controlled repository.
-- Explain and apply **macOS installation choices** in a controlled repository.
-- Explain and apply **Verify versions and executable paths** in a controlled repository.
 
 ## Core concepts
 
