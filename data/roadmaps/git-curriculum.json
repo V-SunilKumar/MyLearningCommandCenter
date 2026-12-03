@@ -1,0 +1,2028 @@
+{
+  "title": "Git & GitHub L3 Learning Workspace",
+  "subtitle": "24 frozen modules \u00b7 original notes, labs and assessments",
+  "technologyId": "git",
+  "version": "1.0.0",
+  "reference": [
+    "https://www.w3schools.com/git/",
+    "https://www.w3schools.com/git/git_syllabus.asp"
+  ],
+  "modules": [
+    {
+      "id": "module-01",
+      "number": 1,
+      "title": "Git Fundamentals and Version Control",
+      "topics": [
+        {
+          "id": "git-topic-001",
+          "number": 1,
+          "title": "Introduction to Version Control",
+          "file": "content/git/01-introduction-to-version-control.md",
+          "subtopics": [
+            "Version control purpose and history",
+            "Manual backups versus version control",
+            "Centralized and distributed version control",
+            "Versioning source code, SQL and infrastructure"
+          ],
+          "moduleId": "module-01"
+        },
+        {
+          "id": "git-topic-002",
+          "number": 2,
+          "title": "Git Architecture and Data Model",
+          "file": "content/git/01-git-architecture-and-data-model.md",
+          "subtopics": [
+            "Working tree, index and object database",
+            "Blob, tree, commit and annotated tag objects",
+            "HEAD, refs and symbolic references",
+            "Content-addressed storage and snapshots"
+          ],
+          "moduleId": "module-01"
+        },
+        {
+          "id": "git-topic-003",
+          "number": 3,
+          "title": "Git, GitHub, GitLab and Bitbucket",
+          "file": "content/git/01-git-github-gitlab-and-bitbucket.md",
+          "subtopics": [
+            "Git as a local version-control engine",
+            "Hosted remote platforms and provider terminology",
+            "Local versus remote responsibilities",
+            "Choosing a collaboration platform"
+          ],
+          "moduleId": "module-01"
+        }
+      ],
+      "assessment": {
+        "title": "Git Fundamentals and Version Control knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of introduction to version control?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-02",
+      "number": 2,
+      "title": "Git Installation and Configuration",
+      "topics": [
+        {
+          "id": "git-topic-004",
+          "number": 4,
+          "title": "Install Git on Windows, Linux and macOS",
+          "file": "content/git/02-install-git-on-windows-linux-and-macos.md",
+          "subtopics": [
+            "Git for Windows and Git Bash",
+            "Linux package managers",
+            "macOS installation choices",
+            "Verify versions and executable paths"
+          ],
+          "moduleId": "module-02"
+        },
+        {
+          "id": "git-topic-005",
+          "number": 5,
+          "title": "Git Configuration Levels and Identity",
+          "file": "content/git/02-git-configuration-levels-and-identity.md",
+          "subtopics": [
+            "System, global and local configuration",
+            "user.name and user.email",
+            "Default branch, editor and line endings",
+            "Inspect, unset and override configuration"
+          ],
+          "moduleId": "module-02"
+        },
+        {
+          "id": "git-topic-006",
+          "number": 6,
+          "title": "Aliases, Credential Helpers and GUI Clients",
+          "file": "content/git/02-aliases-credential-helpers-and-gui-clients.md",
+          "subtopics": [
+            "Git aliases for repeatable workflows",
+            "Credential manager and secure storage",
+            "Terminal, IDE and GUI clients",
+            "Configuration troubleshooting"
+          ],
+          "moduleId": "module-02"
+        }
+      ],
+      "assessment": {
+        "title": "Git Installation and Configuration knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of install git on windows, linux and macos?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-03",
+      "number": 3,
+      "title": "Getting Started with Git",
+      "topics": [
+        {
+          "id": "git-topic-007",
+          "number": 7,
+          "title": "Initialize and Inspect a Repository",
+          "file": "content/git/03-initialize-and-inspect-a-repository.md",
+          "subtopics": [
+            "git init and repository discovery",
+            "The .git directory and repository metadata",
+            "git status and untracked files",
+            "Default branch and initial state"
+          ],
+          "moduleId": "module-03"
+        },
+        {
+          "id": "git-topic-008",
+          "number": 8,
+          "title": "Track New and Modified Files",
+          "file": "content/git/03-track-new-and-modified-files.md",
+          "subtopics": [
+            "Untracked, tracked and modified states",
+            "git add for selected files",
+            "git add -A and pathspec behavior",
+            "Inspect staged and unstaged changes"
+          ],
+          "moduleId": "module-03"
+        },
+        {
+          "id": "git-topic-009",
+          "number": 9,
+          "title": "Repository Layout and First Workflow",
+          "file": "content/git/03-repository-layout-and-first-workflow.md",
+          "subtopics": [
+            "Project structure and README conventions",
+            "Initialize, stage and commit sequence",
+            "Local repository lifecycle",
+            "Safe practice repository setup"
+          ],
+          "moduleId": "module-03"
+        }
+      ],
+      "assessment": {
+        "title": "Getting Started with Git knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of initialize and inspect a repository?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-04",
+      "number": 4,
+      "title": "Git Staging Environment and File Management",
+      "topics": [
+        {
+          "id": "git-topic-010",
+          "number": 10,
+          "title": "Working Tree, Index and Staging Lifecycle",
+          "file": "content/git/04-working-tree-index-and-staging-lifecycle.md",
+          "subtopics": [
+            "Working tree versus index",
+            "Staging as a proposed next snapshot",
+            "Inspect with git diff and --staged",
+            "Partial staging and interactive patch mode"
+          ],
+          "moduleId": "module-04"
+        },
+        {
+          "id": "git-topic-011",
+          "number": 11,
+          "title": "Add, Unstage and Restore Files",
+          "file": "content/git/04-add-unstage-and-restore-files.md",
+          "subtopics": [
+            "git add file and directory patterns",
+            "git restore --staged",
+            "git restore for working-tree changes",
+            "Recovering a file from a commit"
+          ],
+          "moduleId": "module-04"
+        },
+        {
+          "id": "git-topic-012",
+          "number": 12,
+          "title": "Remove, Move and Rename Files",
+          "file": "content/git/04-remove-move-and-rename-files.md",
+          "subtopics": [
+            "git rm and cached removal",
+            "git mv and rename detection",
+            "Deletion tracking and status interpretation",
+            "Safe file-management workflow"
+          ],
+          "moduleId": "module-04"
+        }
+      ],
+      "assessment": {
+        "title": "Git Staging Environment and File Management knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of working tree, index and staging lifecycle?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-05",
+      "number": 5,
+      "title": "Git Commit, Tags and Stash",
+      "topics": [
+        {
+          "id": "git-topic-013",
+          "number": 13,
+          "title": "Create Reliable Commits",
+          "file": "content/git/05-create-reliable-commits.md",
+          "subtopics": [
+            "Commit snapshots and parent links",
+            "git commit and commit messages",
+            "git commit -a limitations",
+            "Atomic commits and reviewable changes"
+          ],
+          "moduleId": "module-05"
+        },
+        {
+          "id": "git-topic-014",
+          "number": 14,
+          "title": "Tags and Release Markers",
+          "file": "content/git/05-tags-and-release-markers.md",
+          "subtopics": [
+            "Lightweight versus annotated tags",
+            "Semantic versioning conventions",
+            "List, inspect, create and delete tags",
+            "Push tags and release traceability"
+          ],
+          "moduleId": "module-05"
+        },
+        {
+          "id": "git-topic-015",
+          "number": 15,
+          "title": "Stash Temporary Work",
+          "file": "content/git/05-stash-temporary-work.md",
+          "subtopics": [
+            "git stash push with messages",
+            "List, show, apply and pop",
+            "Include untracked files",
+            "Drop, clear and stash recovery"
+          ],
+          "moduleId": "module-05"
+        }
+      ],
+      "assessment": {
+        "title": "Git Commit, Tags and Stash knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of create reliable commits?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-06",
+      "number": 6,
+      "title": "Git History, Diff, Blame and Help",
+      "topics": [
+        {
+          "id": "git-topic-016",
+          "number": 16,
+          "title": "Inspect Commit History",
+          "file": "content/git/06-inspect-commit-history.md",
+          "subtopics": [
+            "git log formats and filters",
+            "git show and commit metadata",
+            "First-parent and graph views",
+            "Find commits by author, date and path"
+          ],
+          "moduleId": "module-06"
+        },
+        {
+          "id": "git-topic-017",
+          "number": 17,
+          "title": "Compare Changes with Diff",
+          "file": "content/git/06-compare-changes-with-diff.md",
+          "subtopics": [
+            "Working-tree and staged diffs",
+            "Commit-to-commit comparisons",
+            "Name-only and whitespace checks",
+            "Patch review and diff algorithms"
+          ],
+          "moduleId": "module-06"
+        },
+        {
+          "id": "git-topic-018",
+          "number": 18,
+          "title": "Blame, Bisect Basics and Help",
+          "file": "content/git/06-blame-bisect-basics-and-help.md",
+          "subtopics": [
+            "git blame line attribution",
+            "git help and command manuals",
+            "Search history for a regression",
+            "Interpret history without assuming blame proves intent"
+          ],
+          "moduleId": "module-06"
+        }
+      ],
+      "assessment": {
+        "title": "Git History, Diff, Blame and Help knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of inspect commit history?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-07",
+      "number": 7,
+      "title": "Branch Management",
+      "topics": [
+        {
+          "id": "git-topic-019",
+          "number": 19,
+          "title": "Branch Concepts and HEAD",
+          "file": "content/git/07-branch-concepts-and-head.md",
+          "subtopics": [
+            "Branch as a movable reference",
+            "HEAD and current branch",
+            "Detached HEAD state",
+            "Branch naming and short-lived branches"
+          ],
+          "moduleId": "module-07"
+        },
+        {
+          "id": "git-topic-020",
+          "number": 20,
+          "title": "Create, Switch, Rename and Delete",
+          "file": "content/git/07-create-switch-rename-and-delete.md",
+          "subtopics": [
+            "git branch and git switch",
+            "Create and switch with -c",
+            "Rename and delete merged branches",
+            "Safe deletion and force-delete risks"
+          ],
+          "moduleId": "module-07"
+        },
+        {
+          "id": "git-topic-021",
+          "number": 21,
+          "title": "Remote-Tracking and Upstream Branches",
+          "file": "content/git/07-remote-tracking-and-upstream-branches.md",
+          "subtopics": [
+            "Local versus remote-tracking refs",
+            "Tracking branch configuration",
+            "Set upstream with -u",
+            "Prune stale remote-tracking branches"
+          ],
+          "moduleId": "module-07"
+        }
+      ],
+      "assessment": {
+        "title": "Branch Management knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of branch concepts and head?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-08",
+      "number": 8,
+      "title": "Git Merge and Conflict Resolution",
+      "topics": [
+        {
+          "id": "git-topic-022",
+          "number": 22,
+          "title": "Merge Models and Strategies",
+          "file": "content/git/08-merge-models-and-strategies.md",
+          "subtopics": [
+            "Fast-forward and three-way merge",
+            "Merge commit topology",
+            "--no-ff and --ff-only",
+            "Merge strategy options and trade-offs"
+          ],
+          "moduleId": "module-08"
+        },
+        {
+          "id": "git-topic-023",
+          "number": 23,
+          "title": "Resolve Merge Conflicts",
+          "file": "content/git/08-resolve-merge-conflicts.md",
+          "subtopics": [
+            "Conflict markers and stages",
+            "Resolve, add and continue",
+            "Abort a merge safely",
+            "Rename/delete and binary conflicts"
+          ],
+          "moduleId": "module-08"
+        },
+        {
+          "id": "git-topic-024",
+          "number": 24,
+          "title": "Prevent and Validate Conflicts",
+          "file": "content/git/08-prevent-and-validate-conflicts.md",
+          "subtopics": [
+            "Small focused branches",
+            "Integrate frequently",
+            "Review conflict resolution diffs",
+            "Test the merged result before commit"
+          ],
+          "moduleId": "module-08"
+        }
+      ],
+      "assessment": {
+        "title": "Git Merge and Conflict Resolution knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of merge models and strategies?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-09",
+      "number": 9,
+      "title": "Git Workflow and Best Practices",
+      "topics": [
+        {
+          "id": "git-topic-025",
+          "number": 25,
+          "title": "Feature Branch and GitHub Flow",
+          "file": "content/git/09-feature-branch-and-github-flow.md",
+          "subtopics": [
+            "Main branch protection",
+            "Feature branch lifecycle",
+            "Pull request review and merge",
+            "Continuous integration gates"
+          ],
+          "moduleId": "module-09"
+        },
+        {
+          "id": "git-topic-026",
+          "number": 26,
+          "title": "Git Flow and Trunk-Based Development",
+          "file": "content/git/09-git-flow-and-trunk-based-development.md",
+          "subtopics": [
+            "Git Flow branch roles",
+            "Release and hotfix branches",
+            "Trunk-based short-lived changes",
+            "Choose workflow based on release model"
+          ],
+          "moduleId": "module-09"
+        },
+        {
+          "id": "git-topic-027",
+          "number": 27,
+          "title": "Repository Governance and Commit Hygiene",
+          "file": "content/git/09-repository-governance-and-commit-hygiene.md",
+          "subtopics": [
+            "Atomic commits and message standards",
+            "CODEOWNERS and contribution rules",
+            "Branch naming and review policies",
+            "Secrets, generated files and repository hygiene"
+          ],
+          "moduleId": "module-09"
+        }
+      ],
+      "assessment": {
+        "title": "Git Workflow and Best Practices knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of feature branch and github flow?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-10",
+      "number": 10,
+      "title": "GitHub Fundamentals and Repository Setup",
+      "topics": [
+        {
+          "id": "git-topic-028",
+          "number": 28,
+          "title": "GitHub Repository Fundamentals",
+          "file": "content/git/10-github-repository-fundamentals.md",
+          "subtopics": [
+            "Repository creation and visibility",
+            "README, license and contribution files",
+            "Default branch and repository settings",
+            "Issues, projects and releases"
+          ],
+          "moduleId": "module-10"
+        },
+        {
+          "id": "git-topic-029",
+          "number": 29,
+          "title": "Edit and Review Code on GitHub",
+          "file": "content/git/10-edit-and-review-code-on-github.md",
+          "subtopics": [
+            "Web editor and browser changes",
+            "Commit directly versus branch",
+            "Compare changes and review diffs",
+            "Protect important branches"
+          ],
+          "moduleId": "module-10"
+        },
+        {
+          "id": "git-topic-030",
+          "number": 30,
+          "title": "Repository Permissions and Governance",
+          "file": "content/git/10-repository-permissions-and-governance.md",
+          "subtopics": [
+            "Organizations, teams and roles",
+            "Least-privilege access",
+            "Rulesets and protected branches",
+            "Auditability and repository ownership"
+          ],
+          "moduleId": "module-10"
+        }
+      ],
+      "assessment": {
+        "title": "GitHub Fundamentals and Repository Setup knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of github repository fundamentals?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-11",
+      "number": 11,
+      "title": "Git SSH Security and Authentication",
+      "topics": [
+        {
+          "id": "git-topic-031",
+          "number": 31,
+          "title": "SSH Keys and Authentication Flow",
+          "file": "content/git/11-ssh-keys-and-authentication-flow.md",
+          "subtopics": [
+            "Public/private key model",
+            "Ed25519 key generation",
+            "ssh-agent and key loading",
+            "Known hosts and host verification"
+          ],
+          "moduleId": "module-11"
+        },
+        {
+          "id": "git-topic-032",
+          "number": 32,
+          "title": "Connect GitHub with SSH",
+          "file": "content/git/11-connect-github-with-ssh.md",
+          "subtopics": [
+            "Add public key to account",
+            "Test ssh -T authentication",
+            "Configure SSH host aliases",
+            "Diagnose permission denied errors"
+          ],
+          "moduleId": "module-11"
+        },
+        {
+          "id": "git-topic-033",
+          "number": 33,
+          "title": "HTTPS, Tokens and Commit Signing",
+          "file": "content/git/11-https-tokens-and-commit-signing.md",
+          "subtopics": [
+            "HTTPS credential manager",
+            "Personal access token scope hygiene",
+            "GPG and SSH commit signing",
+            "Verify signatures and protect credentials"
+          ],
+          "moduleId": "module-11"
+        }
+      ],
+      "assessment": {
+        "title": "Git SSH Security and Authentication knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of ssh keys and authentication flow?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-12",
+      "number": 12,
+      "title": "Remote Repository Configuration",
+      "topics": [
+        {
+          "id": "git-topic-034",
+          "number": 34,
+          "title": "Remote Names and URLs",
+          "file": "content/git/12-remote-names-and-urls.md",
+          "subtopics": [
+            "git remote -v",
+            "Add, rename, set-url and remove",
+            "origin and upstream conventions",
+            "HTTPS and SSH URL formats"
+          ],
+          "moduleId": "module-12"
+        },
+        {
+          "id": "git-topic-035",
+          "number": 35,
+          "title": "Remote References and Tracking",
+          "file": "content/git/12-remote-references-and-tracking.md",
+          "subtopics": [
+            "refs/remotes namespace",
+            "Fetch refspecs",
+            "Upstream configuration",
+            "Inspect remote branches"
+          ],
+          "moduleId": "module-12"
+        },
+        {
+          "id": "git-topic-036",
+          "number": 36,
+          "title": "Multiple Remotes and Mirror Patterns",
+          "file": "content/git/12-multiple-remotes-and-mirror-patterns.md",
+          "subtopics": [
+            "Fork plus upstream topology",
+            "Push and fetch URLs",
+            "Mirror considerations",
+            "Avoid accidental pushes to production remotes"
+          ],
+          "moduleId": "module-12"
+        }
+      ],
+      "assessment": {
+        "title": "Remote Repository Configuration knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of remote names and urls?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-13",
+      "number": 13,
+      "title": "Git Clone, Fetch, Pull and Push",
+      "topics": [
+        {
+          "id": "git-topic-037",
+          "number": 37,
+          "title": "Clone and Fetch Repositories",
+          "file": "content/git/13-clone-and-fetch-repositories.md",
+          "subtopics": [
+            "git clone options and shallow clones",
+            "git fetch versus working-tree changes",
+            "Fetch tags and selected branches",
+            "Inspect incoming commits"
+          ],
+          "moduleId": "module-13"
+        },
+        {
+          "id": "git-topic-038",
+          "number": 38,
+          "title": "Pull, Rebase and Synchronization",
+          "file": "content/git/13-pull-rebase-and-synchronization.md",
+          "subtopics": [
+            "Pull as fetch plus integration",
+            "Merge versus rebase pull policy",
+            "Divergent branch configuration",
+            "Resolve synchronization conflicts"
+          ],
+          "moduleId": "module-13"
+        },
+        {
+          "id": "git-topic-039",
+          "number": 39,
+          "title": "Push, Upstream and Rejected Updates",
+          "file": "content/git/13-push-upstream-and-rejected-updates.md",
+          "subtopics": [
+            "git push and upstream tracking",
+            "Non-fast-forward rejection",
+            "Safe force push with --force-with-lease",
+            "Push tags and delete remote branches"
+          ],
+          "moduleId": "module-13"
+        }
+      ],
+      "assessment": {
+        "title": "Git Clone, Fetch, Pull and Push knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of clone and fetch repositories?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-14",
+      "number": 14,
+      "title": "GitHub Branches and Collaboration",
+      "topics": [
+        {
+          "id": "git-topic-040",
+          "number": 40,
+          "title": "Remote Branch Collaboration",
+          "file": "content/git/14-remote-branch-collaboration.md",
+          "subtopics": [
+            "Create and publish a branch",
+            "Track a remote branch",
+            "Update and delete remote branches",
+            "Coordinate parallel contributors"
+          ],
+          "moduleId": "module-14"
+        },
+        {
+          "id": "git-topic-041",
+          "number": 41,
+          "title": "Pull Requests and Code Review",
+          "file": "content/git/14-pull-requests-and-code-review.md",
+          "subtopics": [
+            "PR lifecycle and review states",
+            "Review diffs and requested changes",
+            "Checks, approvals and merge options",
+            "Keep PRs small and auditable"
+          ],
+          "moduleId": "module-14"
+        },
+        {
+          "id": "git-topic-042",
+          "number": 42,
+          "title": "GitHub Flow, Pages and GUI Clients",
+          "file": "content/git/14-github-flow-pages-and-gui-clients.md",
+          "subtopics": [
+            "GitHub Flow in practice",
+            "GitHub Pages deployment concepts",
+            "GUI clients and IDE integration",
+            "Choose a client without losing command understanding"
+          ],
+          "moduleId": "module-14"
+        }
+      ],
+      "assessment": {
+        "title": "GitHub Branches and Collaboration knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of remote branch collaboration?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-15",
+      "number": 15,
+      "title": "GitHub Contribution and Open Source",
+      "topics": [
+        {
+          "id": "git-topic-043",
+          "number": 43,
+          "title": "Fork and Clone Contribution Model",
+          "file": "content/git/15-fork-and-clone-contribution-model.md",
+          "subtopics": [
+            "Fork versus clone",
+            "Clone personal fork",
+            "Configure upstream remote",
+            "Sync fork with upstream"
+          ],
+          "moduleId": "module-15"
+        },
+        {
+          "id": "git-topic-044",
+          "number": 44,
+          "title": "Contribute with Pull Requests",
+          "file": "content/git/15-contribute-with-pull-requests.md",
+          "subtopics": [
+            "Create contribution branch",
+            "Commit and push to fork",
+            "Open PR against upstream",
+            "Respond to review and update PR"
+          ],
+          "moduleId": "module-15"
+        },
+        {
+          "id": "git-topic-045",
+          "number": 45,
+          "title": "Open Source Maintenance Practices",
+          "file": "content/git/15-open-source-maintenance-practices.md",
+          "subtopics": [
+            "Read contribution guidelines",
+            "Issue triage and labels",
+            "Security policy and disclosure",
+            "License and attribution awareness"
+          ],
+          "moduleId": "module-15"
+        }
+      ],
+      "assessment": {
+        "title": "GitHub Contribution and Open Source knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of fork and clone contribution model?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-16",
+      "number": 16,
+      "title": "Git Undo and Change Recovery",
+      "topics": [
+        {
+          "id": "git-topic-046",
+          "number": 46,
+          "title": "Restore and Revert Changes",
+          "file": "content/git/16-restore-and-revert-changes.md",
+          "subtopics": [
+            "git restore for working-tree files",
+            "git revert creates inverse commit",
+            "Revert merge commits and mainline parent",
+            "Choose safe undo for shared history"
+          ],
+          "moduleId": "module-16"
+        },
+        {
+          "id": "git-topic-047",
+          "number": 47,
+          "title": "Reset Modes and Clean",
+          "file": "content/git/16-reset-modes-and-clean.md",
+          "subtopics": [
+            "--soft, --mixed and --hard reset",
+            "Move HEAD and index safely",
+            "git clean dry-run and force",
+            "Recovery planning before destructive commands"
+          ],
+          "moduleId": "module-16"
+        },
+        {
+          "id": "git-topic-048",
+          "number": 48,
+          "title": "Amend and Recover Lost Work",
+          "file": "content/git/16-amend-and-recover-lost-work.md",
+          "subtopics": [
+            "git commit --amend",
+            "Uncommitted work recovery limits",
+            "Reflog-assisted recovery",
+            "Backup refs before risky operations"
+          ],
+          "moduleId": "module-16"
+        }
+      ],
+      "assessment": {
+        "title": "Git Undo and Change Recovery knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of restore and revert changes?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-17",
+      "number": 17,
+      "title": "Git Rebase, Reflog and History Rewriting",
+      "topics": [
+        {
+          "id": "git-topic-049",
+          "number": 49,
+          "title": "Rebase and Interactive Rebase",
+          "file": "content/git/17-rebase-and-interactive-rebase.md",
+          "subtopics": [
+            "Replay commits on a new base",
+            "Rebase versus merge topology",
+            "Interactive rebase: pick, reword, squash, edit",
+            "Abort and continue rebase"
+          ],
+          "moduleId": "module-17"
+        },
+        {
+          "id": "git-topic-050",
+          "number": 50,
+          "title": "Cherry-Pick and Patch Operations",
+          "file": "content/git/17-cherry-pick-and-patch-operations.md",
+          "subtopics": [
+            "Cherry-pick selected commits",
+            "Resolve cherry-pick conflicts",
+            "Format-patch and am",
+            "Apply patch and validate"
+          ],
+          "moduleId": "module-17"
+        },
+        {
+          "id": "git-topic-051",
+          "number": 51,
+          "title": "Reflog, Bisect and Recovery",
+          "file": "content/git/17-reflog-bisect-and-recovery.md",
+          "subtopics": [
+            "Reflog reference history",
+            "Recover a branch after reset",
+            "Binary search with git bisect",
+            "Finish bisect and record findings"
+          ],
+          "moduleId": "module-17"
+        }
+      ],
+      "assessment": {
+        "title": "Git Rebase, Reflog and History Rewriting knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of rebase and interactive rebase?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-18",
+      "number": 18,
+      "title": "Advanced Repository Management",
+      "topics": [
+        {
+          "id": "git-topic-052",
+          "number": 52,
+          "title": "Ignore Rules and Attributes",
+          "file": "content/git/18-ignore-rules-and-attributes.md",
+          "subtopics": [
+            ".gitignore patterns and precedence",
+            "Negation and directory rules",
+            ".gitattributes text, diff and merge attributes",
+            "Normalize line endings safely"
+          ],
+          "moduleId": "module-18"
+        },
+        {
+          "id": "git-topic-053",
+          "number": 53,
+          "title": "Git LFS and Large Repository Hygiene",
+          "file": "content/git/18-git-lfs-and-large-repository-hygiene.md",
+          "subtopics": [
+            "Git LFS pointer model",
+            "Track and migrate large files",
+            "Repository size and object maintenance",
+            "Garbage collection and maintenance considerations"
+          ],
+          "moduleId": "module-18"
+        },
+        {
+          "id": "git-topic-054",
+          "number": 54,
+          "title": "Hooks, Submodules, Worktrees and Remotes",
+          "file": "content/git/18-hooks-submodules-worktrees-and-remotes.md",
+          "subtopics": [
+            "Client-side and server-side hooks",
+            "Submodule lifecycle and pinning",
+            "Multiple worktrees for parallel branches",
+            "Advanced remote configuration and pruning"
+          ],
+          "moduleId": "module-18"
+        }
+      ],
+      "assessment": {
+        "title": "Advanced Repository Management knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of ignore rules and attributes?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-19",
+      "number": 19,
+      "title": "Git Troubleshooting",
+      "topics": [
+        {
+          "id": "git-topic-055",
+          "number": 55,
+          "title": "Diagnose Repository State",
+          "file": "content/git/19-diagnose-repository-state.md",
+          "subtopics": [
+            "Read status and reflog first",
+            "Inspect index and object database",
+            "Diagnose detached HEAD",
+            "Recover from accidental staging or checkout"
+          ],
+          "moduleId": "module-19"
+        },
+        {
+          "id": "git-topic-056",
+          "number": 56,
+          "title": "Authentication and Remote Failures",
+          "file": "content/git/19-authentication-and-remote-failures.md",
+          "subtopics": [
+            "SSH and HTTPS failure patterns",
+            "DNS, proxy and TLS symptoms",
+            "Permission and branch protection failures",
+            "Non-fast-forward and divergent histories"
+          ],
+          "moduleId": "module-19"
+        },
+        {
+          "id": "git-topic-057",
+          "number": 57,
+          "title": "Repository Integrity and Safe Recovery",
+          "file": "content/git/19-repository-integrity-and-safe-recovery.md",
+          "subtopics": [
+            "git fsck diagnostics",
+            "Corrupt or missing objects",
+            "Backup refs and clone-based recovery",
+            "Document incident timeline and validation"
+          ],
+          "moduleId": "module-19"
+        }
+      ],
+      "assessment": {
+        "title": "Git Troubleshooting knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of diagnose repository state?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-20",
+      "number": 20,
+      "title": "Git and Bitbucket",
+      "topics": [
+        {
+          "id": "git-topic-058",
+          "number": 58,
+          "title": "Bitbucket Cloud Repository Setup",
+          "file": "content/git/20-bitbucket-cloud-repository-setup.md",
+          "subtopics": [
+            "Bitbucket Cloud Repository Setup",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-20"
+        },
+        {
+          "id": "git-topic-059",
+          "number": 59,
+          "title": "Bitbucket SSH and Collaboration",
+          "file": "content/git/20-bitbucket-ssh-and-collaboration.md",
+          "subtopics": [
+            "Bitbucket SSH and Collaboration",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-20"
+        },
+        {
+          "id": "git-topic-060",
+          "number": 60,
+          "title": "Bitbucket Pipelines and Delivery",
+          "file": "content/git/20-bitbucket-pipelines-and-delivery.md",
+          "subtopics": [
+            "Bitbucket Pipelines and Delivery",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-20"
+        }
+      ],
+      "assessment": {
+        "title": "Git and Bitbucket knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of bitbucket cloud repository setup?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-21",
+      "number": 21,
+      "title": "Git and GitLab",
+      "topics": [
+        {
+          "id": "git-topic-061",
+          "number": 61,
+          "title": "GitLab Projects and Repository Setup",
+          "file": "content/git/21-gitlab-projects-and-repository-setup.md",
+          "subtopics": [
+            "GitLab Projects and Repository Setup",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-21"
+        },
+        {
+          "id": "git-topic-062",
+          "number": 62,
+          "title": "GitLab SSH and Merge Requests",
+          "file": "content/git/21-gitlab-ssh-and-merge-requests.md",
+          "subtopics": [
+            "GitLab SSH and Merge Requests",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-21"
+        },
+        {
+          "id": "git-topic-063",
+          "number": 63,
+          "title": "GitLab CI/CD and Runners",
+          "file": "content/git/21-gitlab-ci-cd-and-runners.md",
+          "subtopics": [
+            "GitLab CI/CD and Runners",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-21"
+        }
+      ],
+      "assessment": {
+        "title": "Git and GitLab knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of gitlab projects and repository setup?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-22",
+      "number": 22,
+      "title": "Git CI/CD and DevOps Integration",
+      "topics": [
+        {
+          "id": "git-topic-064",
+          "number": 64,
+          "title": "Git Events and Pipeline Design",
+          "file": "content/git/22-git-events-and-pipeline-design.md",
+          "subtopics": [
+            "Git Events and Pipeline Design",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-22"
+        },
+        {
+          "id": "git-topic-065",
+          "number": 65,
+          "title": "GitHub Actions, GitLab CI and Bitbucket Pipelines",
+          "file": "content/git/22-github-actions-gitlab-ci-and-bitbucket-pipelines.md",
+          "subtopics": [
+            "GitHub Actions, GitLab CI and Bitbucket Pipelines",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-22"
+        },
+        {
+          "id": "git-topic-066",
+          "number": 66,
+          "title": "Database and Infrastructure Delivery",
+          "file": "content/git/22-database-and-infrastructure-delivery.md",
+          "subtopics": [
+            "Database and Infrastructure Delivery",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-22"
+        }
+      ],
+      "assessment": {
+        "title": "Git CI/CD and DevOps Integration knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of git events and pipeline design?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-23",
+      "number": 23,
+      "title": "Command Reference and Certification",
+      "topics": [
+        {
+          "id": "git-topic-067",
+          "number": 67,
+          "title": "Git Command Reference and Diagnostics",
+          "file": "content/git/23-git-command-reference-and-diagnostics.md",
+          "subtopics": [
+            "Git Command Reference and Diagnostics",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-23"
+        },
+        {
+          "id": "git-topic-068",
+          "number": 68,
+          "title": "Git Glossary and Decision Frameworks",
+          "file": "content/git/23-git-glossary-and-decision-frameworks.md",
+          "subtopics": [
+            "Git Glossary and Decision Frameworks",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-23"
+        },
+        {
+          "id": "git-topic-069",
+          "number": 69,
+          "title": "Assessment, Challenges and Interview Readiness",
+          "file": "content/git/23-assessment-challenges-and-interview-readiness.md",
+          "subtopics": [
+            "Assessment, Challenges and Interview Readiness",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-23"
+        }
+      ],
+      "assessment": {
+        "title": "Command Reference and Certification knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of git command reference and diagnostics?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-24",
+      "number": 24,
+      "title": "Enterprise Git Architecture and Projects",
+      "topics": [
+        {
+          "id": "git-topic-070",
+          "number": 70,
+          "title": "Enterprise Repository Governance",
+          "file": "content/git/24-enterprise-repository-governance.md",
+          "subtopics": [
+            "Enterprise Repository Governance",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-24"
+        },
+        {
+          "id": "git-topic-071",
+          "number": 71,
+          "title": "Release Engineering and Production Change",
+          "file": "content/git/24-release-engineering-and-production-change.md",
+          "subtopics": [
+            "Release Engineering and Production Change",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-24"
+        },
+        {
+          "id": "git-topic-072",
+          "number": 72,
+          "title": "Capstone: Database and Cloud Engineering",
+          "file": "content/git/24-capstone-database-and-cloud-engineering.md",
+          "subtopics": [
+            "Capstone: Database and Cloud Engineering",
+            "Command behavior and repository state",
+            "Verification and operational considerations",
+            "Failure modes and safe recovery"
+          ],
+          "moduleId": "module-24"
+        }
+      ],
+      "assessment": {
+        "title": "Enterprise Git Architecture and Projects knowledge check",
+        "questions": [
+          {
+            "q": "What is the primary purpose of enterprise repository governance?",
+            "options": [
+              "To make repository state and change history manageable",
+              "To bypass review and validation",
+              "To store credentials in source files",
+              "To replace backups in every scenario"
+            ],
+            "answer": 0,
+            "why": "Git is a change-management system; safe workflows still require review, validation and backups."
+          },
+          {
+            "q": "Which habit is safest before an unfamiliar Git operation?",
+            "options": [
+              "Run it immediately on main",
+              "Inspect status, diff and target references first",
+              "Delete .git to clear state",
+              "Force push to synchronize"
+            ],
+            "answer": 1,
+            "why": "Inspecting repository state reduces accidental data loss and unintended shared-history changes."
+          },
+          {
+            "q": "What should be included in a practical lab submission?",
+            "options": [
+              "Only a copied command",
+              "Before/after state, output and validation",
+              "A screenshot without context",
+              "A force-push regardless of result"
+            ],
+            "answer": 1,
+            "why": "Evidence must demonstrate the state transition and its correctness."
+          }
+        ]
+      }
+    }
+  ]
+}
